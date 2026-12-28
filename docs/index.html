@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LookOut</title>
+<meta name="claude:search" content="LookOut is an interactive demo where everyday objects in photos tell their own stories. Pick a sample photo, then explore a fog-covered, branching map of public records about each object, such as companies, regulations and places, read in the object's first-person voice. Black, white and grey with watermelon red; works on phone and desktop.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 开始：选一张示例照片 -->
+<main id="start" class="start" hidden>
+  <button class="ghost back-btn" id="backBtn" data-i18n="back" hidden></button>
+  <button class="ghost lang-btn"></button>
+  <h1>LookOut</h1>
+  <h2 data-i18n="pickOne"></h2>
+  <div id="samples" class="sample-grid"></div>
+</main>
+
+<!-- 收集页：看过的所有物 -->
+<main id="collectView" class="view" hidden>
+  <svg id="csvg" class="board">
+    <defs>
+      <clipPath id="round"><circle r="22"></circle></clipPath>
+    </defs>
+    <g id="cworld"></g>
+  </svg>
+  <header class="hud">
+    <b>LookOut</b>
+    <div class="hud-right">
+      <button class="ghost" id="chomeBtn" data-i18n="home"></button>
+      <button class="ghost" id="cfitBtn" data-i18n="fitAll"></button>
+      <button class="primary" id="addBtn" data-i18n="addPhoto"></button>
+      <button class="ghost lang-btn"></button>
+    </div>
+  </header>
+  <div id="legend" class="legend"></div>
+  <div id="ctip" class="ctip"></div>
+  <div class="zoom"><button id="czoomIn" aria-label="+">＋</button><button id="czoomOut" aria-label="-">－</button></div>
+  <aside id="cdrawer" class="drawer" hidden>
+    <button class="drawer-close" id="cdrawerClose" aria-label="×">×</button>
+    <div id="cdrawerBody" class="drawer-body"></div>
+  </aside>
+</main>
+
+<!-- 一张照片的地图 -->
+<main id="mapView" class="view" hidden>
+  <div id="board" class="board">
+    <div id="world" class="world">
+      <svg id="ground" class="layer"></svg>
+      <div id="photo" class="photo"></div>
+      <svg id="fog" class="layer fog"></svg>
+      <div id="places"></div>
+    </div>
+  </div>
+  <header class="hud">
+    <b>LookOut</b><span id="sceneLine" class="scene-line"></span>
+    <div class="hud-right">
+      <button class="ghost" id="fitBtn" data-i18n="fit"></button>
+      <button class="ghost" id="exportBtn" data-i18n="export"></button>
+      <button class="ghost" id="collectBtn" data-i18n="collection"></button>
+      <button class="ghost lang-btn"></button>
+    </div>
+  </header>
+  <aside id="progress" class="progress"></aside>
+  <div class="zoom"><button id="zoomIn" aria-label="+">＋</button><button id="zoomOut" aria-label="-">－</button></div>
+  <aside id="drawer" class="drawer" hidden>
+    <button class="drawer-close" id="drawerClose" aria-label="×">×</button>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+</main>
+
+<script src="static.js"></script>
+<script src="i18n.js"></script>
+<script src="viz.js"></script>
+<script src="panzoom.js"></script>
+<script src="app.js"></script>
+<script src="collect.js"></script>
+</body>
+</html>
