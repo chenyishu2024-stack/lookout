@@ -1,0 +1,1736 @@
+{
+ "photo": "11-ritaline.jpg",
+ "w": 1400,
+ "h": 723,
+ "scene": {
+  "zh": "一只手拿着一个白色药瓶，左边是正面，右边是背面。",
+  "en": "A hand holding a white medicine bottle: the front on the left, the back on the right."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "Ritaline L.P. 10 mg 药瓶",
+    "en": "Ritaline L.P. 10 mg bottle"
+   },
+   "box_2d": [70, 140, 960, 860],
+   "details": [
+    {
+     "label": {
+      "zh": "药名",
+      "en": "Medicine name"
+     },
+     "text": "Ritaline® L.P. 10 mg, gélule à libération prolongée",
+     "point": [543, 232],
+     "box_2d": [512, 146, 574, 318],
+     "to": "bdpm"
+    },
+    {
+     "label": {
+      "zh": "成分",
+      "en": "Active substance"
+     },
+     "text": "Chlorhydrate de méthylphénidate",
+     "point": [612, 230],
+     "box_2d": [581, 143, 643, 318],
+     "to": "mph"
+    },
+    {
+     "label": {
+      "zh": "InfectoPharm 标志",
+      "en": "InfectoPharm logo"
+     },
+     "text": "InfectoPharm",
+     "point": [730, 268],
+     "box_2d": [712, 229, 747, 307],
+     "to": "infecto"
+    },
+    {
+     "label": {
+      "zh": "批准编号",
+      "en": "Authorisation number"
+     },
+     "text": "Médicament autorisé N° : 34009 416865 3 5",
+     "point": [626, 760],
+     "box_2d": [498, 721, 754, 800],
+     "to": "cip"
+    },
+    {
+     "label": {
+      "zh": "“28 粒”",
+      "en": "“28 capsules”"
+     },
+     "text": "28 gélules",
+     "point": [662, 168],
+     "box_2d": [650, 146, 675, 190],
+     "to": "cip"
+    },
+    {
+     "label": {
+      "zh": "红色竖条",
+      "en": "Red strip"
+     },
+     "text": "RESPECTER LES DOSES PRESCRITES",
+     "point": [690, 332],
+     "box_2d": [519, 325, 858, 340]
+    },
+    {
+     "label": {
+      "zh": "竖排的编号",
+      "en": "Vertical code"
+     },
+     "text": "2280410911E02",
+     "point": [570, 138],
+     "box_2d": [518, 134, 622, 143]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一个白色塑料药瓶，里面装 28 粒 Ritaline L.P. 10 毫克缓释胶囊。我的标签上写着成分“盐酸哌甲酯”（Chlorhydrate de méthylphénidate）和公司名 InfectoPharm。右边的红色竖条写着“遵守处方剂量”（RESPECTER LES DOSES PRESCRITES）。我背面印着批准编号 34009 416865 3 5。",
+     "en": "I am a white plastic bottle holding 28 Ritaline L.P. 10 mg prolonged-release capsules. My label names the substance, methylphenidate hydrochloride (Chlorhydrate de méthylphénidate), and the company, InfectoPharm. The red strip on the right says \"keep to the prescribed dose\" (RESPECTER LES DOSES PRESCRITES). My back carries the authorisation number 34009 416865 3 5."
+    }
+   },
+   "places": {
+    "bdpm": {
+     "name": {
+      "zh": "法国药品档案",
+      "en": "French medicine record"
+     },
+     "title": {
+      "zh": "法国怎么管我",
+      "en": "How France regulates me"
+     },
+     "type": "record",
+     "record": "cis:61810983",
+     "voice": {
+      "zh": "法国的公共药品数据库里有我的一页。我 2011 年在法国获批，许可证持有人是德国黑彭海姆的 InfectoPharm。我每粒含 10 毫克盐酸哌甲酯，辅料里有 56 毫克蔗糖。我按麻醉药品管：医生开我要用防伪处方，一次最多开 28 天。每年第一张处方只能由神经科、儿科或精神科的专科医生开，之后续方哪个科的医生都能开。",
+      "en": "France's public medicines database has a page on me. I was authorised in France in 2011, and the authorisation holder is InfectoPharm of Heppenheim, Germany. Each capsule contains 10 mg of methylphenidate hydrochloride, with 56 mg of sucrose among the other ingredients. I am regulated as a narcotic: a doctor must prescribe me on a secure prescription form, for at most 28 days at a time. The first prescription each year must come from a specialist in neurology, paediatrics or psychiatry; after that, any doctor can renew it."
+     },
+     "note": {
+      "zh": "记录：法国公共药品数据库，Ritaline L.P. 10 mg 缓释胶囊，CIS 61810983；2011 年 8 月 1 日按国家程序获批；持证方 INFECTOPHARM Arzneimittel und Consilium GmbH。",
+      "en": "Record: French public medicines database, Ritaline L.P. 10 mg prolonged-release capsule, CIS 61810983; authorised 1 August 2011 by national procedure; holder INFECTOPHARM Arzneimittel und Consilium GmbH."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "哌甲酯",
+         "en": "methylphenidate"
+        },
+        "value": 10,
+        "unit": "mg"
+       },
+       {
+        "label": {
+         "zh": "蔗糖",
+         "en": "sucrose"
+        },
+        "value": 56,
+        "unit": "mg"
+       },
+       {
+        "label": {
+         "zh": "一次最多",
+         "en": "max per prescription"
+        },
+        "value": 28,
+        "unit": {
+         "zh": "天",
+         "en": "days"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "BDPM: RITALINE L.P. 10 mg, gélule à libération prolongée",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61810983/extrait"
+      }
+     ],
+     "branches": [
+      {
+       "to": "bdpmdb",
+       "label": {
+        "zh": "谁在维护这个数据库",
+        "en": "Who runs the database"
+       }
+      },
+      {
+       "to": "cip",
+       "label": {
+        "zh": "包装编号",
+        "en": "Pack code"
+       }
+      },
+      {
+       "to": "has",
+       "label": {
+        "zh": "HAS 的评价",
+        "en": "HAS assessment"
+       }
+      },
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      },
+      {
+       "to": "mph",
+       "label": {
+        "zh": "哌甲酯",
+        "en": "Methylphenidate"
+       }
+      },
+      {
+       "to": "heppenheim",
+       "label": {
+        "zh": "黑彭海姆",
+        "en": "Heppenheim"
+       }
+      }
+     ]
+    },
+    "bdpmdb": {
+     "name": {
+      "zh": "公共药品数据库",
+      "en": "Public medicines database"
+     },
+     "title": {
+      "zh": "公共药品数据库由谁维护",
+      "en": "Who runs the medicines database"
+     },
+     "type": "inst",
+     "record": "wd:Q63413192",
+     "voice": {
+      "zh": "我的资料登在法国的公共药品数据库里。这个数据库由法国药品安全局（ANSM）建设，和法国卫生高级管理局（HAS）、全国医保基金联盟（UNCAM）一起做，归卫生部主管。它收的是正在法国销售、或者三年内销售过的药。每种药都有一页，写着成分、批准和价格这些资料。",
+      "en": "My details are in France's public medicines database. It is built by the French medicines safety agency (ANSM), together with the Haute Autorité de Santé (HAS) and the national union of health insurance funds (UNCAM), under the health ministry. It covers medicines sold in France now or within the last three years. Each medicine has a page with details such as its ingredients, authorisation and price."
+     },
+     "note": {
+      "zh": "记录：公共药品数据库首页的说明（2026 年 11 月 30 日更新）：“mise en œuvre par l'ANSM … en liaison avec la HAS et l'UNCAM … sous l'égide du ministère”。",
+      "en": "Record: the note on the database's home page (updated 30 November 2026): \"mise en œuvre par l'ANSM … en liaison avec la HAS et l'UNCAM … sous l'égide du ministère\"."
+     },
+     "sources": [
+      {
+       "title": "BDPM: page d'accueil",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/"
+      },
+      {
+       "title": "Wikidata Q63413192",
+       "url": "https://www.wikidata.org/wiki/Q63413192"
+      }
+     ],
+     "branches": [
+      {
+       "to": "ansm",
+       "label": {
+        "zh": "法国药品安全局",
+        "en": "ANSM"
+       }
+      },
+      {
+       "to": "hasorg",
+       "label": {
+        "zh": "法国卫生高级管理局",
+        "en": "Haute Autorité de Santé"
+       }
+      },
+      {
+       "to": "uncam",
+       "label": {
+        "zh": "全国医保基金联盟",
+        "en": "UNCAM"
+       }
+      },
+      {
+       "to": "minsante",
+       "label": {
+        "zh": "法国卫生部",
+        "en": "French health ministry"
+       }
+      }
+     ]
+    },
+    "cip": {
+     "name": {
+      "zh": "包装编号",
+      "en": "Pack code"
+     },
+     "title": {
+      "zh": "我背面的编号说了什么",
+      "en": "What the number on my back says"
+     },
+     "type": "record",
+     "record": "cip:3400941686535",
+     "voice": {
+      "zh": "我背面的 34009 416865 3 5 是我这个包装的编号。它说明我是 28 粒装的塑料瓶，2013 年开始在药房卖。我卖 11.67 欧元，加上配药费一共 12.69 欧元。医保给报销 65%。从 2022 年起，这种编号由法国药品安全局发放。",
+      "en": "The 34009 416865 3 5 on my back is the code for my pack. It says I am the 28-capsule plastic bottle, sold in pharmacies since 2013. I cost €11.67, or €12.69 with the dispensing fee. Health insurance reimburses 65%. Since 2022, codes like this have been issued by the French medicines safety agency."
+     },
+     "note": {
+      "zh": "记录：公共药品数据库，CIP 3400941686535：高密度聚乙烯（PEHD）瓶，28 粒，2013 年 2 月 11 日开始销售；药价 11.67 欧元，配药费 1.02 欧元。ANSM 2022 年 1 月 28 日的公告：ANSM 给每个新批准的药品包装发一个 13 位的 CIP 码。",
+      "en": "Record: public medicines database, CIP 3400941686535: HDPE bottle of 28, on sale since 11 February 2013; price €11.67, dispensing fee €1.02. ANSM notice of 28 January 2022: ANSM assigns a 13-digit CIP code to each pack of a newly authorised medicine."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "药价",
+         "en": "price"
+        },
+        "value": 11.67,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "配药费",
+         "en": "dispensing fee"
+        },
+        "value": 1.02,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "合计",
+         "en": "total"
+        },
+        "value": 12.69,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "报销",
+         "en": "reimbursed"
+        },
+        "value": 65,
+        "unit": "%"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "BDPM: RITALINE L.P. 10 mg, présentations",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61810983/extrait#presentations"
+      },
+      {
+       "title": "ANSM: Codification des médicaments à usage humain (2022)",
+       "url": "https://ansm.sante.fr/actualites/codification-des-medicaments-a-usage-humain-lansm-et-le-club-interpharmaceutique-acteurs-de-la-delivrance-des-codes-cip-et-ucd"
+      }
+     ],
+     "branches": [
+      {
+       "to": "ansm",
+       "label": {
+        "zh": "法国药品安全局",
+        "en": "ANSM"
+       }
+      },
+      {
+       "to": "uncam",
+       "label": {
+        "zh": "全国医保基金联盟",
+        "en": "UNCAM"
+       }
+      }
+     ]
+    },
+    "has": {
+     "name": {
+      "zh": "HAS 的评价",
+      "en": "HAS assessment"
+     },
+     "title": {
+      "zh": "HAS 给我打的两项分",
+      "en": "How HAS rated me"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "法国卫生高级管理局（HAS）评过我两项。第一项是医疗价值（SMR），用来判断该不该给我报销，我得的是“重要”。第二项是和已有的药比有没有进步（ASMR），分一到五级。我是第五级，意思是没有进步。",
+      "en": "France's Haute Autorité de Santé (HAS) has rated me on two counts. The first is medical benefit (SMR), used to judge whether I should be reimbursed; I was rated \"important\". The second is improvement over existing treatments (ASMR), graded from I to V. I am at V, which means no improvement."
+     },
+     "note": {
+      "zh": "记录：HAS 对 Ritaline 和 Ritaline L.P. 的评价页：SMR“重要”，见 2018 年 12 月 12 日、2020 年 6 月 24 日和 2021 年 11 月 17 日的意见；ASMR V，见 2012 年 1 月 4 日和 2021 年 11 月 17 日的意见。SMR 和 ASMR 的意思见 HAS《理解药品评估》页：SMR 用来判断报销是否合理，ASMR 是定价的依据之一，V 表示没有进步。",
+      "en": "Record: HAS page on Ritaline and Ritaline L.P.: SMR \"important\" in opinions of 12 December 2018, 24 June 2020 and 17 November 2021; ASMR V in opinions of 4 January 2012 and 17 November 2021. What SMR and ASMR mean is from the HAS page on understanding medicine assessment: SMR judges whether reimbursement is justified, ASMR is one basis for the price, and V means no progress."
+     },
+     "data": {
+      "type": "timeline",
+      "items": [
+       {
+        "year": "2012",
+        "label": {
+         "zh": "ASMR V",
+         "en": "ASMR V"
+        }
+       },
+       {
+        "year": "2018",
+        "label": {
+         "zh": "SMR 重要",
+         "en": "SMR important"
+        }
+       },
+       {
+        "year": "2020",
+        "label": {
+         "zh": "重新评估",
+         "en": "Re-assessed"
+        }
+       },
+       {
+        "year": "2021",
+        "label": {
+         "zh": "扩大适应症",
+         "en": "Indication extended"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "HAS: RITALINE – RITALINE LP (méthylphénidate)",
+       "url": "https://www.has-sante.fr/jcms/pprd_2982913/fr/ritaline-ritaline-lp-methylphenidate-chlorhydrate-de"
+      },
+      {
+       "title": "HAS: Comprendre l'évaluation des médicaments",
+       "url": "https://has-sante.fr/jcms/c_412115/fr/comprendre-l-evaluation-des-medicaments#smr"
+      }
+     ],
+     "branches": [
+      {
+       "to": "hasorg",
+       "label": {
+        "zh": "法国卫生高级管理局",
+        "en": "Haute Autorité de Santé"
+       }
+      }
+     ]
+    },
+    "hasorg": {
+     "name": {
+      "zh": "HAS",
+      "en": "HAS"
+     },
+     "title": {
+      "zh": "HAS：给药品打分的机构",
+      "en": "HAS, which rates medicines"
+     },
+     "type": "inst",
+     "record": "wd:Q3128526",
+     "employees": {
+      "value": 434,
+      "year": 2022,
+      "source": {
+       "title": "Wikidata Q3128526",
+       "url": "https://www.wikidata.org/wiki/Q3128526"
+      }
+     },
+     "voice": {
+      "zh": "给我打分的是法国卫生高级管理局（HAS）。它是法国独立的公共卫生机构，2004 年成立。药品在法国批准上市以后，由它评估该不该报销。它的评估也是定价的依据之一。",
+      "en": "The body that rated me is the Haute Autorité de Santé (HAS). It is an independent French public health agency, founded in 2004. After a medicine is authorised in France, HAS assesses whether it should be reimbursed. Its assessment is also one of the bases for the price."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q3128526：2004 年 8 月 13 日成立，雇员 434 人（2022 年）。",
+      "en": "Record: Wikidata Q3128526: founded 13 August 2004; 434 employees (2022)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q3128526",
+       "url": "https://www.wikidata.org/wiki/Q3128526"
+      },
+      {
+       "title": "HAS: Comprendre l'évaluation des médicaments",
+       "url": "https://has-sante.fr/jcms/c_412115/fr/comprendre-l-evaluation-des-medicaments"
+      }
+     ],
+     "org": true
+    },
+    "ansm": {
+     "name": {
+      "zh": "ANSM",
+      "en": "ANSM"
+     },
+     "title": {
+      "zh": "ANSM：管药品安全的机构",
+      "en": "ANSM, the medicines safety agency"
+     },
+     "type": "inst",
+     "record": "wd:Q392516",
+     "voice": {
+      "zh": "法国药品安全局（ANSM）和我有三处关系。它建设了登着我资料的公共药品数据库。它给新批准的药品包装发编号。2024 年我这一系列缺货时，是它同意从瑞典调药。它 2012 年成立，归法国卫生部管。",
+      "en": "The French medicines safety agency (ANSM) touches me in three ways. It built the public medicines database that holds my details. It issues the codes for newly authorised medicine packs. In 2024, when my range ran short, it agreed to bring in packs meant for Sweden. It was founded in 2012 and reports to the French health ministry."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q392516：2012 年 5 月 1 日成立；上级机构：法国劳动、卫生与团结部。",
+      "en": "Record: Wikidata Q392516: founded 1 May 2012; parent organisation: the Ministry of Labour, Health and Solidarity."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q392516",
+       "url": "https://www.wikidata.org/wiki/Q392516"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "minsante",
+       "label": {
+        "zh": "法国卫生部",
+        "en": "French health ministry"
+       }
+      },
+      {
+       "to": "bdpmdb",
+       "label": {
+        "zh": "谁在维护这个数据库",
+        "en": "Who runs the database"
+       }
+      },
+      {
+       "to": "shortage",
+       "label": {
+        "zh": "2024 年的缺货",
+        "en": "The 2024 shortage"
+       }
+      }
+     ]
+    },
+    "mph": {
+     "name": {
+      "zh": "哌甲酯",
+      "en": "Methylphenidate"
+     },
+     "title": {
+      "zh": "哌甲酯：用 Rita 命名的药",
+      "en": "Methylphenidate, named after Rita"
+     },
+     "type": "record",
+     "record": "wd:Q422112",
+     "voice": {
+      "zh": "我标签上的 Chlorhydrate de méthylphénidate 就是盐酸哌甲酯。1944 年，化学家 Leandro Panizzon 在巴塞尔为汽巴（Ciba）公司工作时第一次合成了它。他在自己和妻子 Marguerite 身上试过这种药。Marguerite 的昵称是 Rita，他用这个昵称给药取名 Ritalin。我叫 Ritaline，我猜是同一个名字在法国的写法。在国际上，哌甲酯列在《精神药物公约》的附表二。",
+      "en": "The Chlorhydrate de méthylphénidate on my label is methylphenidate hydrochloride. In 1944 the chemist Leandro Panizzon first made it in Basel, while working for the company Ciba. He tried it on himself and on his wife Marguerite. Her nickname was Rita, and he named the drug Ritalin after her. I am called Ritaline; I guess it is the same name, spelled the French way. Internationally, methylphenidate is in Schedule II of the Convention on Psychotropic Substances."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Methylphenidate；Le News 2019 年 8 月 23 日的文章：“Panizzon decided to name the drug Ritalin after his wife.”",
+      "en": "Record: English Wikipedia, Methylphenidate; Le News, 23 August 2019: \"Panizzon decided to name the drug Ritalin after his wife.\""
+     },
+     "data": {
+      "type": "timeline",
+      "items": [
+       {
+        "year": "1944",
+        "label": {
+         "zh": "首次合成",
+         "en": "First synthesised"
+        }
+       },
+       {
+        "year": "1954",
+        "label": {
+         "zh": "报告为兴奋剂",
+         "en": "Reported as stimulant"
+        }
+       },
+       {
+        "year": "1955",
+        "label": {
+         "zh": "美国批准",
+         "en": "US approval"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Methylphenidate",
+       "url": "https://en.wikipedia.org/wiki/Methylphenidate"
+      },
+      {
+       "title": "Wikidata Q422112",
+       "url": "https://www.wikidata.org/wiki/Q422112"
+      },
+      {
+       "title": "Le News: Swiss fact – Ritalin was invented in Switzerland (2019)",
+       "url": "https://lenews.ch/2019/08/23/swiss-fact-ritalin-was-invented-in-switzerland/"
+      }
+     ],
+     "branches": [
+      {
+       "to": "panizzon",
+       "label": {
+        "zh": "Panizzon 夫妇",
+        "en": "The Panizzons"
+       }
+      },
+      {
+       "to": "ciba",
+       "label": {
+        "zh": "汽巴（Ciba）",
+        "en": "Ciba"
+       }
+      },
+      {
+       "to": "basel",
+       "label": {
+        "zh": "巴塞尔",
+        "en": "Basel"
+       }
+      },
+      {
+       "to": "cps",
+       "label": {
+        "zh": "精神药物公约",
+        "en": "Convention on Psychotropic Substances"
+       }
+      }
+     ]
+    },
+    "panizzon": {
+     "name": {
+      "zh": "Panizzon 夫妇",
+      "en": "The Panizzons"
+     },
+     "title": {
+      "zh": "Panizzon 夫妇",
+      "en": "The Panizzons"
+     },
+     "type": "inst",
+     "wall": true,
+     "voice": {
+      "zh": "合成哌甲酯的 Leandro Panizzon 和他的妻子 Marguerite，我没有找到他们自己的记录。维基数据和维基百科里都没有他们的条目，我只在讲哌甲酯的文章里见到他们的名字。",
+      "en": "I found no record of their own for Leandro Panizzon, who made methylphenidate, or for his wife Marguerite. Neither Wikidata nor Wikipedia has an entry on them; their names appear only in articles about methylphenidate."
+     }
+    },
+    "ciba": {
+     "name": {
+      "zh": "汽巴",
+      "en": "Ciba"
+     },
+     "title": {
+      "zh": "汽巴：最早卖哌甲酯的公司",
+      "en": "Ciba, the first to sell methylphenidate"
+     },
+     "type": "own",
+     "record": "hls:041886",
+     "employees": {
+      "value": 30000,
+      "year": 1970,
+      "source": {
+       "title": "Historisches Lexikon der Schweiz: Ciba",
+       "url": "https://hls-dhs-dss.ch/de/articles/041886/2021-03-30/"
+      }
+     },
+     "voice": {
+      "zh": "最早卖我这种药的，是巴塞尔的化工公司汽巴（Ciba）。它 1859 年从一家染料厂起家，1884 年改成股份公司，名字缩写成 Ciba。1900 年它开了药品部门。1970 年它和另一家巴塞尔公司嘉基（Geigy）合并，成了汽巴-嘉基。",
+      "en": "The first company to sell my substance was Ciba, a chemical company in Basel. It began as a dye works in 1859 and became a joint-stock company in 1884, under a name abbreviated to Ciba. It opened a pharmaceuticals department in 1900. In 1970 it merged with Geigy, another Basel firm, to form Ciba-Geigy."
+     },
+     "note": {
+      "zh": "记录：瑞士历史辞典“Ciba”条目：全名 Gesellschaft für Chemische Industrie in Basel；1939 年约 5,700 名员工，1970 年全球超过 30,000 名。",
+      "en": "Record: Historical Dictionary of Switzerland, \"Ciba\": full name Gesellschaft für Chemische Industrie in Basel; about 5,700 staff in 1939 and over 30,000 worldwide in 1970."
+     },
+     "sources": [
+      {
+       "title": "Historisches Lexikon der Schweiz: Ciba",
+       "url": "https://hls-dhs-dss.ch/de/articles/041886/2021-03-30/"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "basel",
+       "label": {
+        "zh": "巴塞尔",
+        "en": "Basel"
+       }
+      },
+      {
+       "to": "cibageigy",
+       "label": {
+        "zh": "汽巴-嘉基",
+        "en": "Ciba-Geigy"
+       }
+      }
+     ]
+    },
+    "cibageigy": {
+     "name": {
+      "zh": "汽巴-嘉基",
+      "en": "Ciba-Geigy"
+     },
+     "title": {
+      "zh": "汽巴-嘉基：两家巴塞尔公司合成一家",
+      "en": "Ciba-Geigy, two Basel firms in one"
+     },
+     "type": "own",
+     "record": "wd:Q21278763",
+     "voice": {
+      "zh": "汽巴和嘉基合并以后，叫汽巴-嘉基，总部在巴塞尔。合并的年份，瑞士历史辞典写的是 1970 年，维基数据记的是 1971 年。1996 年，汽巴-嘉基又和山德士（Sandoz）合并，成了诺华。",
+      "en": "After Ciba and Geigy merged, the company was called Ciba-Geigy, based in Basel. The Historical Dictionary of Switzerland dates the merger to 1970; Wikidata records 1971. In 1996 Ciba-Geigy merged again, with Sandoz, to form Novartis."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q21278763（成立 1971 年，总部巴塞尔）；瑞士历史辞典“Ciba”条目（1970 年合并，1996 年和山德士合并成诺华）。",
+      "en": "Record: Wikidata Q21278763 (founded 1971, based in Basel); Historical Dictionary of Switzerland, \"Ciba\" (merged 1970; merged with Sandoz into Novartis in 1996)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q21278763",
+       "url": "https://www.wikidata.org/wiki/Q21278763"
+      },
+      {
+       "title": "Historisches Lexikon der Schweiz: Ciba (1970)",
+       "url": "https://hls-dhs-dss.ch/de/articles/041886/2021-03-30/#1970"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "geigy",
+       "label": {
+        "zh": "嘉基（Geigy）",
+        "en": "Geigy"
+       }
+      },
+      {
+       "to": "sandoz",
+       "label": {
+        "zh": "山德士",
+        "en": "Sandoz"
+       }
+      },
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      },
+      {
+       "to": "ciba",
+       "label": {
+        "zh": "汽巴（Ciba）",
+        "en": "Ciba"
+       }
+      }
+     ]
+    },
+    "novartis": {
+     "name": {
+      "zh": "诺华",
+      "en": "Novartis"
+     },
+     "title": {
+      "zh": "诺华：汽巴的后身",
+      "en": "Novartis, where Ciba ended up"
+     },
+     "type": "own",
+     "record": "wd:Q507154",
+     "employees": {
+      "value": 119418,
+      "year": "",
+      "source": {
+       "title": "Wikidata Q507154",
+       "url": "https://www.wikidata.org/wiki/Q507154"
+      }
+     },
+     "voice": {
+      "zh": "最早卖我这种药的汽巴，现在是诺华的一部分。诺华是 1996 年由汽巴-嘉基和山德士合并成的，总部在巴塞尔。它在瑞士证券交易所和纽约证券交易所上市。2022 年，诺华把 Ritalin LA 胶囊在欧洲的权利卖给了 InfectoPharm。",
+      "en": "Ciba, which first sold my substance, is now part of Novartis. Novartis was formed in 1996 when Ciba-Geigy and Sandoz merged, and it is based in Basel. It is listed on the SIX Swiss Exchange and the New York Stock Exchange. In 2022 Novartis sold the European rights to Ritalin LA capsules to InfectoPharm."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q507154（成立 1996 年；雇员 119,418 人，没有标日期）。Contract Pharma 2022 年 5 月的报道：“Novartis recently divested European rights to Ritalin LA capsules to InfectoPharm.”",
+      "en": "Record: Wikidata Q507154 (founded 1996; 119,418 employees, undated). Contract Pharma, May 2022: \"Novartis recently divested European rights to Ritalin LA capsules to InfectoPharm.\""
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q507154",
+       "url": "https://www.wikidata.org/wiki/Q507154"
+      },
+      {
+       "title": "Contract Pharma: Societal CDMO enters manufacturing supply agreement with InfectoPharm (2022)",
+       "url": "https://www.contractpharma.com/breaking-news/societal-cdmo-enters-manufacturing-supply-agreement-with-infectopharm/"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      },
+      {
+       "to": "sandoz",
+       "label": {
+        "zh": "山德士",
+        "en": "Sandoz"
+       }
+      },
+      {
+       "to": "basel",
+       "label": {
+        "zh": "巴塞尔",
+        "en": "Basel"
+       }
+      },
+      {
+       "to": "six",
+       "label": {
+        "zh": "瑞士证券交易所",
+        "en": "SIX Swiss Exchange"
+       }
+      },
+      {
+       "to": "nyse",
+       "label": {
+        "zh": "纽约证券交易所",
+        "en": "New York Stock Exchange"
+       }
+      },
+      {
+       "to": "ciba",
+       "label": {
+        "zh": "汽巴（Ciba）",
+        "en": "Ciba"
+       }
+      },
+      {
+       "to": "cibageigy",
+       "label": {
+        "zh": "汽巴-嘉基",
+        "en": "Ciba-Geigy"
+       }
+      }
+     ]
+    },
+    "sandoz": {
+     "name": {
+      "zh": "山德士",
+      "en": "Sandoz"
+     },
+     "title": {
+      "zh": "山德士：和汽巴-嘉基合成诺华的公司",
+      "en": "Sandoz, the other half of Novartis"
+     },
+     "type": "inst",
+     "record": "wp:Sandoz",
+     "employees": {
+      "value": 23848,
+      "year": 2023,
+      "source": {
+       "title": "Wikipedia: Sandoz",
+       "url": "https://en.wikipedia.org/wiki/Sandoz"
+      }
+     },
+     "voice": {
+      "zh": "诺华的另一半是山德士。它 1886 年在巴塞尔创办。1996 年它和汽巴-嘉基合并成诺华。2023 年诺华把它拆了出去，它又成了一家独立的公司，在瑞士证券交易所上市。",
+      "en": "The other half of Novartis was Sandoz. It was founded in Basel in 1886. In 1996 it merged with Ciba-Geigy to form Novartis. In 2023 Novartis spun it off, and it became an independent company again, listed on the SIX Swiss Exchange."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Sandoz：1996 年 12 月 20 日和汽巴-嘉基合并成诺华；2023 年 10 月 4 日拆分完成；雇员 23,848 人（2023 年）；创办人 Alfred Kern 和 Edouard Sandoz。",
+      "en": "Record: English Wikipedia, Sandoz: merged with Ciba-Geigy into Novartis on 20 December 1996; spin-off completed 4 October 2023; 23,848 employees (2023); founded by Alfred Kern and Edouard Sandoz."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Sandoz",
+       "url": "https://en.wikipedia.org/wiki/Sandoz"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "basel",
+       "label": {
+        "zh": "巴塞尔",
+        "en": "Basel"
+       }
+      },
+      {
+       "to": "six",
+       "label": {
+        "zh": "瑞士证券交易所",
+        "en": "SIX Swiss Exchange"
+       }
+      },
+      {
+       "to": "cibageigy",
+       "label": {
+        "zh": "汽巴-嘉基",
+        "en": "Ciba-Geigy"
+       }
+      },
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      }
+     ]
+    },
+    "geigy": {
+     "name": {
+      "zh": "嘉基",
+      "en": "Geigy"
+     },
+     "title": {
+      "zh": "嘉基：和汽巴合并的另一家",
+      "en": "Geigy, the firm that merged with Ciba"
+     },
+     "type": "inst",
+     "record": "smg:cp42177",
+     "voice": {
+      "zh": "和汽巴合并的是巴塞尔的嘉基（J. R. Geigy）。它 1857 年从一座磨坊和染料提取厂起家，1859 年开始生产合成染料品红。1938 年它开始生产药品。1970 年它和汽巴合并成汽巴-嘉基。",
+      "en": "The firm that merged with Ciba was J. R. Geigy of Basel. It began in 1857 with a mill and a dye-extraction plant, and started making the synthetic dye fuchsine in 1859. It began making pharmaceuticals in 1938. In 1970 it merged with Ciba to form Ciba-Geigy."
+     },
+     "note": {
+      "zh": "记录：英国科学博物馆集团的藏品资料“J R Geigy SA, 1857–1970”：染料制造商，在巴塞尔；1857 年由 Johann Rudolf Geigy Merian 和 Johann Müller-Pack 建厂；1901 年改为股份公司。英文维基百科的 J. R. Geigy 条目会直接转到诺华。",
+      "en": "Record: Science Museum Group collection, \"J R Geigy SA, 1857–1970\": dyestuff manufacturer in Basel; plant built in 1857 by Johann Rudolf Geigy Merian and Johann Müller-Pack; incorporated in 1901. The English Wikipedia entry for J. R. Geigy redirects to Novartis."
+     },
+     "sources": [
+      {
+       "title": "Science Museum Group: J R Geigy SA, 1857–1970",
+       "url": "https://collection.sciencemuseumgroup.org.uk/people/cp42177/j-r-geigy-sa"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "basel",
+       "label": {
+        "zh": "巴塞尔",
+        "en": "Basel"
+       }
+      },
+      {
+       "to": "ciba",
+       "label": {
+        "zh": "汽巴（Ciba）",
+        "en": "Ciba"
+       }
+      },
+      {
+       "to": "cibageigy",
+       "label": {
+        "zh": "汽巴-嘉基",
+        "en": "Ciba-Geigy"
+       }
+      }
+     ]
+    },
+    "basel": {
+     "name": {
+      "zh": "巴塞尔",
+      "en": "Basel"
+     },
+     "title": {
+      "zh": "巴塞尔",
+      "en": "Basel"
+     },
+     "type": "place",
+     "record": "wd:Q78",
+     "voice": {
+      "zh": "哌甲酯 1944 年在巴塞尔合成。汽巴、山德士和诺华的总部都在这里。巴塞尔是瑞士莱茵河边的城市，属于巴塞尔城市州。",
+      "en": "Methylphenidate was first made in Basel in 1944. Ciba, Sandoz and Novartis are all based here. Basel is a Swiss city on the Rhine, in the canton of Basel-Stadt."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q78。",
+      "en": "Record: Wikidata Q78."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q78",
+       "url": "https://www.wikidata.org/wiki/Q78"
+      }
+     ],
+     "branches": [
+      {
+       "to": "ciba",
+       "label": {
+        "zh": "汽巴（Ciba）",
+        "en": "Ciba"
+       }
+      },
+      {
+       "to": "sandoz",
+       "label": {
+        "zh": "山德士",
+        "en": "Sandoz"
+       }
+      },
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      }
+     ]
+    },
+    "six": {
+     "name": {
+      "zh": "瑞士证券交易所",
+      "en": "SIX Swiss Exchange"
+     },
+     "title": {
+      "zh": "瑞士证券交易所",
+      "en": "SIX Swiss Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q661834",
+     "voice": {
+      "zh": "诺华和山德士的股票都在瑞士证券交易所交易。它是瑞士最主要的证券交易所。",
+      "en": "Shares of Novartis and Sandoz trade on the SIX Swiss Exchange. It is Switzerland's main stock exchange."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q661834（成立 1873 年；雇员 550 人，2019 年 12 月 31 日）。",
+      "en": "Record: Wikidata Q661834 (founded 1873; 550 employees, 31 December 2019)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q661834",
+       "url": "https://www.wikidata.org/wiki/Q661834"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      },
+      {
+       "to": "sandoz",
+       "label": {
+        "zh": "山德士",
+        "en": "Sandoz"
+       }
+      }
+     ]
+    },
+    "nyse": {
+     "name": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "title": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q13677",
+     "voice": {
+      "zh": "诺华的股票也在纽约证券交易所交易。它是美国的证券交易所，1792 年成立。",
+      "en": "Novartis shares also trade on the New York Stock Exchange. It is an American stock exchange, founded in 1792."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q13677（成立 1792 年 5 月 17 日）。",
+      "en": "Record: Wikidata Q13677 (founded 17 May 1792)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q13677",
+       "url": "https://www.wikidata.org/wiki/Q13677"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      }
+     ]
+    },
+    "infecto": {
+     "name": {
+      "zh": "InfectoPharm",
+      "en": "InfectoPharm"
+     },
+     "title": {
+      "zh": "InfectoPharm：现在卖我的公司",
+      "en": "InfectoPharm, which sells me now"
+     },
+     "type": "own",
+     "record": "wd:Q100421307",
+     "employees": {
+      "value": 239,
+      "year": 2021,
+      "source": {
+       "title": "Wikipedia (de): Infectopharm",
+       "url": "https://de.wikipedia.org/wiki/Infectopharm"
+      }
+     },
+     "voice": {
+      "zh": "我标签上印着 InfectoPharm。从 2022 年 5 月起，Ritalin 系列由它来卖。它是家族企业，1988 年由 Monika 和 Manfred Zöller 在魏恩海姆创办。1995 年它搬到黑彭海姆。2020 年起，公司由 Philipp Zöller 领导。2021 年它有 239 名员工，营业额约 2 亿欧元。",
+      "en": "My label says InfectoPharm. Since May 2022 it has sold the Ritalin range. It is a family company, founded in Weinheim in 1988 by Monika and Manfred Zöller. In 1995 it moved to Heppenheim. Since 2020 it has been run by Philipp Zöller. In 2021 it had 239 employees and revenue of about €200 million."
+     },
+     "note": {
+      "zh": "记录：德文维基百科 Infectopharm：2022 年 5 月 1 日起接手 Ritalin 系列的销售；2021 年营业额 2.004 亿欧元。",
+      "en": "Record: German Wikipedia, Infectopharm: took over sales of the Ritalin range on 1 May 2022; revenue €200.4 million in 2021."
+     },
+     "data": {
+      "type": "timeline",
+      "items": [
+       {
+        "year": "1988",
+        "label": {
+         "zh": "魏恩海姆创立",
+         "en": "Founded in Weinheim"
+        }
+       },
+       {
+        "year": "1995",
+        "label": {
+         "zh": "搬到黑彭海姆",
+         "en": "Moves to Heppenheim"
+        }
+       },
+       {
+        "year": "2022",
+        "label": {
+         "zh": "接手 Ritalin",
+         "en": "Takes over Ritalin"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Wikipedia (de): Infectopharm",
+       "url": "https://de.wikipedia.org/wiki/Infectopharm"
+      },
+      {
+       "title": "Wikidata Q100421307",
+       "url": "https://www.wikidata.org/wiki/Q100421307"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "weinheim",
+       "label": {
+        "zh": "魏恩海姆",
+        "en": "Weinheim"
+       }
+      },
+      {
+       "to": "heppenheim",
+       "label": {
+        "zh": "黑彭海姆",
+        "en": "Heppenheim"
+       }
+      },
+      {
+       "to": "zoller",
+       "label": {
+        "zh": "Zöller 一家",
+        "en": "The Zöller family"
+       }
+      },
+      {
+       "to": "infectofr",
+       "label": {
+        "zh": "InfectoPharm 法国公司",
+        "en": "InfectoPharm France"
+       }
+      },
+      {
+       "to": "societal",
+       "label": {
+        "zh": "Societal CDMO",
+        "en": "Societal CDMO"
+       }
+      }
+     ]
+    },
+    "zoller": {
+     "name": {
+      "zh": "Zöller 一家",
+      "en": "The Zöller family"
+     },
+     "title": {
+      "zh": "Zöller 一家",
+      "en": "The Zöller family"
+     },
+     "type": "own",
+     "wall": true,
+     "voice": {
+      "zh": "创办和领导 InfectoPharm 的 Monika、Manfred 和 Philipp Zöller，我没有找到他们自己的记录。德文维基百科只在 InfectoPharm 的条目里提到他们。",
+      "en": "I found no records of their own for Monika, Manfred and Philipp Zöller, who founded and run InfectoPharm. German Wikipedia mentions them only in its entry on the company."
+     }
+    },
+    "weinheim": {
+     "name": {
+      "zh": "魏恩海姆",
+      "en": "Weinheim"
+     },
+     "title": {
+      "zh": "魏恩海姆",
+      "en": "Weinheim"
+     },
+     "type": "place",
+     "record": "wd:Q7050",
+     "voice": {
+      "zh": "InfectoPharm 1988 年在魏恩海姆创办。魏恩海姆是德国巴登-符腾堡州莱茵-内卡县的一个城市。",
+      "en": "InfectoPharm was founded in Weinheim in 1988. Weinheim is a town in the Rhine-Neckar district of Baden-Württemberg, Germany."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q7050。",
+      "en": "Record: Wikidata Q7050."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q7050",
+       "url": "https://www.wikidata.org/wiki/Q7050"
+      }
+     ],
+     "branches": [
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      }
+     ]
+    },
+    "heppenheim": {
+     "name": {
+      "zh": "黑彭海姆",
+      "en": "Heppenheim"
+     },
+     "title": {
+      "zh": "黑彭海姆",
+      "en": "Heppenheim"
+     },
+     "type": "place",
+     "record": "wd:Q524407",
+     "voice": {
+      "zh": "我的许可证持有人 InfectoPharm 在黑彭海姆。黑彭海姆是德国黑森州贝格施特拉瑟县的县城。",
+      "en": "InfectoPharm, the holder of my authorisation, is in Heppenheim. Heppenheim is the seat of the Bergstraße district in Hesse, Germany."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q524407。",
+      "en": "Record: Wikidata Q524407."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q524407",
+       "url": "https://www.wikidata.org/wiki/Q524407"
+      }
+     ],
+     "branches": [
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      }
+     ]
+    },
+    "infectofr": {
+     "name": {
+      "zh": "InfectoPharm 法国公司",
+      "en": "InfectoPharm France"
+     },
+     "title": {
+      "zh": "InfectoPharm 法国公司",
+      "en": "InfectoPharm France"
+     },
+     "type": "own",
+     "record": "siren:979175510",
+     "voice": {
+      "zh": "2024 年给法国医生写缺货信的，是 InfectoPharm 在法国的公司。它 2023 年在法国登记，做药品批发。企业名录里，它的总裁一栏写的就是德国的 InfectoPharm。2024 年它登记的雇员是 6 到 9 人，2025 年营业额约 1,950 万欧元。",
+      "en": "The 2024 shortage letter to French doctors came from InfectoPharm's French company. It was registered in France in 2023, as a wholesaler of pharmaceuticals. In the company register, its president is the German InfectoPharm company itself. In 2024 it reported 6 to 9 employees, and in 2025 revenue of about €19.5 million."
+     },
+     "note": {
+      "zh": "记录：法国企业名录，INFECTOPHARM FRANCE（SIREN 979 175 510），简化股份公司，2023 年 9 月 4 日成立，地址在 Chaponnay 的 Marius Berliet 大道 90 号，主营药品批发（46.46Z）；2025 年营业额 19,540,160 欧元，净利润 899,179 欧元。",
+      "en": "Record: French company register, INFECTOPHARM FRANCE (SIREN 979 175 510), simplified joint-stock company, created 4 September 2023, 90 avenue Marius Berliet, Chaponnay, wholesale of pharmaceuticals (46.46Z); 2025 revenue €19,540,160, net profit €899,179."
+     },
+     "sources": [
+      {
+       "title": "Annuaire des entreprises: 979175510",
+       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/979175510"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "shortage",
+       "label": {
+        "zh": "2024 年的缺货",
+        "en": "The 2024 shortage"
+       }
+      },
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      }
+     ]
+    },
+    "societal": {
+     "name": {
+      "zh": "Societal",
+      "en": "Societal"
+     },
+     "title": {
+      "zh": "Societal：在美国做 Ritalin LA 的工厂",
+      "en": "Societal, which makes Ritalin LA in the US"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "Societal CDMO 是美国的一家药品代工公司。2022 年 5 月，它和 InfectoPharm 签了三年的协议，在欧洲为它供应 Ritalin LA 胶囊。在这之前，它长期是诺华 Ritalin LA 的全球独家供应商。它的工厂在佐治亚州盖恩斯维尔和加州圣迭戈。记录没有说 Ritalin LA 和我是不是同一种药。",
+      "en": "Societal CDMO is an American contract drug manufacturer. In May 2022 it signed a three-year agreement to supply Ritalin LA capsules to InfectoPharm in Europe. Before that, it had long been Novartis's exclusive global supplier of Ritalin LA. Its plants are in Gainesville, Georgia, and San Diego, California. The records do not say whether Ritalin LA is the same medicine as me."
+     },
+     "note": {
+      "zh": "记录：Societal CDMO 的新闻稿（2022 年 5 月 5 日）：协议到 2025 年 4 月，2023 年以前是独家；两处厂房一共 14.5 万平方英尺。新闻稿没有写哪个工厂生产。",
+      "en": "Record: Societal CDMO press release (5 May 2022): agreement through April 2025, exclusive until 2023; 145,000 sq ft at the two sites. The release does not say which site makes it."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "协议年限",
+         "en": "agreement"
+        },
+        "value": 3,
+        "unit": {
+         "zh": "年",
+         "en": "years"
+        }
+       },
+       {
+        "label": {
+         "zh": "厂房面积",
+         "en": "floor space"
+        },
+        "value": 145000,
+        "unit": "ft²"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Outsourced Pharma: Societal CDMO signs three-year supply agreement with Infectopharm (2022)",
+       "url": "https://www.outsourcedpharma.com/doc/societal-cdmo-signs-three-year-manufacturing-supply-infectopharm-ritalin-europe-0001"
+      },
+      {
+       "title": "Contract Pharma: Societal CDMO and Novartis",
+       "url": "https://www.contractpharma.com/breaking-news/societal-cdmo-enters-manufacturing-supply-agreement-with-infectopharm/#novartis"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "gainesville",
+       "label": {
+        "zh": "盖恩斯维尔",
+        "en": "Gainesville"
+       }
+      },
+      {
+       "to": "sandiego",
+       "label": {
+        "zh": "圣迭戈",
+        "en": "San Diego"
+       }
+      },
+      {
+       "to": "novartis",
+       "label": {
+        "zh": "诺华",
+        "en": "Novartis"
+       }
+      },
+      {
+       "to": "infecto",
+       "label": {
+        "zh": "InfectoPharm",
+        "en": "InfectoPharm"
+       }
+      }
+     ]
+    },
+    "gainesville": {
+     "name": {
+      "zh": "盖恩斯维尔",
+      "en": "Gainesville"
+     },
+     "title": {
+      "zh": "盖恩斯维尔",
+      "en": "Gainesville"
+     },
+     "type": "place",
+     "record": "wd:Q651051",
+     "voice": {
+      "zh": "Societal 的一个工厂在盖恩斯维尔。它是美国佐治亚州霍尔县的县城。",
+      "en": "One of Societal's plants is in Gainesville. It is the seat of Hall County, Georgia, in the United States."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q651051。",
+      "en": "Record: Wikidata Q651051."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q651051",
+       "url": "https://www.wikidata.org/wiki/Q651051"
+      }
+     ],
+     "branches": [
+      {
+       "to": "societal",
+       "label": {
+        "zh": "Societal CDMO",
+        "en": "Societal CDMO"
+       }
+      }
+     ]
+    },
+    "sandiego": {
+     "name": {
+      "zh": "圣迭戈",
+      "en": "San Diego"
+     },
+     "title": {
+      "zh": "圣迭戈",
+      "en": "San Diego"
+     },
+     "type": "place",
+     "record": "wd:Q16552",
+     "voice": {
+      "zh": "Societal 的另一个工厂在圣迭戈。它是美国加利福尼亚州的第二大城市。",
+      "en": "Societal's other plant is in San Diego, the second-largest city in California."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q16552。",
+      "en": "Record: Wikidata Q16552."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q16552",
+       "url": "https://www.wikidata.org/wiki/Q16552"
+      }
+     ],
+     "branches": [
+      {
+       "to": "societal",
+       "label": {
+        "zh": "Societal CDMO",
+        "en": "Societal CDMO"
+       }
+      }
+     ]
+    },
+    "shortage": {
+     "name": {
+      "zh": "2024 年的缺货",
+      "en": "The 2024 shortage"
+     },
+     "title": {
+      "zh": "瑞典的胶囊来补法国的缺货",
+      "en": "Swedish capsules fill a French shortage"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "2024 年，和我同一系列的 20、30、40 毫克缺货了。我是 10 毫克，不在其中。InfectoPharm 法国公司临时拿来原本发往瑞典的 Ritalin 缓释胶囊，这个名字比我少一个 e。它们和法国的胶囊在同一家德国工厂生产，成分、剂量和释放方式都相同。不同的是一盒 30 粒。这种药按麻醉药品管，一次最多给 28 天的量，所以药剂师要拆开盒子，按处方数出来。法国药品安全局同意了这样做。",
+      "en": "In 2024 the 20, 30 and 40 mg strengths of my range ran short. I am 10 mg, so I was not one of them. InfectoPharm's French company temporarily brought in Ritalin prolonged-release capsules meant for Sweden, a name one letter shorter than mine. They are made at the same German plant as the French capsules, with the same substance, dose and release profile. The difference is that a box holds 30. This medicine is regulated as a narcotic, with at most 28 days' supply at a time, so pharmacists have to open the box and count out the prescribed amount. The French medicines safety agency agreed to this."
+     },
+     "note": {
+      "zh": "记录：InfectoPharm France 给医生和药剂师的信，2024 年 8 月 1 日，登在 ANSM 网站上。瑞典的盒子背面贴着红框的法语标签。",
+      "en": "Record: letter from InfectoPharm France to doctors and pharmacists, 1 August 2024, published on the ANSM website. The Swedish boxes carry a French back label in a red frame."
+     },
+     "sources": [
+      {
+       "title": "ANSM: lettre aux professionnels de santé, Ritaline L.P. (2024)",
+       "url": "https://ansm.sante.fr/uploads/2024/08/05/20240805-rs-ritaline-lettre-pds.pdf"
+      }
+     ],
+     "branches": [
+      {
+       "to": "ansm",
+       "label": {
+        "zh": "法国药品安全局",
+        "en": "ANSM"
+       }
+      },
+      {
+       "to": "sweden",
+       "label": {
+        "zh": "瑞典",
+        "en": "Sweden"
+       }
+      },
+      {
+       "to": "plant",
+       "label": {
+        "zh": "哪家德国工厂",
+        "en": "Which German plant"
+       }
+      },
+      {
+       "to": "infectofr",
+       "label": {
+        "zh": "InfectoPharm 法国公司",
+        "en": "InfectoPharm France"
+       }
+      }
+     ]
+    },
+    "plant": {
+     "name": {
+      "zh": "哪家德国工厂",
+      "en": "Which German plant"
+     },
+     "title": {
+      "zh": "哪家德国工厂",
+      "en": "Which German plant"
+     },
+     "type": "own",
+     "wall": true,
+     "voice": {
+      "zh": "信里说瑞典和法国的胶囊在同一家德国工厂生产，没有写是哪一家。我没有找到写着这家工厂名字的记录。",
+      "en": "The letter says the Swedish and French capsules come from the same German plant, but not which one. I found no record that names it."
+     }
+    },
+    "sweden": {
+     "name": {
+      "zh": "瑞典",
+      "en": "Sweden"
+     },
+     "title": {
+      "zh": "瑞典",
+      "en": "Sweden"
+     },
+     "type": "place",
+     "record": "wd:Q34",
+     "voice": {
+      "zh": "2024 年补到法国的胶囊，原本是发往瑞典的。瑞典是北欧的国家。",
+      "en": "The capsules sent to France in 2024 were originally meant for Sweden. Sweden is a country in northern Europe."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q34。",
+      "en": "Record: Wikidata Q34."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q34",
+       "url": "https://www.wikidata.org/wiki/Q34"
+      }
+     ]
+    },
+    "cps": {
+     "name": {
+      "zh": "《精神药物公约》",
+      "en": "Convention on Psychotropic Substances"
+     },
+     "title": {
+      "zh": "《精神药物公约》：管哌甲酯的国际条约",
+      "en": "The treaty that controls methylphenidate"
+     },
+     "type": "rule",
+     "record": "wd:Q1429332",
+     "voice": {
+      "zh": "我的成分哌甲酯，在国际上受《精神药物公约》管。这个条约 1971 年签订，1976 年生效，到 2018 年有 184 个缔约方。一种药列进哪一张附表，先由世界卫生组织评估，再由联合国麻醉药品委员会决定。哌甲酯和安非他命一起列在附表二。",
+      "en": "Internationally, my substance methylphenidate falls under the Convention on Psychotropic Substances. The treaty was signed in 1971 and came into force in 1976; it had 184 parties by 2018. Which schedule a drug goes into is first assessed by the World Health Organization, then decided by the UN Commission on Narcotic Drugs. Methylphenidate is in Schedule II, together with amphetamine."
+     },
+     "note": {
+      "zh": "记录：英文维基百科：1971 年 2 月 21 日在维也纳签订，1976 年 8 月 16 日生效；184 个缔约方（2018 年 2 月）。这条记录没有写附表二具体要怎么管。",
+      "en": "Record: English Wikipedia: signed in Vienna on 21 February 1971, in force 16 August 1976; 184 parties (February 2018). It does not say what Schedule II requires in detail."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Convention on Psychotropic Substances",
+       "url": "https://en.wikipedia.org/wiki/Convention_on_Psychotropic_Substances"
+      },
+      {
+       "title": "Wikidata Q1429332",
+       "url": "https://www.wikidata.org/wiki/Q1429332"
+      }
+     ],
+     "branches": [
+      {
+       "to": "who",
+       "label": {
+        "zh": "世界卫生组织",
+        "en": "World Health Organization"
+       }
+      },
+      {
+       "to": "cnd",
+       "label": {
+        "zh": "联合国麻醉药品委员会",
+        "en": "Commission on Narcotic Drugs"
+       }
+      }
+     ]
+    },
+    "who": {
+     "name": {
+      "zh": "世界卫生组织",
+      "en": "World Health Organization"
+     },
+     "title": {
+      "zh": "世界卫生组织",
+      "en": "World Health Organization"
+     },
+     "type": "inst",
+     "record": "wd:Q7817",
+     "employees": {
+      "value": 7000,
+      "year": 2014,
+      "source": {
+       "title": "Wikidata Q7817",
+       "url": "https://www.wikidata.org/wiki/Q7817"
+      }
+     },
+     "voice": {
+      "zh": "哌甲酯这类药该列进哪张附表，由世界卫生组织先做评估。它是联合国负责国际公共卫生的机构，1948 年成立。",
+      "en": "The World Health Organization makes the first assessment of which schedule a drug like methylphenidate belongs in. It is the UN agency for international public health, founded in 1948."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q7817（1948 年 4 月 7 日成立；雇员 7,000 人，2014 年）。英文维基百科的联合国麻醉药品委员会条目：1971 年公约下，只有世卫组织能提出改动附表。",
+      "en": "Record: Wikidata Q7817 (founded 7 April 1948; 7,000 employees, 2014). English Wikipedia on the Commission on Narcotic Drugs: under the 1971 Convention, only the WHO can propose changes to the schedules."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q7817",
+       "url": "https://www.wikidata.org/wiki/Q7817"
+      },
+      {
+       "title": "Wikipedia: Commission on Narcotic Drugs",
+       "url": "https://en.wikipedia.org/wiki/Commission_on_Narcotic_Drugs#who"
+      }
+     ],
+     "org": true
+    },
+    "cnd": {
+     "name": {
+      "zh": "联合国麻醉药品委员会",
+      "en": "Commission on Narcotic Drugs"
+     },
+     "title": {
+      "zh": "联合国麻醉药品委员会",
+      "en": "Commission on Narcotic Drugs"
+     },
+     "type": "inst",
+     "record": "wd:Q469618",
+     "voice": {
+      "zh": "哌甲酯列在附表二，是联合国麻醉药品委员会投票定的。它是联合国经济及社会理事会下面的一个委员会，1946 年设立，由 53 个国家组成。把一种药加进附表，要三分之二的票数通过。",
+      "en": "Methylphenidate's place in Schedule II is set by a vote of the UN Commission on Narcotic Drugs. It is a commission of the UN Economic and Social Council, set up in 1946, with 53 member states. Adding a drug to a schedule takes a two-thirds majority."
+     },
+     "note": {
+      "zh": "记录：英文维基百科：1946 年由经社理事会第 9(I) 号决议设立；成员 53 国，任期四年；1971 年公约下按世卫组织的建议、以三分之二多数决定加进附表。",
+      "en": "Record: English Wikipedia: set up in 1946 by ECOSOC resolution 9(I); 53 member states on four-year terms; under the 1971 Convention it adds substances to the schedules by a two-thirds majority, on WHO recommendation."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Commission on Narcotic Drugs",
+       "url": "https://en.wikipedia.org/wiki/Commission_on_Narcotic_Drugs"
+      },
+      {
+       "title": "Wikidata Q469618",
+       "url": "https://www.wikidata.org/wiki/Q469618"
+      }
+     ],
+     "org": true
+    },
+    "uncam": {
+     "name": {
+      "zh": "UNCAM",
+      "en": "UNCAM"
+     },
+     "title": {
+      "zh": "UNCAM：定报销比例的机构",
+      "en": "UNCAM, which sets reimbursement rates"
+     },
+     "type": "inst",
+     "record": "vp:uncam",
+     "voice": {
+      "zh": "我的药价能报销多少，比例由全国医保基金联盟（UNCAM）来定。它把法国几家全国性的医保基金联合在一起。它决定哪些医疗能报销、报多少，也代表医保和医生、护士等医疗行业谈协议。它还和法国药品安全局一起做公共药品数据库。",
+      "en": "The share of my price that is reimbursed is set by the national union of health insurance funds (UNCAM). It brings France's national health insurance funds together. It decides which care is reimbursed and at what rate, and negotiates agreements with doctors, nurses and other health professions. It also works with the medicines safety agency on the public medicines database."
+     },
+     "note": {
+      "zh": "记录：法国政府信息网站 Vie publique 的介绍：UNCAM 由几家全国医保基金组成，由 CNAMTS 的总干事领导，负责确定可报销的范围和报销比例。维基数据里没有找到 UNCAM 的条目。",
+      "en": "Record: Vie publique, the French government information site: UNCAM groups the national health insurance funds, is led by the director-general of CNAMTS, and sets which care is reimbursed and at what rate. I found no Wikidata entry for UNCAM."
+     },
+     "sources": [
+      {
+       "title": "Vie publique: Caisses nationales et primaires d'assurance maladie et régulation",
+       "url": "https://www.vie-publique.fr/fiches/37930-caisses-nationales-et-primaires-dassurance-maladie-et-regulation"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "ansm",
+       "label": {
+        "zh": "法国药品安全局",
+        "en": "ANSM"
+       }
+      },
+      {
+       "to": "bdpmdb",
+       "label": {
+        "zh": "谁在维护这个数据库",
+        "en": "Who runs the database"
+       }
+      }
+     ]
+    },
+    "minsante": {
+     "name": {
+      "zh": "法国卫生部",
+      "en": "French health ministry"
+     },
+     "title": {
+      "zh": "法国卫生部",
+      "en": "French health ministry"
+     },
+     "type": "inst",
+     "record": "wd:Q3315346",
+     "voice": {
+      "zh": "公共药品数据库和法国药品安全局都归法国卫生部管。维基数据把它记为劳动、卫生与团结部。",
+      "en": "The public medicines database and the medicines safety agency both come under the French health ministry. Wikidata records it as the Ministry of Labour, Health and Solidarity."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q3315346。",
+      "en": "Record: Wikidata Q3315346."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q3315346",
+       "url": "https://www.wikidata.org/wiki/Q3315346"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "bdpmdb",
+       "label": {
+        "zh": "谁在维护这个数据库",
+        "en": "Who runs the database"
+       }
+      },
+      {
+       "to": "ansm",
+       "label": {
+        "zh": "法国药品安全局",
+        "en": "ANSM"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

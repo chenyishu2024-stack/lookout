@@ -1,0 +1,608 @@
+{
+ "photo": "15-scanner.jpg",
+ "w": 1063,
+ "h": 1400,
+ "scene": {
+  "zh": "从上面拍的一台黑色平板扫描仪，放在木桌上。",
+  "en": "A black flatbed scanner on a wooden desk, photographed from above."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "Epson Perfection V37 扫描仪（俯拍）",
+    "en": "Epson Perfection V37 scanner (from above)"
+   },
+   "box_2d": [10, 10, 990, 1000],
+   "details": [
+    {
+     "label": {
+      "zh": "型号文字",
+      "en": "Model name"
+     },
+     "text": "Epson Perfection V37",
+     "point": [909, 108],
+     "box_2d": [900, 42, 918, 174],
+     "to": "v37"
+    },
+    {
+     "label": {
+      "zh": "EPSON 标志",
+      "en": "EPSON logo"
+     },
+     "text": "EPSON",
+     "point": [707, 518],
+     "box_2d": [696, 461, 718, 576],
+     "to": "seikoepson"
+    },
+    {
+     "label": {
+      "zh": "四个按钮",
+      "en": "Four buttons"
+     },
+     "text": {
+      "zh": "信封、打印机、PDF 和开始四个按钮",
+      "en": "Envelope, printer, PDF and start buttons"
+     },
+     "point": [905, 850],
+     "box_2d": [846, 748, 971, 953],
+     "to": "buttons"
+    },
+    {
+     "label": {
+      "zh": "开关机贴纸",
+      "en": "Power sticker"
+     },
+     "text": "ON / OFF 3sec.",
+     "point": [930, 648],
+     "box_2d": [899, 576, 961, 720],
+     "to": "buttons"
+    },
+    {
+     "label": {
+      "zh": "PDF 按钮",
+      "en": "PDF button"
+     },
+     "text": "PDF",
+     "point": [938, 796],
+     "box_2d": [909, 748, 968, 844],
+     "to": "pdf"
+    },
+    {
+     "label": {
+      "zh": "白色磨损",
+      "en": "White wear"
+     },
+     "text": {
+      "zh": "盖子右下角一块白色的磨损",
+      "en": "A white worn patch at the lower right of the lid"
+     },
+     "point": [768, 842],
+     "box_2d": [732, 795, 804, 889]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一台黑色的平板扫描仪，这次是从上面拍的。我的盖子中间印着 EPSON，左下角印着 Epson Perfection V37。我右下角有四个灰色按钮：一个信封、一个打印机、一个 PDF 和一个开始键；旁边的贴纸画着开机按一下、关机按住 3 秒。我盖子右下角有一块白色的磨损。",
+     "en": "I am a black flatbed scanner, photographed from above this time. EPSON is printed in the middle of my lid and Epson Perfection V37 in the lower left. Four grey buttons sit in my lower right: an envelope, a printer, a PDF and a start key; the sticker beside them shows one press to switch on and a 3-second hold to switch off. There is a white worn patch at the lower right of my lid."
+    }
+   },
+   "places": {
+    "v37": {
+     "name": {
+      "zh": "Epson Perfection V37",
+      "en": "Epson Perfection V37"
+     },
+     "title": {
+      "zh": "Epson Perfection V37：我的型号",
+      "en": "Epson Perfection V37: my model"
+     },
+     "type": "own",
+     "record": "epson:B11B207201",
+     "voice": {
+      "zh": "我盖子左下角印着 Epson Perfection V37。爱普生美国官网上有我的一页，写我是照片扫描仪。我的分辨率是 4800 × 9600 dpi，盖子能打开 180 度。这一页标着“已停产”，接替我的型号是 Perfection V39 II。",
+      "en": "Epson Perfection V37 is printed at the bottom left of my lid. Epson's US website has a page on me, calling me a photo scanner. My resolution is 4800 × 9600 dpi, and my lid opens 180 degrees. The page is marked \"discontinued\"; my successor is the Perfection V39 II."
+     },
+     "note": {
+      "zh": "记录：爱普生美国官网，产品编号 B11B207201；光源 ReadyScan LED。",
+      "en": "Record: Epson US, product B11B207201; ReadyScan LED light source."
+     },
+     "sources": [
+      {
+       "title": "Epson US: Perfection V37",
+       "url": "https://epson.com/For-Home/Scanners/Photo-Scanners/Epson-Perfection-V37-Scanner/p/B11B207201"
+      }
+     ],
+     "branches": [
+      {
+       "to": "seikoepson",
+       "label": {
+        "zh": "精工爱普生",
+        "en": "Seiko Epson"
+       }
+      }
+     ]
+    },
+    "seikoepson": {
+     "name": {
+      "zh": "精工爱普生",
+      "en": "Seiko Epson"
+     },
+     "title": {
+      "zh": "精工爱普生：做我的公司",
+      "en": "Seiko Epson, which made me"
+     },
+     "type": "own",
+     "record": "wd:Q159614",
+     "employees": {
+      "value": 74464,
+      "year": 2024,
+      "source": {
+       "title": "Wikidata Q159614",
+       "url": "https://www.wikidata.org/wiki/Q159614"
+      }
+     },
+     "voice": {
+      "zh": "我盖子中间印着 EPSON。精工爱普生的前身是 1942 年在长野县诹访市成立的大和工业。EPSON 这个名字由 EP（电子打印机）和 son（儿子）组成。它有约 7.4 万名雇员，股票在东京证券交易所交易。",
+      "en": "EPSON is printed in the middle of my lid. Seiko Epson began as Daiwa Kogyo, founded in Suwa, Nagano, in 1942. The name EPSON comes from EP (Electronic Printer) and \"son\". It has about 74,000 employees, and its shares trade on the Tokyo Stock Exchange."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q159614（雇员 74,464 人，2024 年 3 月 31 日）；英文维基百科 Epson：大和工业 1942 年 5 月成立，创办人是当地钟表店店主山崎久夫。",
+      "en": "Record: Wikidata Q159614 (74,464 employees, 31 March 2024); English Wikipedia, Epson: Daiwa Kogyo was founded in May 1942 by Hisao Yamazaki, a local clock shop owner."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q159614",
+       "url": "https://www.wikidata.org/wiki/Q159614"
+      },
+      {
+       "title": "Wikipedia: Epson",
+       "url": "https://en.wikipedia.org/wiki/Epson"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "seikogroup",
+       "label": {
+        "zh": "精工集团",
+        "en": "Seiko Group"
+       }
+      },
+      {
+       "to": "suwa",
+       "label": {
+        "zh": "诹访市",
+        "en": "Suwa"
+       }
+      },
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      }
+     ]
+    },
+    "seikogroup": {
+     "name": {
+      "zh": "精工集团",
+      "en": "Seiko Group"
+     },
+     "title": {
+      "zh": "精工集团：两条记录说法不一",
+      "en": "Seiko Group: two records disagree"
+     },
+     "type": "own",
+     "record": "wd:Q3247512",
+     "voice": {
+      "zh": "精工集团和做我的精工爱普生是什么关系，两条记录说法不一样。一条记录把精工爱普生列为精工集团的子公司。另一条说，爱普生不是精工集团的子公司，也不是关联公司。它还写，精工集团一方持有爱普生约 10% 的股份。",
+      "en": "Two records disagree about how the Seiko Group relates to Seiko Epson, which made me. One lists Seiko Epson as a subsidiary of the Seiko Group. The other says Epson is neither a subsidiary nor an affiliate of the Seiko Group. It adds that the Seiko side holds about 10% of Epson."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q3247512 把精工爱普生列为子公司。英文维基百科 Epson：精工集团和服部家族的主要成员持有约 10%，爱普生的经营完全独立。",
+      "en": "Record: Wikidata Q3247512 lists Seiko Epson as a subsidiary. English Wikipedia, Epson: the Seiko Group and leading members of the Hattori family hold about 10%, and Epson is run completely independently."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q3247512",
+       "url": "https://www.wikidata.org/wiki/Q3247512"
+      },
+      {
+       "title": "Wikipedia: Epson",
+       "url": "https://en.wikipedia.org/wiki/Epson#Seiko_Group"
+      }
+     ],
+     "org": true
+    },
+    "suwa": {
+     "name": {
+      "zh": "诹访市",
+      "en": "Suwa"
+     },
+     "title": {
+      "zh": "诹访市",
+      "en": "Suwa"
+     },
+     "type": "place",
+     "record": "wd:Q846338",
+     "voice": {
+      "zh": "做我的精工爱普生总部在诹访。诹访市在日本长野县，1941 年设市。",
+      "en": "Seiko Epson, which made me, is based in Suwa. Suwa is a city in Nagano Prefecture, Japan, made a city in 1941."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q846338（1941 年 8 月 10 日设市）。",
+      "en": "Record: Wikidata Q846338 (city from 10 August 1941)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q846338",
+       "url": "https://www.wikidata.org/wiki/Q846338"
+      }
+     ]
+    },
+    "tse": {
+     "name": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "title": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q217475",
+     "voice": {
+      "zh": "精工爱普生的股票在这里交易。东京证券交易所是日本最大的证券交易所，1949 年成立。",
+      "en": "Seiko Epson's shares trade here. The Tokyo Stock Exchange is Japan's largest stock exchange, founded in 1949."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q217475（1949 年 5 月 16 日；在东京兜町；归日本交易所集团所有）。",
+      "en": "Record: Wikidata Q217475 (16 May 1949; in Kabutochō, Tokyo; owned by Japan Exchange Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q217475",
+       "url": "https://www.wikidata.org/wiki/Q217475"
+      }
+     ],
+     "org": true
+    },
+    "buttons": {
+     "name": {
+      "zh": "四个按钮",
+      "en": "Four buttons"
+     },
+     "title": {
+      "zh": "四个按钮：使用手册怎么说",
+      "en": "Four buttons: what the manual says"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "我右下角有四个按钮。按使用手册，开始键按一下开机，按住 3 秒关机。另外三个键分别打开复印、发邮件和存成 PDF 的窗口。用这些键之前，电脑上要先装爱普生的两个软件。",
+      "en": "I have four buttons at my bottom right. According to the manual, the start button turns me on with one press and off when held for 3 seconds. The other three open windows for copying, e-mailing and saving as PDF. Two Epson programs must be installed on the computer before the buttons work."
+     },
+     "note": {
+      "zh": "记录：爱普生 Perfection V37 使用手册：扫描软件开着时关不了机；开始键也启动 EPSON Scan；要装的是 EPSON Scan 和 EPSON Event Manager。",
+      "en": "Record: Epson Perfection V37 user's guide: I cannot be turned off while the scanning software is open; the start button also launches EPSON Scan; the programs are EPSON Scan and EPSON Event Manager."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "按钮",
+         "en": "buttons"
+        },
+        "value": 4,
+        "unit": ""
+       },
+       {
+        "label": {
+         "zh": "关机要按住",
+         "en": "hold to switch off"
+        },
+        "value": 3,
+        "unit": "s"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Epson: Perfection V37 User's Guide – Scanner parts",
+       "url": "https://files.support.epson.com/htmldocs/prv37_/prv37_ug/html/parts_2.htm"
+      }
+     ],
+     "branches": [
+      {
+       "to": "pdf",
+       "label": {
+        "zh": "PDF",
+        "en": "PDF"
+       }
+      }
+     ]
+    },
+    "pdf": {
+     "name": {
+      "zh": "PDF",
+      "en": "PDF"
+     },
+     "title": {
+      "zh": "PDF：Adobe 做的格式，后来成了国际标准",
+      "en": "PDF, an Adobe format that became an international standard"
+     },
+     "type": "rule",
+     "record": "wd:Q42332",
+     "voice": {
+      "zh": "我右下角有一个 PDF 按钮。PDF 是 Adobe 1991 年开始做的文件格式。2008 年，它成了国际标准 ISO 32000。",
+      "en": "There is a PDF button at my bottom right. PDF is a file format Adobe began in 1991. In 2008 it became the international standard ISO 32000."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q42332（起始年份 1991 年）；英文维基百科 PDF。",
+      "en": "Record: Wikidata Q42332 (inception 1991); English Wikipedia, PDF."
+     },
+     "data": {
+      "type": "timeline",
+      "items": [
+       {
+        "year": "1991",
+        "label": {
+         "zh": "起始",
+         "en": "Start"
+        }
+       },
+       {
+        "year": "2008",
+        "label": {
+         "zh": "ISO 32000",
+         "en": "ISO 32000"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q42332",
+       "url": "https://www.wikidata.org/wiki/Q42332"
+      },
+      {
+       "title": "Wikipedia: PDF",
+       "url": "https://en.wikipedia.org/wiki/PDF"
+      }
+     ],
+     "branches": [
+      {
+       "to": "adobe",
+       "label": {
+        "zh": "Adobe",
+        "en": "Adobe"
+       }
+      },
+      {
+       "to": "iso",
+       "label": {
+        "zh": "国际标准化组织",
+        "en": "International Organization for Standardization"
+       }
+      }
+     ]
+    },
+    "adobe": {
+     "name": {
+      "zh": "Adobe",
+      "en": "Adobe"
+     },
+     "title": {
+      "zh": "Adobe：开发 PDF 的公司",
+      "en": "Adobe, which developed PDF"
+     },
+     "type": "own",
+     "record": "wd:Q11463",
+     "employees": {
+      "value": 25988,
+      "year": 2021,
+      "source": {
+       "title": "Wikidata Q11463",
+       "url": "https://www.wikidata.org/wiki/Q11463"
+      }
+     },
+     "voice": {
+      "zh": "PDF 是 Adobe 开发的。Adobe 是美国的软件公司，1982 年成立，总部在加州圣何塞。它有约 2.6 万名雇员，股票在纳斯达克交易。记录里的股东有先锋领航。",
+      "en": "PDF was developed by Adobe. Adobe is an American software company, founded in 1982 and based in San Jose, California. It has about 26,000 employees, and its shares trade on Nasdaq. Its shareholders on record include The Vanguard Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q11463（1982 年 2 月 28 日由 Charles Geschke 和 John Warnock 创立；雇员 25,988 人，2021 年 12 月 3 日；所有者先锋领航和贝莱德，没写比例）。",
+      "en": "Record: Wikidata Q11463 (founded 28 February 1982 by Charles Geschke and John Warnock; 25,988 employees on 3 December 2021; owners The Vanguard Group and BlackRock, no percentages)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q11463",
+       "url": "https://www.wikidata.org/wiki/Q11463"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nasdaq",
+       "label": {
+        "zh": "纳斯达克",
+        "en": "Nasdaq"
+       }
+      },
+      {
+       "to": "vanguard",
+       "label": {
+        "zh": "先锋领航",
+        "en": "The Vanguard Group"
+       }
+      }
+     ]
+    },
+    "nasdaq": {
+     "name": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "title": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "type": "inst",
+     "record": "wd:Q82059",
+     "voice": {
+      "zh": "Adobe 的股票在这里交易。纳斯达克是美国的证券交易所，1971 年开始交易，总部在纽约。它从一开始就是全电子化的交易所。",
+      "en": "Adobe's shares trade here. Nasdaq is an American stock exchange that began trading in 1971 and is based in New York City. It has been fully electronic from the start."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q82059（1971 年 2 月 4 日；母公司 Nasdaq, Inc.）。",
+      "en": "Record: Wikidata Q82059 (4 February 1971; parent Nasdaq, Inc.)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q82059",
+       "url": "https://www.wikidata.org/wiki/Q82059"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      }
+     ]
+    },
+    "nyc": {
+     "name": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "title": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "type": "place",
+     "record": "wd:Q60",
+     "voice": {
+      "zh": "纳斯达克的总部在纽约。纽约是美国人口最多的城市。",
+      "en": "Nasdaq is based in New York City. New York City is the most populous city in the United States."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q60（人口 8,804,190，2020 年）。",
+      "en": "Record: Wikidata Q60 (population 8,804,190 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q60",
+       "url": "https://www.wikidata.org/wiki/Q60"
+      }
+     ]
+    },
+    "vanguard": {
+     "name": {
+      "zh": "先锋领航",
+      "en": "The Vanguard Group"
+     },
+     "title": {
+      "zh": "先锋领航：持股最广的基金公司之一",
+      "en": "The Vanguard Group, one of the widest shareholders"
+     },
+     "type": "own",
+     "record": "wd:Q849363",
+     "employees": {
+      "value": 15000,
+      "year": 2017,
+      "source": {
+       "title": "Wikidata Q849363",
+       "url": "https://www.wikidata.org/wiki/Q849363"
+      }
+     },
+     "voice": {
+      "zh": "先锋领航持有 Adobe 的股份。先锋领航是美国的基金公司，1975 年成立，总部在宾夕法尼亚州马尔文。它有约 1.5 万名雇员。先锋领航说，它归自己旗下的基金所有，这些基金又归买基金的人。",
+      "en": "The Vanguard Group holds shares in Adobe. The Vanguard Group is an American fund company, founded in 1975 and based in Malvern, Pennsylvania. It has about 15,000 employees. Vanguard says it is owned by its own funds, which are in turn owned by the people who invest in them."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q849363：1975 年 5 月 1 日由约翰·柏格创立；雇员 15,000 人（2017 年 9 月 30 日）。先锋领航网站：“Vanguard is owned by its member funds, which in turn are owned by fund shareholders.”",
+      "en": "Record: Wikidata Q849363: founded 1 May 1975 by John C. Bogle; 15,000 employees (30 September 2017). Vanguard's website: \"Vanguard is owned by its member funds, which in turn are owned by fund shareholders.\""
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q849363",
+       "url": "https://www.wikidata.org/wiki/Q849363"
+      },
+      {
+       "title": "Vanguard: Our ownership structure",
+       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "malvern",
+       "label": {
+        "zh": "马尔文",
+        "en": "Malvern"
+       }
+      }
+     ]
+    },
+    "malvern": {
+     "name": {
+      "zh": "马尔文",
+      "en": "Malvern"
+     },
+     "title": {
+      "zh": "马尔文",
+      "en": "Malvern"
+     },
+     "type": "place",
+     "record": "wd:Q1181835",
+     "voice": {
+      "zh": "先锋领航的总部在马尔文。马尔文是宾夕法尼亚州切斯特县的一个小镇，约 3,400 人。",
+      "en": "The Vanguard Group is based in Malvern. Malvern is a small borough in Chester County, Pennsylvania, with about 3,400 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1181835（人口 3,419，2020 年）。",
+      "en": "Record: Wikidata Q1181835 (population 3,419 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1181835",
+       "url": "https://www.wikidata.org/wiki/Q1181835"
+      }
+     ]
+    },
+    "iso": {
+     "name": {
+      "zh": "国际标准化组织",
+      "en": "ISO"
+     },
+     "title": {
+      "zh": "国际标准化组织：发布 ISO 32000",
+      "en": "ISO, which published ISO 32000"
+     },
+     "type": "inst",
+     "record": "wd:Q15028",
+     "voice": {
+      "zh": "ISO 32000 由国际标准化组织发布。它是制定国际标准的非政府组织，1947 年成立。",
+      "en": "ISO 32000 was published by the International Organization for Standardization. It is a non-governmental body that sets international standards, founded in 1947."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q15028（1947 年 2 月 23 日成立；总部在日内瓦）。",
+      "en": "Record: Wikidata Q15028 (founded 23 February 1947; based in Geneva)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q15028",
+       "url": "https://www.wikidata.org/wiki/Q15028"
+      }
+     ],
+     "org": true
+    }
+   }
+  }
+ ]
+}

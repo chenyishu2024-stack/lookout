@@ -1,0 +1,1385 @@
+{
+ "photo": "7-book.jpg",
+ "w": 1141,
+ "h": 1400,
+ "scene": {
+  "zh": "图书馆书架前，一只手举着一本精装书。",
+  "en": "A hand holding up a hardback book in front of library shelves."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "《Multimedia Semantics》",
+    "en": "Multimedia Semantics (book)"
+   },
+   "box_2d": [230, 160, 1000, 930],
+   "details": [
+    {
+     "label": {
+      "zh": "书名",
+      "en": "Title"
+     },
+     "text": "Multimedia Semantics: Metadata, Analysis and Interaction",
+     "point": [380, 500],
+     "box_2d": [310, 270, 530, 730],
+     "to": "bookrec"
+    },
+    {
+     "label": {
+      "zh": "编者",
+      "en": "Editors"
+     },
+     "text": "Raphaël Troncy, Benoit Huet and Simon Schenk",
+     "point": [865, 620],
+     "box_2d": [820, 450, 895, 790],
+     "to": "bookrec"
+    },
+    {
+     "label": {
+      "zh": "WILEY 标志",
+      "en": "WILEY logo"
+     },
+     "text": "WILEY",
+     "point": [918, 380],
+     "box_2d": [900, 340, 935, 415],
+     "to": "wileyblackwell"
+    },
+    {
+     "label": {
+      "zh": "索书号标签",
+      "en": "Call-number label"
+     },
+     "text": "006.7 / TRON / m / B36",
+     "point": [935, 310],
+     "box_2d": [880, 270, 995, 345],
+     "to": "dewey"
+    },
+    {
+     "label": {
+      "zh": "封面图",
+      "en": "Cover image"
+     },
+     "text": {
+      "zh": "一个由许多小照片拼成的地球、一台笔记本电脑、一只蝴蝶和一个张开双臂的人",
+      "en": "A globe made of small photos, a laptop, a butterfly and a person with open arms"
+     },
+     "point": [640, 600],
+     "box_2d": [450, 210, 800, 900],
+     "to": "cover"
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一本精装书，黑色封面上是地球仪、笔记本电脑和蝴蝶的拼贴图。我的书名是 Multimedia Semantics: Metadata, Analysis and Interaction，编者是 Raphaël Troncy、Benoit Huet 和 Simon Schenk，封面下方印着 WILEY。我左下角贴着图书馆的索书号标签。",
+     "en": "I am a hardback with a black cover showing a collage of a globe, a laptop and a butterfly. My title is Multimedia Semantics: Metadata, Analysis and Interaction; my editors are Raphaël Troncy, Benoit Huet and Simon Schenk; WILEY is printed at the bottom of my cover. A library call-number label is stuck in my lower left."
+    }
+   },
+   "places": {
+    "bookrec": {
+     "name": {
+      "zh": "Multimedia Semantics",
+      "en": "Multimedia Semantics"
+     },
+     "title": {
+      "zh": "Multimedia Semantics：2011 年出版",
+      "en": "Multimedia Semantics, published in 2011"
+     },
+     "type": "record",
+     "record": "isbn:9780470747001",
+     "voice": {
+      "zh": "我封面上写着书名和三位编者。这本书 2011 年由 Wiley-Blackwell 出版。EURECOM 的出版记录里有它，第一编者 Raphaël Troncy 在 EURECOM 工作。这本书和欧盟资助的 K-Space 项目关系很近。",
+      "en": "My cover carries the title and three editors. The book was published by Wiley-Blackwell in 2011. EURECOM's publication list includes it; the first editor, Raphaël Troncy, works at EURECOM. The book is closely tied to K-Space, a project funded by the EU."
+     },
+     "note": {
+      "zh": "记录：EURECOM 出版记录：2011 年 7 月，ISBN 978-0470747001，归在数据科学系下。另外两位编者 Benoit Huet 和 Simon Schenk 当时在哪里工作，这条记录没写。",
+      "en": "Record: EURECOM publication record: July 2011, ISBN 978-0470747001, filed under its Data Science department. Where the other two editors, Benoit Huet and Simon Schenk, worked at the time is not stated."
+     },
+     "sources": [
+      {
+       "title": "EURECOM: Multimedia semantics: metadata, analysis and interaction",
+       "url": "https://www.eurecom.fr/en/node/4904421"
+      }
+     ],
+     "branches": [
+      {
+       "to": "wileyblackwell",
+       "label": {
+        "zh": "Wiley-Blackwell",
+        "en": "Wiley-Blackwell"
+       }
+      },
+      {
+       "to": "eurecom",
+       "label": {
+        "zh": "EURECOM",
+        "en": "EURECOM"
+       }
+      },
+      {
+       "to": "kspace",
+       "label": {
+        "zh": "K-Space 项目",
+        "en": "K-Space project"
+       }
+      },
+      {
+       "to": "catalog",
+       "label": {
+        "zh": "图书馆目录",
+        "en": "Library catalogues"
+       }
+      },
+      {
+       "to": "typeset",
+       "label": {
+        "zh": "排版记录",
+        "en": "Typesetting record"
+       }
+      }
+     ]
+    },
+    "wileyblackwell": {
+     "name": {
+      "zh": "Wiley-Blackwell",
+      "en": "Wiley-Blackwell"
+     },
+     "title": {
+      "zh": "Wiley-Blackwell：出我的出版社",
+      "en": "Wiley-Blackwell, my publisher"
+     },
+     "type": "own",
+     "record": "wd:Q767319",
+     "voice": {
+      "zh": "我封面上印着 WILEY。出我的是 Wiley-Blackwell，它是 Wiley 做科学和学术出版的部门。2007 年 Wiley 买下英国的 Blackwell Publishing，合并成了这个部门。",
+      "en": "WILEY is printed on my cover. My publisher is Wiley-Blackwell, Wiley's scientific and scholarly publishing business. It was formed in 2007, when Wiley bought Blackwell Publishing in the UK."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Wiley：2007 年 2 月以 11.2 亿美元买下 Blackwell Publishing。维基数据 Q767319 的母公司是 Wiley，成立时间记为 2001 年。",
+      "en": "Record: English Wikipedia, Wiley: bought Blackwell Publishing in February 2007 for US$1.12 billion. Wikidata Q767319 gives Wiley as parent and 2001 as inception."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q767319",
+       "url": "https://www.wikidata.org/wiki/Q767319"
+      },
+      {
+       "title": "Wikipedia: Wiley (publisher)",
+       "url": "https://en.wikipedia.org/wiki/Wiley_(publisher)#Blackwell"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "wiley",
+       "label": {
+        "zh": "John Wiley & Sons",
+        "en": "John Wiley & Sons"
+       }
+      }
+     ]
+    },
+    "wiley": {
+     "name": {
+      "zh": "John Wiley & Sons",
+      "en": "John Wiley & Sons"
+     },
+     "title": {
+      "zh": "John Wiley & Sons：一家 1807 年起家的出版社",
+      "en": "John Wiley & Sons, a publisher since 1807"
+     },
+     "type": "own",
+     "record": "wd:Q1479654",
+     "employees": {
+      "value": 6400,
+      "year": 2024,
+      "source": {
+       "title": "Wikipedia: Wiley (publisher)",
+       "url": "https://en.wikipedia.org/wiki/Wiley_(publisher)"
+      }
+     },
+     "voice": {
+      "zh": "Wiley-Blackwell 归 John Wiley & Sons。Wiley 1807 年从纽约的一家印刷店起家，现在总部在新泽西州霍博肯。它有约 6,400 名雇员，股票在纽约证券交易所交易。董事长 Peter Booth Wiley 来自创办人的家族。",
+      "en": "Wiley-Blackwell belongs to John Wiley & Sons. Wiley began as a print shop in New York in 1807 and is now based in Hoboken, New Jersey. It has about 6,400 employees, and its shares trade on the New York Stock Exchange. Its chairman, Peter Booth Wiley, comes from the founder's family."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Wiley：Charles Wiley 1807 年在曼哈顿开印刷店；2002 年起在霍博肯；1962 年公开上市，1995 年起在纽交所，A 股 WLY、B 股 WLYB。信息框写雇员 6,400 人（2024 年），正文写约 10,000 人，两处不同。",
+      "en": "Record: English Wikipedia, Wiley: Charles Wiley opened a print shop in Manhattan in 1807; in Hoboken since 2002; public since 1962, on the NYSE since 1995, Class A WLY, Class B WLYB. The infobox gives 6,400 employees (2024), the text about 10,000; the two differ."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Wiley (publisher)",
+       "url": "https://en.wikipedia.org/wiki/Wiley_(publisher)"
+      },
+      {
+       "title": "Wikidata Q1479654",
+       "url": "https://www.wikidata.org/wiki/Q1479654"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      },
+      {
+       "to": "hoboken",
+       "label": {
+        "zh": "霍博肯",
+        "en": "Hoboken"
+       }
+      },
+      {
+       "to": "nyse",
+       "label": {
+        "zh": "纽约证券交易所",
+        "en": "New York Stock Exchange"
+       }
+      },
+      {
+       "to": "pbwiley",
+       "label": {
+        "zh": "Peter Booth Wiley",
+        "en": "Peter Booth Wiley"
+       }
+      }
+     ]
+    },
+    "pbwiley": {
+     "name": {
+      "zh": "Peter Booth Wiley",
+      "en": "Peter Booth Wiley"
+     },
+     "title": {
+      "zh": "Peter Booth Wiley：创办人家族的董事长",
+      "en": "Peter Booth Wiley, chairman from the founding family"
+     },
+     "type": "own",
+     "record": "wd:Q17319078",
+     "voice": {
+      "zh": "Peter Booth Wiley 是 Wiley 的非执行董事长。他来自创办这家公司的 Wiley 家族，1942 年生。公司由独立的管理层经营，家族一直参与。",
+      "en": "Peter Booth Wiley is Wiley's non-executive chairman. He comes from the Wiley family that founded the company and was born in 1942. The company is run by independent management, with the family still involved."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Wiley：“the involvement of the Wiley family is ongoing”；Bradford Wiley II 是董事、前董事长；第七代的 Jesse 和 Nate Wiley 在公司工作。家族持股多少，维基百科没写。",
+      "en": "Record: English Wikipedia, Wiley: \"the involvement of the Wiley family is ongoing\"; Bradford Wiley II is a director and past chairman; seventh-generation Jesse and Nate Wiley work in the company. Wikipedia does not say how much the family owns."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q17319078",
+       "url": "https://www.wikidata.org/wiki/Q17319078"
+      },
+      {
+       "title": "Wikipedia: Wiley (publisher)",
+       "url": "https://en.wikipedia.org/wiki/Wiley_(publisher)#Leadership"
+      }
+     ]
+    },
+    "hoboken": {
+     "name": {
+      "zh": "霍博肯",
+      "en": "Hoboken"
+     },
+     "title": {
+      "zh": "霍博肯",
+      "en": "Hoboken"
+     },
+     "type": "place",
+     "record": "wd:Q138578",
+     "voice": {
+      "zh": "Wiley 的总部在霍博肯。霍博肯是美国新泽西州的城市，约 6 万人。",
+      "en": "Wiley is based in Hoboken. Hoboken is a city in New Jersey, USA, with about 60,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q138578（人口 60,419，2020 年）。",
+      "en": "Record: Wikidata Q138578 (population 60,419 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q138578",
+       "url": "https://www.wikidata.org/wiki/Q138578"
+      }
+     ]
+    },
+    "nyse": {
+     "name": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "title": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q13677",
+     "voice": {
+      "zh": "Wiley 的股票在这里交易。纽约证券交易所是美国的证券交易所，1792 年成立，在纽约。",
+      "en": "Wiley's shares trade here. The New York Stock Exchange is an American stock exchange, founded in 1792, in New York City."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q13677。",
+      "en": "Record: Wikidata Q13677."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q13677",
+       "url": "https://www.wikidata.org/wiki/Q13677"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      }
+     ]
+    },
+    "nyc": {
+     "name": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "title": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "type": "place",
+     "record": "wd:Q60",
+     "voice": {
+      "zh": "Wiley 在纽约起家。纽约是美国人口最多的城市。",
+      "en": "Wiley began in New York City. New York City is the most populous city in the United States."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q60（人口 8,804,190，2020 年）。",
+      "en": "Record: Wikidata Q60 (population 8,804,190 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q60",
+       "url": "https://www.wikidata.org/wiki/Q60"
+      }
+     ]
+    },
+    "eurecom": {
+     "name": {
+      "zh": "EURECOM",
+      "en": "EURECOM"
+     },
+     "title": {
+      "zh": "EURECOM：第一编者工作的学校",
+      "en": "EURECOM, where the first editor works"
+     },
+     "type": "inst",
+     "record": "wd:Q1518473",
+     "voice": {
+      "zh": "我的第一编者在 EURECOM 工作。EURECOM 是做通信系统的工程师学校和研究中心，1991 年成立。它在索菲亚科技园，由巴黎高等电信学校创立。",
+      "en": "My first editor works at EURECOM. EURECOM is a graduate engineering school and research centre in communication systems, founded in 1991. It is in Sophia Antipolis and was founded by Télécom Paris."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1518473。",
+      "en": "Record: Wikidata Q1518473."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1518473",
+       "url": "https://www.wikidata.org/wiki/Q1518473"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "sophia",
+       "label": {
+        "zh": "索菲亚科技园",
+        "en": "Sophia Antipolis"
+       }
+      },
+      {
+       "to": "telecomparis",
+       "label": {
+        "zh": "巴黎高等电信学校",
+        "en": "Télécom Paris"
+       }
+      }
+     ]
+    },
+    "sophia": {
+     "name": {
+      "zh": "索菲亚科技园",
+      "en": "Sophia Antipolis"
+     },
+     "title": {
+      "zh": "索菲亚科技园",
+      "en": "Sophia Antipolis"
+     },
+     "type": "place",
+     "record": "wd:Q1359930",
+     "voice": {
+      "zh": "EURECOM 在索菲亚科技园。它是法国南部的科技园区，1969 年建立。",
+      "en": "EURECOM is in Sophia Antipolis. It is a technology park in the south of France, set up in 1969."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1359930（在瓦尔博讷，靠近尼斯和昂蒂布；创办人 Pierre Laffitte）。",
+      "en": "Record: Wikidata Q1359930 (in Valbonne, near Nice and Antibes; founded by Pierre Laffitte)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1359930",
+       "url": "https://www.wikidata.org/wiki/Q1359930"
+      }
+     ]
+    },
+    "telecomparis": {
+     "name": {
+      "zh": "巴黎高等电信学校",
+      "en": "Télécom Paris"
+     },
+     "title": {
+      "zh": "巴黎高等电信学校：创立 EURECOM",
+      "en": "Télécom Paris, which founded EURECOM"
+     },
+     "type": "inst",
+     "record": "wd:Q2311820",
+     "voice": {
+      "zh": "EURECOM 由巴黎高等电信学校创立。它是法国的电信工程师学校，1878 年成立。",
+      "en": "EURECOM was founded by Télécom Paris. Télécom Paris is a French engineering school for telecommunications, founded in 1878."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2311820（在帕莱索；上级是巴黎理工学院）。",
+      "en": "Record: Wikidata Q2311820 (in Palaiseau; part of the Institut Polytechnique de Paris)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2311820",
+       "url": "https://www.wikidata.org/wiki/Q2311820"
+      }
+     ],
+     "org": true
+    },
+    "kspace": {
+     "name": {
+      "zh": "K-Space",
+      "en": "K-Space"
+     },
+     "title": {
+      "zh": "K-Space：欧盟资助的多媒体项目",
+      "en": "K-Space, an EU-funded multimedia project"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "这本书和欧盟资助的 K-Space 项目关系很近。K-Space 研究怎样自动给多媒体内容加标注、方便检索。它 2006 到 2008 年运行，欧盟出资约 555 万欧元。协调方是伦敦玛丽女王大学，参与方里有 EURECOM。",
+      "en": "This book is closely tied to K-Space, a project funded by the EU. K-Space studied how to annotate multimedia content automatically so it can be searched. It ran from 2006 to 2008, with about €5.55 million from the EU. It was coordinated by Queen Mary University of London; EURECOM was among the partners."
+     },
+     "note": {
+      "zh": "记录：CORDIS 项目 027026：2006 年 1 月 1 日到 2008 年 12 月 31 日；13 家参与方，在希腊、德国、爱尔兰、瑞士、法国、奥地利、荷兰、英国和捷克。Perlego 上的书介绍写：书和第六框架计划的一个卓越网络关系很近，配套网站链接到 K-Space。",
+      "en": "Record: CORDIS project 027026: 1 January 2006 to 31 December 2008; 13 partners in Greece, Germany, Ireland, Switzerland, France, Austria, the Netherlands, the UK and the Czech Republic. The Perlego description says the book is closely linked to a Sixth Framework Programme network of excellence, and its companion site links to K-Space."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "欧盟出资（百万欧元）",
+         "en": "EU funding (€ million)"
+        },
+        "value": 5.55,
+        "unit": ""
+       },
+       {
+        "label": {
+         "zh": "参与方",
+         "en": "partners"
+        },
+        "value": 13,
+        "unit": ""
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "CORDIS: K-SPACE (027026)",
+       "url": "https://cordis.europa.eu/project/id/027026"
+      },
+      {
+       "title": "Perlego: Multimedia Semantics",
+       "url": "https://www.perlego.com/book/1013389/multimedia-semantics-metadata-analysis-and-interaction-pdf"
+      }
+     ],
+     "branches": [
+      {
+       "to": "qmul",
+       "label": {
+        "zh": "伦敦玛丽女王大学",
+        "en": "Queen Mary University of London"
+       }
+      },
+      {
+       "to": "eurecom",
+       "label": {
+        "zh": "EURECOM",
+        "en": "EURECOM"
+       }
+      },
+      {
+       "to": "fp",
+       "label": {
+        "zh": "欧盟研究框架计划",
+        "en": "EU Framework Programmes"
+       }
+      },
+      {
+       "to": "cordis",
+       "label": {
+        "zh": "CORDIS",
+        "en": "CORDIS"
+       }
+      }
+     ]
+    },
+    "fp": {
+     "name": {
+      "zh": "欧盟研究框架计划",
+      "en": "EU Framework Programmes"
+     },
+     "title": {
+      "zh": "欧盟研究框架计划：K-Space 的出资方",
+      "en": "EU Framework Programmes, which funded K-Space"
+     },
+     "type": "inst",
+     "record": "wd:Q1438124",
+     "voice": {
+      "zh": "K-Space 由欧盟第六期研究框架计划出钱。框架计划是欧盟委员会从 1984 年开始的科研资助计划，一期几年。",
+      "en": "K-Space was paid for by the EU's Sixth Framework Programme for research. The Framework Programmes are research funding schemes run by the European Commission since 1984, each lasting several years."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1438124。",
+      "en": "Record: Wikidata Q1438124."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1438124",
+       "url": "https://www.wikidata.org/wiki/Q1438124"
+      }
+     ]
+    },
+    "cordis": {
+     "name": {
+      "zh": "CORDIS",
+      "en": "CORDIS"
+     },
+     "title": {
+      "zh": "CORDIS：欧盟科研项目的公开记录",
+      "en": "CORDIS, the public record of EU research projects"
+     },
+     "type": "inst",
+     "record": "wd:Q763756",
+     "voice": {
+      "zh": "K-Space 的项目记录在 CORDIS 上。CORDIS 是公开所有欧盟资助科研项目和成果的网站，1990 年上线。",
+      "en": "K-Space's project record is on CORDIS. CORDIS is the website that publishes all EU-funded research projects and their results, online since 1990."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q763756（在布鲁塞尔；由欧盟出版办公室管理）。",
+      "en": "Record: Wikidata Q763756 (in Brussels; run by the Publications Office of the European Union)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q763756",
+       "url": "https://www.wikidata.org/wiki/Q763756"
+      }
+     ],
+     "org": true
+    },
+    "qmul": {
+     "name": {
+      "zh": "伦敦玛丽女王大学",
+      "en": "Queen Mary University of London"
+     },
+     "title": {
+      "zh": "伦敦玛丽女王大学：K-Space 的协调方",
+      "en": "Queen Mary University of London, K-Space's coordinator"
+     },
+     "type": "inst",
+     "record": "wd:Q195668",
+     "employees": {
+      "value": 3000,
+      "year": "",
+      "source": {
+       "title": "Wikidata Q195668",
+       "url": "https://www.wikidata.org/wiki/Q195668"
+      }
+     },
+     "voice": {
+      "zh": "K-Space 的协调方是伦敦玛丽女王大学。它 1882 年成立，在伦敦东部，有约 3,000 名雇员。它是伦敦大学的成员学院。",
+      "en": "K-Space was coordinated by Queen Mary University of London. It was founded in 1882, is in east London and has about 3,000 employees. It is a member college of the University of London."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q195668（在陶尔哈姆莱茨区；雇员 3,000 人，没写年份）。",
+      "en": "Record: Wikidata Q195668 (in Tower Hamlets; 3,000 employees, year not given)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q195668",
+       "url": "https://www.wikidata.org/wiki/Q195668"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "london",
+       "label": {
+        "zh": "伦敦",
+        "en": "London"
+       }
+      },
+      {
+       "to": "uol",
+       "label": {
+        "zh": "伦敦大学",
+        "en": "University of London"
+       }
+      }
+     ]
+    },
+    "uol": {
+     "name": {
+      "zh": "伦敦大学",
+      "en": "University of London"
+     },
+     "title": {
+      "zh": "伦敦大学：由多所学院组成",
+      "en": "University of London, made up of many colleges"
+     },
+     "type": "inst",
+     "record": "wd:Q170027",
+     "voice": {
+      "zh": "伦敦玛丽女王大学是伦敦大学的成员学院。伦敦大学是由多所学院组成的联邦制大学，1836 年成立。",
+      "en": "Queen Mary is a member college of the University of London. The University of London is a federal university made up of many colleges, founded in 1836."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q170027（在卡姆登区的理事会大厦）。",
+      "en": "Record: Wikidata Q170027 (at Senate House, Camden)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q170027",
+       "url": "https://www.wikidata.org/wiki/Q170027"
+      }
+     ],
+     "org": true
+    },
+    "london": {
+     "name": {
+      "zh": "伦敦",
+      "en": "London"
+     },
+     "title": {
+      "zh": "伦敦",
+      "en": "London"
+     },
+     "type": "place",
+     "record": "wd:Q84",
+     "voice": {
+      "zh": "伦敦玛丽女王大学在伦敦。伦敦是英国的首都，约 880 万人。",
+      "en": "Queen Mary University of London is in London. London is the capital of the United Kingdom, with about 8.8 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q84（人口 8,799,728，2021 年）。",
+      "en": "Record: Wikidata Q84 (population 8,799,728 in 2021)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q84",
+       "url": "https://www.wikidata.org/wiki/Q84"
+      }
+     ]
+    },
+    "catalog": {
+     "name": {
+      "zh": "图书馆的书目",
+      "en": "Library records"
+     },
+     "title": {
+      "zh": "图书馆的书目：至少 7 家图书馆收着我",
+      "en": "Library records: at least 7 libraries hold me"
+     },
+     "type": "record",
+     "record": "lccn:2011001669",
+     "voice": {
+      "zh": "美国国会图书馆给我编了书目，Open Library 收录了它。书目写我有 305 页正文，在英国奇切斯特出版。网上能查到至少 7 家图书馆收着我或我的电子版。我封面上的标签属于哪家图书馆，这些记录里没有。",
+      "en": "The Library of Congress catalogued me, and Open Library holds that record. It says I have 305 numbered pages and was published in Chichester, England. At least 7 libraries online hold me or my e-book. None of these records says which library my label belongs to."
+     },
+     "note": {
+      "zh": "记录：国会图书馆控制号 2011001669，OCLC 编号 701493308，xxii + 305 页，杜威号 006.7，国会图书馆分类号 QA76.575。收藏的图书馆：卢加诺大学（瑞士）、慕尼黑工业大学（德国）、帕特雷大学（希腊）、卡纳塔克国立理工学院（印度）、宾州州立大学、宾夕法尼亚大学、德州农工大学（美国）。",
+      "en": "Record: LCCN 2011001669, OCLC 701493308, xxii + 305 pages, Dewey 006.7, LC class QA76.575. Holding libraries: Università della Svizzera italiana (Switzerland), TU Munich (Germany), University of Patras (Greece), NITK (India), Penn State, University of Pennsylvania, Texas A&M (USA)."
+     },
+     "sources": [
+      {
+       "title": "Open Library: ISBN 9780470747001",
+       "url": "https://openlibrary.org/isbn/9780470747001"
+      },
+      {
+       "title": "USI Library: Multimedia semantics",
+       "url": "https://library.usi.edu/record/444417"
+      },
+      {
+       "title": "TUM Library: Multimedia semantics",
+       "url": "https://search.ub.tum.de/vufind/Record/DE-604.BV043393477"
+      },
+      {
+       "title": "University of Patras Library: Multimedia semantics",
+       "url": "https://find.library.upatras.gr/Record/ocn747545864/Description"
+      },
+      {
+       "title": "NITK Central Library: Multimedia semantics",
+       "url": "https://opac.l1.nitk.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=74689"
+      },
+      {
+       "title": "Penn State University Libraries: Multimedia semantics",
+       "url": "https://catalog.libraries.psu.edu/catalog/37102431"
+      },
+      {
+       "title": "Penn Libraries: Multimedia semantics",
+       "url": "https://find.library.upenn.edu/catalog/9977067118303681"
+      },
+      {
+       "title": "Texas A&M Libraries: Multimedia semantics",
+       "url": "https://libcat.library.tamu.edu/Record/in00002752735"
+      }
+     ],
+     "branches": [
+      {
+       "to": "loc",
+       "label": {
+        "zh": "美国国会图书馆",
+        "en": "Library of Congress"
+       }
+      },
+      {
+       "to": "openlib",
+       "label": {
+        "zh": "Open Library",
+        "en": "Open Library"
+       }
+      },
+      {
+       "to": "chichester",
+       "label": {
+        "zh": "奇切斯特",
+        "en": "Chichester"
+       }
+      },
+      {
+       "to": "dewey",
+       "label": {
+        "zh": "杜威十进分类法",
+        "en": "Dewey Decimal Classification"
+       }
+      },
+      {
+       "to": "iacopy",
+       "label": {
+        "zh": "互联网档案馆的扫描本",
+        "en": "Internet Archive scan"
+       }
+      }
+     ]
+    },
+    "loc": {
+     "name": {
+      "zh": "美国国会图书馆",
+      "en": "Library of Congress"
+     },
+     "title": {
+      "zh": "美国国会图书馆：给书编目的图书馆",
+      "en": "Library of Congress, which catalogues books"
+     },
+     "type": "inst",
+     "record": "wd:Q131454",
+     "employees": {
+      "value": 3242,
+      "year": 2020,
+      "source": {
+       "title": "Wikidata Q131454",
+       "url": "https://www.wikidata.org/wiki/Q131454"
+      }
+     },
+     "voice": {
+      "zh": "我的书目是美国国会图书馆编的。美国国会图书馆是美国事实上的国家图书馆，1800 年成立。它给大量新书编书目，别的图书馆照着用。它有约 3,200 名雇员。",
+      "en": "My catalogue record was made by the Library of Congress. The Library of Congress is the de facto national library of the United States, founded in 1800. It catalogues a great many new books, and other libraries reuse its records. It has about 3,200 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q131454（在华盛顿；雇员 3,242 人，2020 年）。",
+      "en": "Record: Wikidata Q131454 (in Washington, D.C.; 3,242 employees in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q131454",
+       "url": "https://www.wikidata.org/wiki/Q131454"
+      }
+     ],
+     "org": true
+    },
+    "openlib": {
+     "name": {
+      "zh": "Open Library",
+      "en": "Open Library"
+     },
+     "title": {
+      "zh": "Open Library：互联网档案馆的书目网站",
+      "en": "Open Library, the Internet Archive's book catalogue"
+     },
+     "type": "inst",
+     "record": "wd:Q1201876",
+     "voice": {
+      "zh": "我的书目在 Open Library 上查到。Open Library 是互联网档案馆做的网上书目数据库，2007 年上线。",
+      "en": "I found my catalogue record on Open Library. Open Library is an online book database run by the Internet Archive, online since 2007."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1201876（2007 年 7 月 16 日上线；创办人 Aaron Swartz）。",
+      "en": "Record: Wikidata Q1201876 (online 16 July 2007; founded by Aaron Swartz)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1201876",
+       "url": "https://www.wikidata.org/wiki/Q1201876"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "ia",
+       "label": {
+        "zh": "互联网档案馆",
+        "en": "Internet Archive"
+       }
+      }
+     ]
+    },
+    "chichester": {
+     "name": {
+      "zh": "奇切斯特",
+      "en": "Chichester"
+     },
+     "title": {
+      "zh": "奇切斯特：我的出版地",
+      "en": "Chichester, my place of publication"
+     },
+     "type": "place",
+     "record": "wd:Q207639",
+     "voice": {
+      "zh": "我的出版地写的是奇切斯特。奇切斯特是英格兰西萨塞克斯郡的城市，约 2.9 万人。",
+      "en": "My place of publication is given as Chichester. Chichester is a city in West Sussex, England, with about 29,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q207639（人口 29,407，2021 年）。",
+      "en": "Record: Wikidata Q207639 (population 29,407 in 2021)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q207639",
+       "url": "https://www.wikidata.org/wiki/Q207639"
+      }
+     ]
+    },
+    "dewey": {
+     "name": {
+      "zh": "杜威十进分类法",
+      "en": "Dewey Decimal Classification"
+     },
+     "title": {
+      "zh": "杜威十进分类法：标签上的号码",
+      "en": "Dewey Decimal Classification: the number on the label"
+     },
+     "type": "rule",
+     "record": "wd:Q48460",
+     "voice": {
+      "zh": "我封面左下角的标签写着 006.7 / TRON / m / B36。006.7 是杜威十进分类法的号码，书目里我的杜威号也是 006.7。我猜 TRON 是第一编者姓的前四个字母，m 是书名的首字母。杜威十进分类法是图书馆按主题给书编号的方法，1876 年开始用。它现在由 OCLC 维护。",
+      "en": "The label at the bottom left of my cover reads 006.7 / TRON / m / B36. 006.7 is a Dewey Decimal number, and my catalogue record gives the same. I guess TRON is the first four letters of the first editor's surname, and m is the first letter of the title. The Dewey Decimal Classification is a way for libraries to number books by subject, in use since 1876. It is now maintained by OCLC."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q48460 把出版者记为 OCLC。标签最下面一行（B36），我找到的记录里没有解释。",
+      "en": "Record: Wikidata Q48460 gives OCLC as publisher. The bottom line of the label (B36) is not explained in any record I found."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q48460",
+       "url": "https://www.wikidata.org/wiki/Q48460"
+      },
+      {
+       "title": "Wikipedia: Dewey Decimal Classification",
+       "url": "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification"
+      }
+     ],
+     "branches": [
+      {
+       "to": "oclc",
+       "label": {
+        "zh": "OCLC",
+        "en": "OCLC"
+       }
+      }
+     ]
+    },
+    "oclc": {
+     "name": {
+      "zh": "OCLC",
+      "en": "OCLC"
+     },
+     "title": {
+      "zh": "OCLC：维护杜威分类法的图书馆合作组织",
+      "en": "OCLC, the library cooperative that maintains Dewey"
+     },
+     "type": "inst",
+     "record": "wd:Q190593",
+     "voice": {
+      "zh": "杜威十进分类法现在由 OCLC 维护。OCLC 是图书馆的合作组织，1967 年成立，总部在俄亥俄州都柏林。1988 年，它买下了杜威分类法的商标和版权。它有超过 3 万家成员馆。",
+      "en": "The Dewey Decimal Classification is now maintained by OCLC. OCLC is a library cooperative, founded in 1967 and based in Dublin, Ohio. In 1988 it bought the trademark and copyrights of the Dewey system. It has more than 30,000 member libraries."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q190593：1967 年 7 月 5 日以“俄亥俄学院图书馆中心”的名字成立，创办人 Fred Kilgour。英文维基百科：1988 年买下 Forest Press；成员馆分布在 100 多个国家。",
+      "en": "Record: Wikidata Q190593: founded on 5 July 1967 as the Ohio College Library Center by Fred Kilgour. English Wikipedia: bought Forest Press in 1988; member libraries in more than 100 countries."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "成员馆",
+         "en": "member libraries"
+        },
+        "value": 30000,
+        "unit": "+"
+       },
+       {
+        "label": {
+         "zh": "国家",
+         "en": "countries"
+        },
+        "value": 100,
+        "unit": "+"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q190593",
+       "url": "https://www.wikidata.org/wiki/Q190593"
+      },
+      {
+       "title": "Wikipedia: OCLC",
+       "url": "https://en.wikipedia.org/wiki/OCLC"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "dublinoh",
+       "label": {
+        "zh": "都柏林（俄亥俄州）",
+        "en": "Dublin, Ohio"
+       }
+      }
+     ]
+    },
+    "dublinoh": {
+     "name": {
+      "zh": "都柏林（俄亥俄州）",
+      "en": "Dublin, Ohio"
+     },
+     "title": {
+      "zh": "都柏林（俄亥俄州）",
+      "en": "Dublin, Ohio"
+     },
+     "type": "place",
+     "record": "wd:Q988937",
+     "voice": {
+      "zh": "OCLC 的总部在都柏林。这个都柏林在美国俄亥俄州，约 4.9 万人。",
+      "en": "OCLC is based in Dublin. This Dublin is in Ohio, USA, with about 49,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q988937（人口 49,328，2020 年）。",
+      "en": "Record: Wikidata Q988937 (population 49,328 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q988937",
+       "url": "https://www.wikidata.org/wiki/Q988937"
+      }
+     ]
+    },
+    "iacopy": {
+     "name": {
+      "zh": "互联网档案馆的扫描本",
+      "en": "Internet Archive scan"
+     },
+     "title": {
+      "zh": "互联网档案馆的扫描本：只能借阅",
+      "en": "The Internet Archive scan: lending only"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "互联网档案馆有一本我的扫描本。它 2022 年在菲律宾宿务扫描，共 340 张图像。它放在给印刷障碍读者的集合里，只能借阅。印刷障碍读者指看不了普通印刷字的人，比如盲人。",
+      "en": "The Internet Archive has a scan of me. It was scanned in Cebu, the Philippines, in 2022: 340 images. It sits in a collection for print-disabled readers and can only be borrowed. Print-disabled readers are people who cannot read ordinary print, such as blind people."
+     },
+     "note": {
+      "zh": "记录：互联网档案馆编号 multimediasemant0000tron，2022 年 5 月 29 日扫描。这本纸书是谁捐的，记录没写。",
+      "en": "Record: Internet Archive identifier multimediasemant0000tron, scanned 29 May 2022. Who donated the paper copy is not recorded."
+     },
+     "sources": [
+      {
+       "title": "Internet Archive: multimediasemant0000tron (metadata)",
+       "url": "https://archive.org/metadata/multimediasemant0000tron"
+      }
+     ],
+     "branches": [
+      {
+       "to": "ia",
+       "label": {
+        "zh": "互联网档案馆",
+        "en": "Internet Archive"
+       }
+      },
+      {
+       "to": "cebu",
+       "label": {
+        "zh": "宿务市",
+        "en": "Cebu City"
+       }
+      }
+     ]
+    },
+    "ia": {
+     "name": {
+      "zh": "互联网档案馆",
+      "en": "Internet Archive"
+     },
+     "title": {
+      "zh": "互联网档案馆：存我的扫描本",
+      "en": "Internet Archive, which keeps my scan"
+     },
+     "type": "inst",
+     "record": "wd:Q461",
+     "employees": {
+      "value": 122,
+      "year": 2021,
+      "source": {
+       "title": "Wikidata Q461",
+       "url": "https://www.wikidata.org/wiki/Q461"
+      }
+     },
+     "voice": {
+      "zh": "我的扫描本放在互联网档案馆。它是美国的非营利数字档案馆，1996 年由布鲁斯特·卡利创办。它的总部在旧金山，有约 120 名雇员。",
+      "en": "My scan is kept by the Internet Archive. It is an American non-profit digital archive, founded in 1996 by Brewster Kahle. It is based in San Francisco and has about 120 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q461（1996 年 5 月；总部在一座原来的基督科学教会教堂里；雇员 122 人，2021 年；所有者也记为布鲁斯特·卡利）。",
+      "en": "Record: Wikidata Q461 (May 1996; housed in a former Christian Science church; 122 employees in 2021; owner also given as Brewster Kahle)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q461",
+       "url": "https://www.wikidata.org/wiki/Q461"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "kahle",
+       "label": {
+        "zh": "布鲁斯特·卡利",
+        "en": "Brewster Kahle"
+       }
+      },
+      {
+       "to": "sf",
+       "label": {
+        "zh": "旧金山",
+        "en": "San Francisco"
+       }
+      }
+     ]
+    },
+    "kahle": {
+     "name": {
+      "zh": "布鲁斯特·卡利",
+      "en": "Brewster Kahle"
+     },
+     "title": {
+      "zh": "布鲁斯特·卡利：创办互联网档案馆",
+      "en": "Brewster Kahle, founder of the Internet Archive"
+     },
+     "type": "own",
+     "record": "wd:Q92945",
+     "voice": {
+      "zh": "布鲁斯特·卡利 1996 年创办了互联网档案馆。记录里，他也是档案馆的所有者。他是美国的计算机工程师，1960 年生。",
+      "en": "Brewster Kahle founded the Internet Archive in 1996. On record, he is also its owner. He is an American computer engineer, born in 1960."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q92945（1960 年 10 月 22 日生于纽约）；Q461 把他记为创办人和所有者。",
+      "en": "Record: Wikidata Q92945 (born 22 October 1960 in New York City); Q461 lists him as founder and owner."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q92945",
+       "url": "https://www.wikidata.org/wiki/Q92945"
+      }
+     ]
+    },
+    "sf": {
+     "name": {
+      "zh": "旧金山",
+      "en": "San Francisco"
+     },
+     "title": {
+      "zh": "旧金山",
+      "en": "San Francisco"
+     },
+     "type": "place",
+     "record": "wd:Q62",
+     "voice": {
+      "zh": "互联网档案馆的总部在旧金山。旧金山是美国加利福尼亚州的城市，约 87 万人。",
+      "en": "The Internet Archive is based in San Francisco. San Francisco is a city in California, USA, with about 870,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q62（人口 873,965，2020 年）。",
+      "en": "Record: Wikidata Q62 (population 873,965 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q62",
+       "url": "https://www.wikidata.org/wiki/Q62"
+      }
+     ]
+    },
+    "cebu": {
+     "name": {
+      "zh": "宿务",
+      "en": "Cebu"
+     },
+     "title": {
+      "zh": "宿务：扫描我的城市",
+      "en": "Cebu, where I was scanned"
+     },
+     "type": "place",
+     "record": "wd:Q1467",
+     "voice": {
+      "zh": "我的扫描本在宿务扫描。宿务市是菲律宾宿务省的首府，约 97 万人。",
+      "en": "My scan was made in Cebu. Cebu City is the capital of Cebu province in the Philippines, with about 970,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1467（中米沙鄢地区；人口 965,332，2024 年）。",
+      "en": "Record: Wikidata Q1467 (Central Visayas; population 965,332 in 2024)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1467",
+       "url": "https://www.wikidata.org/wiki/Q1467"
+      }
+     ]
+    },
+    "typeset": {
+     "name": {
+      "zh": "排版记录",
+      "en": "Typesetting"
+     },
+     "title": {
+      "zh": "排版记录：印度金奈排的版",
+      "en": "Typesetting: done in Chennai, India"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "我的版权页上写着排版信息。我用 10/12 磅的 Times 字体排版，意思是字号 10 磅、行距 12 磅。给我排版的是印度金奈的 Laserwords 公司。",
+      "en": "My copyright page gives my typesetting. I am set in 10/12pt Times, meaning 10-point type on 12-point line spacing. I was typeset by Laserwords, a company in Chennai, India."
+     },
+     "note": {
+      "zh": "记录：Wiley 电子版预览的版权页。这一页没写纸书在哪里印、哪家印刷厂。",
+      "en": "Record: the copyright page of the Wiley e-book preview. It does not say where the paper book was printed or by which printer."
+     },
+     "sources": [
+      {
+       "title": "Wiley e-book preview (copyright page)",
+       "url": "https://api.pageplace.de/preview/DT0400.9781119970224_A24416746/preview-9781119970224_A24416746.pdf"
+      }
+     ],
+     "branches": [
+      {
+       "to": "laserwords",
+       "label": {
+        "zh": "Laserwords",
+        "en": "Laserwords"
+       }
+      }
+     ]
+    },
+    "laserwords": {
+     "name": {
+      "zh": "Laserwords",
+      "en": "Laserwords"
+     },
+     "title": {
+      "zh": "Laserwords：给我排版的公司",
+      "en": "Laserwords, my typesetter"
+     },
+     "type": "own",
+     "employees": {
+      "value": 1300,
+      "year": "",
+      "source": {
+       "title": "Book Business: SPi Global acquires Laserwords",
+       "url": "https://www.bookbusinessmag.com/article/spi-global-acquires-laserwords-private-limited/all/"
+      }
+     },
+     "voice": {
+      "zh": "给我排版的是 Laserwords，总部在金奈。它 1983 年成立，有约 1,300 名员工。2011 年，它被 SPi Global 买下。",
+      "en": "I was typeset by Laserwords, based in Chennai. It was founded in 1983 and has about 1,300 staff. In 2011 it was bought by SPi Global."
+     },
+     "note": {
+      "zh": "记录：Book Business 的报道：1983 年成立，1,300 名员工，三处生产设施。",
+      "en": "Record: Book Business: founded 1983, 1,300 staff, three production facilities."
+     },
+     "sources": [
+      {
+       "title": "Book Business: SPi Global acquires Laserwords",
+       "url": "https://www.bookbusinessmag.com/article/spi-global-acquires-laserwords-private-limited/all/"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "chennai",
+       "label": {
+        "zh": "金奈",
+        "en": "Chennai"
+       }
+      },
+      {
+       "to": "spi",
+       "label": {
+        "zh": "SPi Global",
+        "en": "SPi Global"
+       }
+      }
+     ]
+    },
+    "spi": {
+     "name": {
+      "zh": "SPi Global",
+      "en": "SPi Global"
+     },
+     "title": {
+      "zh": "SPi Global：2011 年买下 Laserwords",
+      "en": "SPi Global, which bought Laserwords in 2011"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "SPi Global 是菲律宾的出版外包公司。2011 年，它从 Murugappa 集团手里买下了 Laserwords。",
+      "en": "SPi Global is a Philippine publishing outsourcing company. In 2011 it bought Laserwords from the Murugappa Group."
+     },
+     "note": {
+      "zh": "记录：Bar & Bench 2011 年 11 月 8 日的报道。维基数据里没有 SPi Global 的条目，雇员数和后来的去向我没有查到。",
+      "en": "Record: Bar & Bench, 8 November 2011. Wikidata has no item for SPi Global; I found no employee figure or what became of it later."
+     },
+     "sources": [
+      {
+       "title": "Bar & Bench: SPi Global acquires Laserwords (2011)",
+       "url": "https://www.barandbench.com/dealstreet/spi-global-acquires-bpo-firm-laserwords-muruguppa-group-trilegal-and-azb-advise"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "murugappa",
+       "label": {
+        "zh": "Murugappa 集团",
+        "en": "Murugappa Group"
+       }
+      }
+     ]
+    },
+    "murugappa": {
+     "name": {
+      "zh": "Murugappa 集团",
+      "en": "Murugappa Group"
+     },
+     "title": {
+      "zh": "Murugappa 集团：卖掉 Laserwords",
+      "en": "Murugappa Group, which sold Laserwords"
+     },
+     "type": "own",
+     "record": "wd:Q6939796",
+     "voice": {
+      "zh": "卖掉 Laserwords 的是 Murugappa 集团。它是印度的企业集团，1900 年创立，总部在金奈。",
+      "en": "Laserwords was sold by the Murugappa Group. It is an Indian business group, founded in 1900 and based in Chennai."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q6939796。",
+      "en": "Record: Wikidata Q6939796."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q6939796",
+       "url": "https://www.wikidata.org/wiki/Q6939796"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "chennai",
+       "label": {
+        "zh": "金奈",
+        "en": "Chennai"
+       }
+      }
+     ]
+    },
+    "chennai": {
+     "name": {
+      "zh": "金奈",
+      "en": "Chennai"
+     },
+     "title": {
+      "zh": "金奈",
+      "en": "Chennai"
+     },
+     "type": "place",
+     "record": "wd:Q1352",
+     "voice": {
+      "zh": "Laserwords 的总部在金奈。金奈是印度泰米尔纳德邦的首府，约 660 万人。",
+      "en": "Laserwords is based in Chennai. Chennai is the capital of Tamil Nadu, India, with about 6.6 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1352（人口 6,599,000，2024 年）。",
+      "en": "Record: Wikidata Q1352 (population 6,599,000 in 2024)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1352",
+       "url": "https://www.wikidata.org/wiki/Q1352"
+      }
+     ]
+    },
+    "cover": {
+     "name": {
+      "zh": "封面图",
+      "en": "Cover image"
+     },
+     "title": {
+      "zh": "封面图：没有署名",
+      "en": "Cover image: no credit"
+     },
+     "type": "record",
+     "wall": true,
+     "voice": {
+      "zh": "我封面上是许多小照片拼成的地球，还有一台笔记本电脑、一只蝴蝶和一个张开双臂的人。版权页和书目都没写这些图从哪里来，也没有封面设计的署名。",
+      "en": "My cover shows a globe made of many small photos, a laptop, a butterfly and a person with open arms. Neither the copyright page nor the catalogue records say where these images come from, and no cover designer is credited."
+     }
+    }
+   }
+  }
+ ]
+}

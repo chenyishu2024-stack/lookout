@@ -1,0 +1,1032 @@
+{
+ "photo": "13-bicycle.jpg",
+ "w": 1400,
+ "h": 1050,
+ "scene": {
+  "zh": "一辆旧自行车靠在木栅栏上，下面是草地。",
+  "en": "An old bicycle leaning against a wooden fence, on grass."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "Motobécane 自行车",
+    "en": "Motobécane bicycle"
+   },
+   "box_2d": [76, 14, 829, 1000],
+   "details": [
+    {
+     "label": {
+      "zh": "车架上的字",
+      "en": "Frame lettering"
+     },
+     "text": "MOTOBECANE",
+     "point": [455, 350],
+     "box_2d": [390, 307, 514, 400],
+     "to": "motobecane"
+    },
+    {
+     "label": {
+      "zh": "前灯",
+      "en": "Front lamp"
+     },
+     "text": {
+      "zh": "车头一盏灯",
+      "en": "A lamp at the front"
+     },
+     "point": [267, 178],
+     "box_2d": [243, 157, 290, 200],
+     "to": "equip"
+    },
+    {
+     "label": {
+      "zh": "尾灯",
+      "en": "Tail light"
+     },
+     "text": {
+      "zh": "后挡泥板上一个红色尾灯",
+      "en": "A red tail light on the rear mudguard"
+     },
+     "point": [457, 976],
+     "box_2d": [429, 957, 486, 996],
+     "to": "equip"
+    },
+    {
+     "label": {
+      "zh": "发电机",
+      "en": "Dynamo"
+     },
+     "text": {
+      "zh": "后轮边上一个银色的小发电机",
+      "en": "A small silver dynamo by the rear wheel"
+     },
+     "point": [478, 632],
+     "box_2d": [452, 607, 500, 657]
+    },
+    {
+     "label": {
+      "zh": "货架",
+      "en": "Rear rack"
+     },
+     "text": {
+      "zh": "后轮上方的金属货架",
+      "en": "A metal rack over the rear wheel"
+     },
+     "point": [328, 770],
+     "box_2d": [314, 664, 343, 875]
+    },
+    {
+     "label": {
+      "zh": "支架",
+      "en": "Kickstand"
+     },
+     "text": {
+      "zh": "一个侧支架",
+      "en": "A side kickstand"
+     },
+     "point": [760, 590],
+     "box_2d": [667, 536, 838, 643]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一辆浅蓝色的女式自行车，车架斜管上印着 MOTOBECANE。我前面有一盏灯，后轮边上有一个小发电机。我后面有货架、电镀挡泥板和一个红色尾灯，轮胎的胎壁是黄褐色的。我身上没有看到出厂年份和车架编号。",
+     "en": "I am a light blue women's bicycle with MOTOBECANE on the down tube. I have a front lamp and a small dynamo by the rear wheel. At the back I have a rack, chrome mudguards and a red rear light, and my tyres have tan sidewalls. No year of manufacture or frame number can be seen on me."
+    }
+   },
+   "places": {
+    "motobecane": {
+     "name": {
+      "zh": "Motobécane",
+      "en": "Motobécane"
+     },
+     "title": {
+      "zh": "Motobécane：做我的法国公司",
+      "en": "Motobécane, the French company that made me"
+     },
+     "type": "own",
+     "record": "wd:Q225472",
+     "voice": {
+      "zh": "我车架上印着 MOTOBECANE。Motobécane 1923 年在法国成立，总部在圣康坦。Mobylette 轻便摩托和自行车是它的主要产品。它 1981 年破产，同年被雅马哈发动机买下，1984 年改名 MBK。记录里没写我是哪一年做的。",
+      "en": "MOTOBECANE is printed on my frame. Motobécane was founded in France in 1923 and based in Saint-Quentin. Its main products were Mobylette mopeds and bicycles. It went bankrupt in 1981, was bought by Yamaha Motor the same year, and was renamed MBK in 1984. The records do not say what year I was made."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Motobécane：创办人 Charles Benoit 和 Abel Bardin。维基数据 Q225472（解散年份记为 1982 年）。",
+      "en": "Record: English Wikipedia, Motobécane: founded by Charles Benoit and Abel Bardin. Wikidata Q225472 (dissolved given as 1982)."
+     },
+     "data": {
+      "type": "timeline",
+      "items": [
+       {
+        "year": "1923",
+        "label": {
+         "zh": "成立",
+         "en": "Founded"
+        }
+       },
+       {
+        "year": "1981",
+        "label": {
+         "zh": "破产，被雅马哈买下",
+         "en": "Bankrupt, bought by Yamaha"
+        }
+       },
+       {
+        "year": "1984",
+        "label": {
+         "zh": "改名 MBK",
+         "en": "Renamed MBK"
+        }
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Motobécane",
+       "url": "https://en.wikipedia.org/wiki/Motobécane"
+      },
+      {
+       "title": "Wikidata Q225472",
+       "url": "https://www.wikidata.org/wiki/Q225472"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "saintquentin",
+       "label": {
+        "zh": "圣康坦",
+        "en": "Saint-Quentin"
+       }
+      },
+      {
+       "to": "mobylette",
+       "label": {
+        "zh": "Mobylette",
+        "en": "Mobylette"
+       }
+      },
+      {
+       "to": "yamaha",
+       "label": {
+        "zh": "雅马哈发动机",
+        "en": "Yamaha Motor"
+       }
+      },
+      {
+       "to": "mbk",
+       "label": {
+        "zh": "MBK（今 Yamaha Motor Manufacturing Europe）",
+        "en": "MBK (now Yamaha Motor Manufacturing Europe)"
+       }
+      },
+      {
+       "to": "usmb",
+       "label": {
+        "zh": "美国的 Motobecane",
+        "en": "Motobecane in the US"
+       }
+      }
+     ]
+    },
+    "saintquentin": {
+     "name": {
+      "zh": "圣康坦",
+      "en": "Saint-Quentin"
+     },
+     "title": {
+      "zh": "圣康坦",
+      "en": "Saint-Quentin"
+     },
+     "type": "place",
+     "record": "wd:Q182744",
+     "voice": {
+      "zh": "Motobécane 的总部在圣康坦。圣康坦是法国埃纳省的城市，约 5.3 万人。",
+      "en": "Motobécane was based in Saint-Quentin. Saint-Quentin is a town in the Aisne department of France, with about 53,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q182744（人口 52,528，2025 年 1 月 1 日）。",
+      "en": "Record: Wikidata Q182744 (population 52,528 on 1 January 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q182744",
+       "url": "https://www.wikidata.org/wiki/Q182744"
+      }
+     ]
+    },
+    "mobylette": {
+     "name": {
+      "zh": "Mobylette",
+      "en": "Mobylette"
+     },
+     "title": {
+      "zh": "Mobylette：1,400 万辆轻便摩托",
+      "en": "Mobylette, 14 million mopeds"
+     },
+     "type": "record",
+     "record": "wd:Q1474731",
+     "voice": {
+      "zh": "Mobylette 是 Motobécane 的轻便摩托。48 年里，它一共造了 1,400 万辆。Mobylette 这个名字是一个商标。",
+      "en": "The Mobylette was Motobécane's moped. Over 48 years, 14 million were made. Mobylette is a trademark."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1474731（商标；摩托车型号）；英文维基百科 Motobécane。",
+      "en": "Record: Wikidata Q1474731 (trademark; motorcycle model); English Wikipedia, Motobécane."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1474731",
+       "url": "https://www.wikidata.org/wiki/Q1474731"
+      },
+      {
+       "title": "Wikipedia: Motobécane",
+       "url": "https://en.wikipedia.org/wiki/Motobécane#Mobylette"
+      }
+     ]
+    },
+    "usmb": {
+     "name": {
+      "zh": "美国的 Motobecane",
+      "en": "Motobecane USA"
+     },
+     "title": {
+      "zh": "美国的 Motobecane：同名，不是同一家",
+      "en": "Motobecane USA: same name, different company"
+     },
+     "type": "inst",
+     "voice": {
+      "zh": "美国现在有一家叫 Motobecane 的公司，和法国的 Motobécane 不是同一家。它用这个商标进口自行车，车由台湾的 Kinesis Industry 生产。",
+      "en": "There is an American company called Motobecane today; it is not the French Motobécane. It imports bicycles under the brand, made by Kinesis Industry in Taiwan."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Motobécane 的 Motobecane USA 一节。",
+      "en": "Record: English Wikipedia, Motobécane, section Motobecane USA."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Motobécane (United States)",
+       "url": "https://en.wikipedia.org/wiki/Motob%C3%A9cane#Motobecane_USA"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "kinesis",
+       "label": {
+        "zh": "Kinesis Industry",
+        "en": "Kinesis Industry"
+       }
+      }
+     ]
+    },
+    "kinesis": {
+     "name": {
+      "zh": "Kinesis Industry",
+      "en": "Kinesis Industry"
+     },
+     "title": {
+      "zh": "Kinesis Industry：台湾的车架厂",
+      "en": "Kinesis Industry, a frame maker in Taiwan"
+     },
+     "type": "own",
+     "record": "wd:Q6410718",
+     "voice": {
+      "zh": "美国 Motobecane 的车由 Kinesis Industry 生产。它做自行车车架和零件，1989 年成立。",
+      "en": "Motobecane USA's bikes are made by Kinesis Industry. It makes bicycle frames and parts, and was founded in 1989."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q6410718（没写国家；英文维基百科写它在台湾）。",
+      "en": "Record: Wikidata Q6410718 (no country given; English Wikipedia says Taiwan)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q6410718",
+       "url": "https://www.wikidata.org/wiki/Q6410718"
+      }
+     ],
+     "org": true
+    },
+    "mbk": {
+     "name": {
+      "zh": "MBK",
+      "en": "MBK"
+     },
+     "title": {
+      "zh": "MBK：现在叫 Yamaha Motor Manufacturing Europe",
+      "en": "MBK, now Yamaha Motor Manufacturing Europe"
+     },
+     "type": "own",
+     "record": "wd:Q2725930",
+     "employees": {
+      "value": 550,
+      "year": 2019,
+      "source": {
+       "title": "Wikidata Q2725930",
+       "url": "https://www.wikidata.org/wiki/Q2725930"
+      }
+     },
+     "voice": {
+      "zh": "Motobécane 后来改名 MBK，现在登记的名字是 Yamaha Motor Manufacturing Europe。它在埃纳省鲁夫鲁瓦，主营摩托车制造，有 500 到 999 名雇员。2025 年营业额约 4 亿欧元。它归雅马哈发动机所有。",
+      "en": "Motobécane was later renamed MBK; its registered name is now Yamaha Motor Manufacturing Europe. It is in Rouvroy, Aisne, makes motorcycles and has 500 to 999 employees. Its 2025 revenue was about €400 million. It belongs to Yamaha Motor."
+     },
+     "note": {
+      "zh": "记录：法国企业名录 SIREN 329 035 422：1984 年 1 月 2 日登记，2024 年雇员档 500–999；2025 年营业额 401,049,298 欧元，净利润 7,154,584 欧元。维基数据 Q2725930：雇员 550 人（2019 年），所有者和母公司是雅马哈发动机。",
+      "en": "Record: French company directory, SIREN 329 035 422: registered 2 January 1984, 2024 staff band 500–999; 2025 revenue €401,049,298, net profit €7,154,584. Wikidata Q2725930: 550 employees (2019), owner and parent Yamaha Motor."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "2025 年营业额",
+         "en": "2025 revenue"
+        },
+        "value": 401049298,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "净利润",
+         "en": "net income"
+        },
+        "value": 7154584,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "雇员（2024）",
+         "en": "staff (2024)"
+        },
+        "value": "500–999",
+        "unit": ""
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Annuaire des entreprises: 329035422",
+       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/329035422"
+      },
+      {
+       "title": "Wikidata Q2725930",
+       "url": "https://www.wikidata.org/wiki/Q2725930"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "rouvroy",
+       "label": {
+        "zh": "鲁夫鲁瓦",
+        "en": "Rouvroy"
+       }
+      },
+      {
+       "to": "yamaha",
+       "label": {
+        "zh": "雅马哈发动机",
+        "en": "Yamaha Motor"
+       }
+      },
+      {
+       "to": "annuaire",
+       "label": {
+        "zh": "法国企业名录",
+        "en": "French company directory"
+       }
+      }
+     ]
+    },
+    "rouvroy": {
+     "name": {
+      "zh": "鲁夫鲁瓦",
+      "en": "Rouvroy"
+     },
+     "title": {
+      "zh": "鲁夫鲁瓦",
+      "en": "Rouvroy"
+     },
+     "type": "place",
+     "record": "wd:Q1062183",
+     "voice": {
+      "zh": "MBK 的工厂在鲁夫鲁瓦。鲁夫鲁瓦是埃纳省的一个村子，约 500 人。",
+      "en": "MBK's factory is in Rouvroy. Rouvroy is a village in the Aisne department with about 500 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1062183（人口 508，2025 年 1 月 1 日）。",
+      "en": "Record: Wikidata Q1062183 (population 508 on 1 January 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1062183",
+       "url": "https://www.wikidata.org/wiki/Q1062183"
+      }
+     ]
+    },
+    "annuaire": {
+     "name": {
+      "zh": "法国企业名录",
+      "en": "French company directory"
+     },
+     "title": {
+      "zh": "法国企业名录：谁做的",
+      "en": "The French company directory: who runs it"
+     },
+     "type": "inst",
+     "record": "url:annuaire-entreprises.data.gouv.fr",
+     "voice": {
+      "zh": "MBK 的登记信息来自法国企业名录。这份名录叫 Annuaire des Entreprises，是法国政府的公开网站，可以免费查。它把企业登记、地址、法律公告和年报这些公开数据汇在一起。在法国的开放数据平台上，它列在总理府下属的 Etalab 名下。",
+      "en": "MBK's registration comes from the French company directory. The directory is called Annuaire des Entreprises, a free public French government website. It brings together open data on companies, such as registrations, addresses, legal notices and accounts. On France's open data platform it is listed under Etalab, a service of the Prime Minister's office."
+     },
+     "note": {
+      "zh": "记录：data.gouv.fr 的介绍页：数据来自 Sirene 企业库、国家地址库、商业和公司登记（RNCS）、手工业登记和 BODACC 公告等，“通过 API 汇总”。",
+      "en": "Record: the data.gouv.fr page: the data come from the Sirene company register, the national address base, the trade and companies register (RNCS), the crafts register and BODACC notices, among others, \"retrieved by API\"."
+     },
+     "sources": [
+      {
+       "title": "data.gouv.fr: Annuaire des Entreprises",
+       "url": "https://www.data.gouv.fr/pages/onboarding/annuaire-des-entreprises"
+      }
+     ],
+     "org": true
+    },
+    "yamaha": {
+     "name": {
+      "zh": "雅马哈发动机",
+      "en": "Yamaha Motor"
+     },
+     "title": {
+      "zh": "雅马哈发动机：1981 年买下 Motobécane",
+      "en": "Yamaha Motor, which bought Motobécane in 1981"
+     },
+     "type": "own",
+     "record": "wd:Q158888",
+     "employees": {
+      "value": 55176,
+      "year": 2025,
+      "source": {
+       "title": "Wikidata Q158888",
+       "url": "https://www.wikidata.org/wiki/Q158888"
+      }
+     },
+     "voice": {
+      "zh": "雅马哈发动机 1981 年买下了 Motobécane。它是日本的摩托车公司，1955 年成立，总部在静冈县磐田市。它有约 5.5 万名雇员，股票在东京证券交易所交易。记录里的股东有日本 Master Trust 信托银行、北方信托和丰田汽车。",
+      "en": "Yamaha Motor bought Motobécane in 1981. It is a Japanese motorcycle company, founded in 1955 and based in Iwata, Shizuoka. It has about 55,000 employees, and its shares trade on the Tokyo Stock Exchange. Its shareholders on record include the Master Trust Bank of Japan, Northern Trust and Toyota."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q158888：1955 年 7 月 1 日由川上源一创立；雇员 55,176 人（2025 年）；所有者还有日本托管银行和道富公司，都没写比例。",
+      "en": "Record: Wikidata Q158888: founded 1 July 1955 by Genichi Kawakami; 55,176 employees (2025); owners also include Custody Bank of Japan and State Street Corporation, without percentages."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q158888",
+       "url": "https://www.wikidata.org/wiki/Q158888"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "iwata",
+       "label": {
+        "zh": "磐田市",
+        "en": "Iwata"
+       }
+      },
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      },
+      {
+       "to": "mtbj",
+       "label": {
+        "zh": "日本 Master Trust 信托银行",
+        "en": "Master Trust Bank of Japan"
+       }
+      },
+      {
+       "to": "northerntrust",
+       "label": {
+        "zh": "北方信托",
+        "en": "Northern Trust"
+       }
+      },
+      {
+       "to": "toyota",
+       "label": {
+        "zh": "丰田汽车",
+        "en": "Toyota"
+       }
+      }
+     ]
+    },
+    "iwata": {
+     "name": {
+      "zh": "磐田市",
+      "en": "Iwata"
+     },
+     "title": {
+      "zh": "磐田市",
+      "en": "Iwata"
+     },
+     "type": "place",
+     "record": "wd:Q386651",
+     "voice": {
+      "zh": "雅马哈发动机的总部在磐田市。磐田市在日本静冈县，约 17 万人。",
+      "en": "Yamaha Motor is based in Iwata. Iwata is a city in Shizuoka Prefecture, Japan, with about 170,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q386651（人口 165,688，2021 年 3 月）。",
+      "en": "Record: Wikidata Q386651 (population 165,688 in March 2021)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q386651",
+       "url": "https://www.wikidata.org/wiki/Q386651"
+      }
+     ]
+    },
+    "tse": {
+     "name": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "title": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q217475",
+     "voice": {
+      "zh": "雅马哈发动机的股票在这里交易。东京证券交易所是日本最大的证券交易所，1949 年成立。",
+      "en": "Yamaha Motor's shares trade here. The Tokyo Stock Exchange is Japan's largest stock exchange, founded in 1949."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q217475（1949 年 5 月 16 日；在东京兜町；归日本交易所集团所有）。",
+      "en": "Record: Wikidata Q217475 (16 May 1949; in Kabutochō, Tokyo; owned by Japan Exchange Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q217475",
+       "url": "https://www.wikidata.org/wiki/Q217475"
+      }
+     ],
+     "org": true
+    },
+    "northerntrust": {
+     "name": {
+      "zh": "北方信托",
+      "en": "Northern Trust"
+     },
+     "title": {
+      "zh": "北方信托：雅马哈发动机的股东",
+      "en": "Northern Trust, a Yamaha Motor shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q970695",
+     "employees": {
+      "value": 20900,
+      "year": 2020,
+      "source": {
+       "title": "Wikidata Q970695",
+       "url": "https://www.wikidata.org/wiki/Q970695"
+      }
+     },
+     "voice": {
+      "zh": "北方信托是雅马哈发动机的股东之一。它是美国的银行和资产管理公司，1889 年成立，总部在芝加哥。它有约 2.1 万名雇员，股票在纳斯达克交易。",
+      "en": "Northern Trust is one of Yamaha Motor's shareholders. It is an American bank and asset manager, founded in 1889 and based in Chicago. It has about 21,000 employees, and its shares trade on Nasdaq."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q970695（雇员 20,900 人，2020 年）。",
+      "en": "Record: Wikidata Q970695 (20,900 employees in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q970695",
+       "url": "https://www.wikidata.org/wiki/Q970695"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "chicago",
+       "label": {
+        "zh": "芝加哥",
+        "en": "Chicago"
+       }
+      },
+      {
+       "to": "nasdaq",
+       "label": {
+        "zh": "纳斯达克",
+        "en": "Nasdaq"
+       }
+      }
+     ]
+    },
+    "chicago": {
+     "name": {
+      "zh": "芝加哥",
+      "en": "Chicago"
+     },
+     "title": {
+      "zh": "芝加哥",
+      "en": "Chicago"
+     },
+     "type": "place",
+     "record": "wd:Q1297",
+     "voice": {
+      "zh": "北方信托的总部在芝加哥。芝加哥是伊利诺伊州最大的城市，约 270 万人。",
+      "en": "Northern Trust is based in Chicago. Chicago is the largest city in Illinois, with about 2.7 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1297（人口 2,746,388，2020 年）。",
+      "en": "Record: Wikidata Q1297 (population 2,746,388 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1297",
+       "url": "https://www.wikidata.org/wiki/Q1297"
+      }
+     ]
+    },
+    "nasdaq": {
+     "name": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "title": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "type": "inst",
+     "record": "wd:Q82059",
+     "voice": {
+      "zh": "北方信托的股票在这里交易。纳斯达克是美国的证券交易所，1971 年开始交易，总部在纽约。它从一开始就是全电子化的交易所。",
+      "en": "Northern Trust's shares trade here. Nasdaq is an American stock exchange that began trading in 1971 and is based in New York City. It has been fully electronic from the start."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q82059（1971 年 2 月 4 日；母公司 Nasdaq, Inc.）。",
+      "en": "Record: Wikidata Q82059 (4 February 1971; parent Nasdaq, Inc.)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q82059",
+       "url": "https://www.wikidata.org/wiki/Q82059"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      }
+     ]
+    },
+    "nyc": {
+     "name": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "title": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "type": "place",
+     "record": "wd:Q60",
+     "voice": {
+      "zh": "纳斯达克的总部在纽约。纽约是美国人口最多的城市。",
+      "en": "Nasdaq is based in New York City. New York City is the most populous city in the United States."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q60（人口 8,804,190，2020 年）。",
+      "en": "Record: Wikidata Q60 (population 8,804,190 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q60",
+       "url": "https://www.wikidata.org/wiki/Q60"
+      }
+     ]
+    },
+    "toyota": {
+     "name": {
+      "zh": "丰田汽车",
+      "en": "Toyota"
+     },
+     "title": {
+      "zh": "丰田汽车：雅马哈发动机的股东",
+      "en": "Toyota, a Yamaha Motor shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q53268",
+     "employees": {
+      "value": 359542,
+      "year": 2020,
+      "source": {
+       "title": "Wikidata Q53268",
+       "url": "https://www.wikidata.org/wiki/Q53268"
+      }
+     },
+     "voice": {
+      "zh": "丰田汽车是雅马哈发动机的股东之一。它是日本的汽车公司，1937 年成立，总部在爱知县丰田市。它有约 36 万名雇员，股票在东京证券交易所交易。",
+      "en": "Toyota is one of Yamaha Motor's shareholders. It is a Japanese car maker, founded in 1937 and based in Toyota City, Aichi. It has about 360,000 employees, and its shares trade on the Tokyo Stock Exchange."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q53268（创办人丰田喜一郎；雇员 359,542 人，2020 年 3 月 31 日；所有者记为日本生命保险）。",
+      "en": "Record: Wikidata Q53268 (founded by Kiichirō Toyoda; 359,542 employees on 31 March 2020; owner given as Nippon Life Insurance)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q53268",
+       "url": "https://www.wikidata.org/wiki/Q53268"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      }
+     ]
+    },
+    "mtbj": {
+     "name": {
+      "zh": "日本 Master Trust 信托银行",
+      "en": "Master Trust Bank of Japan"
+     },
+     "title": {
+      "zh": "日本 Master Trust 信托银行：替别人拿着股票",
+      "en": "Master Trust Bank of Japan, which holds shares for others"
+     },
+     "type": "own",
+     "record": "wd:Q2412772",
+     "voice": {
+      "zh": "日本 Master Trust 信托银行是雅马哈发动机的股东。它名下的股票记在“信托账户”里。信托账户里的股票是它替基金和年金保管的，股票真正的主人不在名单上。它 2000 年成立，总部在东京。它归三菱日联信托银行所有。",
+      "en": "The Master Trust Bank of Japan is a Yamaha Motor shareholder. Its shares are held in a \"trust account\". Shares in a trust account are kept on behalf of funds and pension schemes; their real owners are not on the list. It was founded in 2000 and is based in Tokyo. It is owned by Mitsubishi UFJ Trust and Banking."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2412772（2000 年 5 月 9 日成立；总部在东京港区；所有者三菱日联信托银行，母公司三菱日联金融集团）。",
+      "en": "Record: Wikidata Q2412772 (founded 9 May 2000; based in Minato, Tokyo; owner Mitsubishi UFJ Trust and Banking, parent Mitsubishi UFJ Financial Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2412772",
+       "url": "https://www.wikidata.org/wiki/Q2412772"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      },
+      {
+       "to": "mufgtb",
+       "label": {
+        "zh": "三菱日联信托银行",
+        "en": "Mitsubishi UFJ Trust and Banking"
+       }
+      }
+     ]
+    },
+    "tokyo": {
+     "name": {
+      "zh": "东京",
+      "en": "Tokyo"
+     },
+     "title": {
+      "zh": "东京",
+      "en": "Tokyo"
+     },
+     "type": "place",
+     "record": "wd:Q1490",
+     "voice": {
+      "zh": "日本 Master Trust 信托银行的总部在东京。东京是日本的首都，约 1,400 万人。",
+      "en": "The Master Trust Bank of Japan is based in Tokyo. Tokyo is the capital of Japan, with about 14 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1490（东京都人口 14,264,798，2022 年）。",
+      "en": "Record: Wikidata Q1490 (Tokyo Metropolis population 14,264,798 in 2022)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1490",
+       "url": "https://www.wikidata.org/wiki/Q1490"
+      }
+     ]
+    },
+    "mufgtb": {
+     "name": {
+      "zh": "三菱日联信托银行",
+      "en": "Mitsubishi UFJ Trust and Banking"
+     },
+     "title": {
+      "zh": "三菱日联信托银行：拥有日本 Master Trust 信托银行",
+      "en": "Mitsubishi UFJ Trust and Banking, which owns Master Trust Bank of Japan"
+     },
+     "type": "own",
+     "record": "wd:Q6883178",
+     "voice": {
+      "zh": "三菱日联信托银行拥有日本 Master Trust 信托银行。它 1927 年成立，总部在东京。它归三菱日联金融集团所有。",
+      "en": "Mitsubishi UFJ Trust and Banking owns the Master Trust Bank of Japan. It was founded in 1927 and is based in Tokyo. It is owned by Mitsubishi UFJ Financial Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q6883178（1927 年 3 月 10 日成立；所有者和母公司都是三菱日联金融集团）。",
+      "en": "Record: Wikidata Q6883178 (founded 10 March 1927; owner and parent: Mitsubishi UFJ Financial Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q6883178",
+       "url": "https://www.wikidata.org/wiki/Q6883178"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      },
+      {
+       "to": "mufg",
+       "label": {
+        "zh": "三菱日联金融集团",
+        "en": "Mitsubishi UFJ Financial Group"
+       }
+      }
+     ]
+    },
+    "mufg": {
+     "name": {
+      "zh": "三菱日联金融集团",
+      "en": "Mitsubishi UFJ Financial Group"
+     },
+     "title": {
+      "zh": "三菱日联金融集团：链条又绕回来",
+      "en": "Mitsubishi UFJ Financial Group, where the chain loops back"
+     },
+     "type": "own",
+     "record": "wd:Q1542175",
+     "employees": {
+      "value": 104900,
+      "year": 2016,
+      "source": {
+       "title": "Wikidata Q1542175",
+       "url": "https://www.wikidata.org/wiki/Q1542175"
+      }
+     },
+     "voice": {
+      "zh": "三菱日联金融集团拥有三菱日联信托银行。它是日本的银行控股公司，2005 年成立。它有约 10 万名雇员，股票在东京证券交易所交易。它自己的股东里也有日本 Master Trust 信托银行，记在信托账户名下。记录里，它的母公司是三菱集团。",
+      "en": "Mitsubishi UFJ Financial Group owns Mitsubishi UFJ Trust and Banking. It is a Japanese bank holding company, founded in 2005. It has about 100,000 employees, and its shares trade on the Tokyo Stock Exchange. Its own shareholders include the Master Trust Bank of Japan, through a trust account. On record, its parent is the Mitsubishi Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1542175：2005 年 10 月 1 日成立；雇员 104,900 人（2016 年 3 月 31 日）；所有者：日本 Trustee Services 信托银行 5.28%、日本 Master Trust 信托银行 3.81%（都标为受托人，2016 年 3 月 31 日）、先锋领航 1.97%（2017 年）；母公司记为三菱集团。也在纽约和名古屋的交易所交易。",
+      "en": "Record: Wikidata Q1542175: founded 1 October 2005; 104,900 employees (31 March 2016); owners: Japan Trustee Services Bank 5.28% and Master Trust Bank of Japan 3.81% (both marked as trustee, 31 March 2016), The Vanguard Group 1.97% (2017); parent given as the Mitsubishi Group. Also listed in New York and Nagoya."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1542175",
+       "url": "https://www.wikidata.org/wiki/Q1542175"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      },
+      {
+       "to": "mtbj",
+       "label": {
+        "zh": "日本 Master Trust 信托银行",
+        "en": "Master Trust Bank of Japan"
+       }
+      },
+      {
+       "to": "mitsubishi",
+       "label": {
+        "zh": "三菱集团",
+        "en": "Mitsubishi Group"
+       }
+      }
+     ]
+    },
+    "mitsubishi": {
+     "name": {
+      "zh": "三菱集团",
+      "en": "Mitsubishi Group"
+     },
+     "title": {
+      "zh": "三菱集团",
+      "en": "The Mitsubishi Group"
+     },
+     "type": "inst",
+     "record": "wd:Q183275",
+     "employees": {
+      "value": 350000,
+      "year": 2010,
+      "source": {
+       "title": "Wikidata Q183275",
+       "url": "https://www.wikidata.org/wiki/Q183275"
+      }
+     },
+     "voice": {
+      "zh": "记录里，三菱日联金融集团的母公司是三菱集团。三菱集团是一组独立经营的日本公司，1870 年创立，总部在东京。它约有 35 万名雇员。",
+      "en": "On record, the parent of Mitsubishi UFJ Financial Group is the Mitsubishi Group. The Mitsubishi Group is a set of independently run Japanese companies, founded in 1870 and based in Tokyo. It has about 350,000 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q183275（创办人岩崎弥太郎；雇员 350,000 人，2010 年）。",
+      "en": "Record: Wikidata Q183275 (founded by Iwasaki Yatarō; 350,000 employees in 2010)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q183275",
+       "url": "https://www.wikidata.org/wiki/Q183275"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      }
+     ]
+    },
+    "equip": {
+     "name": {
+      "zh": "法国自行车装备规定",
+      "en": "French bicycle rules"
+     },
+     "title": {
+      "zh": "法国的规定：自行车必须有的装备",
+      "en": "French rules: what a bicycle must have"
+     },
+     "type": "rule",
+     "voice": {
+      "zh": "我前面有一盏灯，后面有一个红色尾灯。法国规定，自行车要有白色或黄色的前灯和红色的尾灯，还要有反光片、前后刹车和车铃。夜里或看不清时要开灯，缺灯最高罚 38 欧元。专业商家卖的自行车还要有唯一的识别编号，我身上没看到。",
+      "en": "I have a front lamp and a red rear light. French rules say a bicycle needs a white or yellow front light and a red rear light, plus reflectors, front and rear brakes and a bell. Lights must be on at night or when visibility is poor; a missing light can cost up to €38. Bicycles sold by professional dealers also need a unique identification number; I can see none on me."
+     },
+     "note": {
+      "zh": "记录：法国政府的 Service Public 网站：前灯不晃眼，尾灯不闪；前面白色反光片，后面红色反光片，车轮侧面和脚踏上是橙色反光片；车铃 50 米外要听得见。",
+      "en": "Record: the French government's Service Public site: front light must not dazzle, rear light must not flash; white reflector at the front, red at the back, orange on wheels and pedals; the bell must be audible at 50 m."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "铃声距离",
+         "en": "bell range"
+        },
+        "value": 50,
+        "unit": "m"
+       },
+       {
+        "label": {
+         "zh": "灯和反光片罚款上限",
+         "en": "max fine, lights"
+        },
+        "value": 38,
+        "unit": "€"
+       },
+       {
+        "label": {
+         "zh": "刹车",
+         "en": "brakes"
+        },
+        "value": 2,
+        "unit": ""
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "Service Public: Équipements obligatoires à vélo",
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34169"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,967 @@
+{
+ "photo": "4-pen.jpg",
+ "w": 1050,
+ "h": 1400,
+ "scene": {
+  "zh": "一只手拿着一支蓝色的笔，背景是米色的布。",
+  "en": "A hand holding a blue pen against beige fabric."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "uni 蓝色签字笔",
+    "en": "uni blue sign pen"
+   },
+   "box_2d": [20, 450, 860, 600],
+   "details": [
+    {
+     "label": {
+      "zh": "公司名",
+      "en": "Company name"
+     },
+     "text": "MITSUBISHI PENCIL CO.,LTD",
+     "point": [440, 497],
+     "box_2d": [380, 485, 520, 510],
+     "to": "mpc"
+    },
+    {
+     "label": {
+      "zh": "型号",
+      "en": "Model code"
+     },
+     "text": "MYT-7",
+     "point": [640, 567],
+     "box_2d": [625, 555, 655, 580],
+     "to": "myt7"
+    },
+    {
+     "label": {
+      "zh": "条码",
+      "en": "Barcode"
+     },
+     "text": "4902778138311",
+     "point": [715, 540],
+     "box_2d": [640, 515, 790, 560],
+     "to": "barcode"
+    },
+    {
+     "label": {
+      "zh": "产地",
+      "en": "Made in"
+     },
+     "text": "MADE IN VIETNAM",
+     "point": [665, 508],
+     "box_2d": [620, 498, 715, 518],
+     "to": "vietnam"
+    },
+    {
+     "label": {
+      "zh": "材料标记",
+      "en": "Material mark"
+     },
+     "text": "R-PP,PE他",
+     "point": [768, 562],
+     "box_2d": [750, 552, 790, 575],
+     "to": "rpp"
+    },
+    {
+     "label": {
+      "zh": "日文说明",
+      "en": "Japanese text"
+     },
+     "text": {
+      "zh": "笔杆上印着几行日文的使用注意",
+      "en": "A few lines of usage warnings in Japanese"
+     },
+     "point": [450, 545],
+     "box_2d": [380, 525, 600, 590]
+    },
+    {
+     "label": {
+      "zh": "金色环",
+      "en": "Gold ring"
+     },
+     "text": {
+      "zh": "笔帽下面有一圈金色的环",
+      "en": "A gold ring below the cap"
+     },
+     "point": [362, 527],
+     "box_2d": [352, 490, 372, 570]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一支深蓝色的笔，笔帽上有笔夹，笔帽下面有一圈金色的环。我的笔杆上印着几行日文和 MITSUBISHI PENCIL CO.,LTD。下面贴着一张白色标签，上面有 MYT-7、条码和 MADE IN VIETNAM。",
+     "en": "I am a dark blue pen with a clip on my cap and a gold ring below it. Lines of Japanese and MITSUBISHI PENCIL CO.,LTD are printed on my barrel. Below them is a white sticker with MYT-7, a barcode and MADE IN VIETNAM."
+    }
+   },
+   "places": {
+    "mpc": {
+     "name": {
+      "zh": "三菱铅笔",
+      "en": "Mitsubishi Pencil"
+     },
+     "title": {
+      "zh": "三菱铅笔：做我的公司",
+      "en": "Mitsubishi Pencil, which made me"
+     },
+     "type": "own",
+     "record": "wd:Q867714",
+     "employees": {
+      "value": 2871,
+      "year": 2025,
+      "source": {
+       "title": "EDINET DB: 三菱鉛筆 有価証券報告書 FY2025",
+       "url": "https://edinetdb.jp/company/E02366/text?fy=2025#employees"
+      }
+     },
+     "voice": {
+      "zh": "我笔杆上印着 MITSUBISHI PENCIL CO.,LTD。三菱铅笔 1887 年在东京创立，总部也在东京。它和三菱集团没有关系，只是名字一样。它有约 2,900 名员工，股票在东京证券交易所交易。2024 年它买下了德国的凌美。",
+      "en": "MITSUBISHI PENCIL CO.,LTD is printed on my barrel. Mitsubishi Pencil was founded in Tokyo in 1887 and is still based there. It has no link to the Mitsubishi Group; only the name is the same. It has about 2,900 employees, and its shares trade on the Tokyo Stock Exchange. In 2024 it bought Lamy, a German company."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Uni-ball：1887 年由真崎仁六创立，叫真崎铅笔制造所，二战后改名三菱铅笔，总部在东京品川。2025 财年有价证券报告书：合并员工 2,871 人（2025 年 12 月 31 日），另有临时员工年均 452 人。股票代码 7976。",
+      "en": "Record: English Wikipedia, Uni-ball: founded in 1887 by Niroku Masaki as the Masaki Pencil Manufacturing Company, renamed Mitsubishi Pencil after World War II, based in Shinagawa, Tokyo. Annual securities report FY2025: 2,871 consolidated employees (31 December 2025), plus an average of 452 temporary staff. Ticker 7976."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Uni-ball",
+       "url": "https://en.wikipedia.org/wiki/Uni-ball"
+      },
+      {
+       "title": "Wikidata Q867714",
+       "url": "https://www.wikidata.org/wiki/Q867714"
+      },
+      {
+       "title": "EDINET DB: 三菱鉛筆 有価証券報告書 FY2025",
+       "url": "https://edinetdb.jp/company/E02366/text?fy=2025#employees"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      },
+      {
+       "to": "mitsubishi",
+       "label": {
+        "zh": "三菱集团",
+        "en": "Mitsubishi Group"
+       }
+      },
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      },
+      {
+       "to": "mpcholders",
+       "label": {
+        "zh": "三菱铅笔的股东名单",
+        "en": "Mitsubishi Pencil's shareholder list"
+       }
+      },
+      {
+       "to": "lamy",
+       "label": {
+        "zh": "凌美",
+        "en": "Lamy"
+       }
+      },
+      {
+       "to": "mpcvn",
+       "label": {
+        "zh": "三菱铅笔越南公司",
+        "en": "Mitsubishi Pencil Vietnam"
+       }
+      }
+     ]
+    },
+    "tokyo": {
+     "name": {
+      "zh": "东京",
+      "en": "Tokyo"
+     },
+     "title": {
+      "zh": "东京",
+      "en": "Tokyo"
+     },
+     "type": "place",
+     "record": "wd:Q1490",
+     "voice": {
+      "zh": "做我的三菱铅笔总部在东京。东京是日本的首都，约 1,400 万人。",
+      "en": "Mitsubishi Pencil, which made me, is based in Tokyo. Tokyo is the capital of Japan, with about 14 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1490（东京都人口 14,264,798，2022 年）。",
+      "en": "Record: Wikidata Q1490 (Tokyo Metropolis population 14,264,798 in 2022)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1490",
+       "url": "https://www.wikidata.org/wiki/Q1490"
+      }
+     ]
+    },
+    "tse": {
+     "name": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "title": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q217475",
+     "voice": {
+      "zh": "三菱铅笔的股票在这里交易。东京证券交易所是日本最大的证券交易所，1949 年成立。",
+      "en": "Mitsubishi Pencil's shares trade here. The Tokyo Stock Exchange is Japan's largest stock exchange, founded in 1949."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q217475（1949 年 5 月 16 日；在东京兜町；归日本交易所集团所有）。",
+      "en": "Record: Wikidata Q217475 (16 May 1949; in Kabutochō, Tokyo; owned by Japan Exchange Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q217475",
+       "url": "https://www.wikidata.org/wiki/Q217475"
+      }
+     ],
+     "org": true
+    },
+    "mitsubishi": {
+     "name": {
+      "zh": "三菱集团",
+      "en": "Mitsubishi Group"
+     },
+     "title": {
+      "zh": "三菱集团：名字一样，记录说没关系",
+      "en": "The Mitsubishi Group: same name, no link on record"
+     },
+     "type": "inst",
+     "record": "wd:Q183275",
+     "employees": {
+      "value": 350000,
+      "year": 2010,
+      "source": {
+       "title": "Wikidata Q183275",
+       "url": "https://www.wikidata.org/wiki/Q183275"
+      }
+     },
+     "voice": {
+      "zh": "三菱铅笔和三菱集团名字一样，记录说两者没有关系。三菱集团是一组独立经营的日本公司，1870 年创立，总部在东京。它约有 35 万名雇员。",
+      "en": "Mitsubishi Pencil and the Mitsubishi Group share a name; the record says they are not linked. The Mitsubishi Group is a set of independently run Japanese companies, founded in 1870 and based in Tokyo. It has about 350,000 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q183275（创办人岩崎弥太郎；雇员 350,000 人，2010 年）。英文维基百科 Uni-ball：三菱铅笔和三菱集团没有关系，从来不是三菱财团的一员，只是名字和标志几乎一样。",
+      "en": "Record: Wikidata Q183275 (founded by Iwasaki Yatarō; 350,000 employees in 2010). English Wikipedia, Uni-ball: Mitsubishi Pencil is unrelated to the Mitsubishi Group and was never part of its keiretsu; only the name and logo are almost the same."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q183275",
+       "url": "https://www.wikidata.org/wiki/Q183275"
+      },
+      {
+       "title": "Wikipedia: Uni-ball",
+       "url": "https://en.wikipedia.org/wiki/Uni-ball#History"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      }
+     ]
+    },
+    "mpcholders": {
+     "name": {
+      "zh": "三菱铅笔的股东名单",
+      "en": "Mitsubishi Pencil's shareholder list"
+     },
+     "title": {
+      "zh": "三菱铅笔的股东名单：前三名",
+      "en": "Mitsubishi Pencil's shareholder list: the top three"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "三菱铅笔的股东名单按 2026 年 6 月底公布。前三名是日本 Master Trust 信托银行、横滨银行和三菱铅笔交易方持股会。每一家持有的都不到一成。",
+      "en": "Mitsubishi Pencil's shareholder list is published as of the end of June 2026. The top three are the Master Trust Bank of Japan, the Bank of Yokohama and the Mitsubishi Pencil business partners' shareholding association. Each holds less than a tenth."
+     },
+     "note": {
+      "zh": "记录：2026 年 6 月 30 日的前五大股东：日本 Master Trust 信托银行（信托账户）6.24%，横滨银行 5.38%，三菱铅笔交易方持股会 4.66%，三井住友银行 4.57%，三井住友信托银行 4.51%。",
+      "en": "Record: top five shareholders on 30 June 2026: Master Trust Bank of Japan (trust account) 6.24%, Bank of Yokohama 5.38%, Mitsubishi Pencil business partners' shareholding association 4.66%, Sumitomo Mitsui Banking Corporation 4.57%, Sumitomo Mitsui Trust Bank 4.51%."
+     },
+     "data": {
+      "type": "stats",
+      "items": [
+       {
+        "label": {
+         "zh": "日本 Master Trust",
+         "en": "Master Trust Bank"
+        },
+        "value": 6.24,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "zh": "横滨银行",
+         "en": "Bank of Yokohama"
+        },
+        "value": 5.38,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "zh": "交易方持股会",
+         "en": "Partners' association"
+        },
+        "value": 4.66,
+        "unit": "%"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "title": "the-shashi: 三菱鉛筆 大株主",
+       "url": "https://the-shashi.com/tse/7976/shareholders/"
+      }
+     ],
+     "branches": [
+      {
+       "to": "mtbj",
+       "label": {
+        "zh": "日本 Master Trust 信托银行",
+        "en": "Master Trust Bank of Japan"
+       }
+      },
+      {
+       "to": "yokohama",
+       "label": {
+        "zh": "横滨银行",
+        "en": "Bank of Yokohama"
+       }
+      },
+      {
+       "to": "kyoryoku",
+       "label": {
+        "zh": "三菱铅笔交易方持股会",
+        "en": "Mitsubishi Pencil business partners' shareholding association"
+       }
+      }
+     ]
+    },
+    "mtbj": {
+     "name": {
+      "zh": "日本 Master Trust 信托银行",
+      "en": "Master Trust Bank of Japan"
+     },
+     "title": {
+      "zh": "日本 Master Trust 信托银行：替别人拿着股票",
+      "en": "Master Trust Bank of Japan, which holds shares for others"
+     },
+     "type": "own",
+     "record": "wd:Q2412772",
+     "voice": {
+      "zh": "日本 Master Trust 信托银行是三菱铅笔的第一大股东。它名下的股票记在“信托账户”里。信托账户里的股票是它替基金和年金保管的，股票真正的主人不在名单上。它 2000 年成立，总部在东京。它归三菱日联信托银行所有。",
+      "en": "The Master Trust Bank of Japan is Mitsubishi Pencil's largest shareholder. Its shares are held in a \"trust account\". Shares in a trust account are kept on behalf of funds and pension schemes; their real owners are not on the list. It was founded in 2000 and is based in Tokyo. It is owned by Mitsubishi UFJ Trust and Banking."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2412772（2000 年 5 月 9 日成立；总部在东京港区；所有者三菱日联信托银行，母公司三菱日联金融集团）。",
+      "en": "Record: Wikidata Q2412772 (founded 9 May 2000; based in Minato, Tokyo; owner Mitsubishi UFJ Trust and Banking, parent Mitsubishi UFJ Financial Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2412772",
+       "url": "https://www.wikidata.org/wiki/Q2412772"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      },
+      {
+       "to": "mufgtb",
+       "label": {
+        "zh": "三菱日联信托银行",
+        "en": "Mitsubishi UFJ Trust and Banking"
+       }
+      }
+     ]
+    },
+    "mufgtb": {
+     "name": {
+      "zh": "三菱日联信托银行",
+      "en": "Mitsubishi UFJ Trust and Banking"
+     },
+     "title": {
+      "zh": "三菱日联信托银行：拥有日本 Master Trust 信托银行",
+      "en": "Mitsubishi UFJ Trust and Banking, which owns Master Trust Bank of Japan"
+     },
+     "type": "own",
+     "record": "wd:Q6883178",
+     "voice": {
+      "zh": "三菱日联信托银行拥有日本 Master Trust 信托银行。它 1927 年成立，总部在东京。它归三菱日联金融集团所有。",
+      "en": "Mitsubishi UFJ Trust and Banking owns the Master Trust Bank of Japan. It was founded in 1927 and is based in Tokyo. It is owned by Mitsubishi UFJ Financial Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q6883178（1927 年 3 月 10 日成立；所有者和母公司都是三菱日联金融集团）。",
+      "en": "Record: Wikidata Q6883178 (founded 10 March 1927; owner and parent: Mitsubishi UFJ Financial Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q6883178",
+       "url": "https://www.wikidata.org/wiki/Q6883178"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tokyo",
+       "label": {
+        "zh": "东京",
+        "en": "Tokyo"
+       }
+      },
+      {
+       "to": "mufg",
+       "label": {
+        "zh": "三菱日联金融集团",
+        "en": "Mitsubishi UFJ Financial Group"
+       }
+      }
+     ]
+    },
+    "mufg": {
+     "name": {
+      "zh": "三菱日联金融集团",
+      "en": "Mitsubishi UFJ Financial Group"
+     },
+     "title": {
+      "zh": "三菱日联金融集团：链条又绕回来",
+      "en": "Mitsubishi UFJ Financial Group, where the chain loops back"
+     },
+     "type": "own",
+     "record": "wd:Q1542175",
+     "employees": {
+      "value": 104900,
+      "year": 2016,
+      "source": {
+       "title": "Wikidata Q1542175",
+       "url": "https://www.wikidata.org/wiki/Q1542175"
+      }
+     },
+     "voice": {
+      "zh": "三菱日联金融集团拥有三菱日联信托银行。它是日本的银行控股公司，2005 年成立。它有约 10 万名雇员，股票在东京证券交易所交易。它自己的股东里也有日本 Master Trust 信托银行，记在信托账户名下。记录里，它的母公司是三菱集团。",
+      "en": "Mitsubishi UFJ Financial Group owns Mitsubishi UFJ Trust and Banking. It is a Japanese bank holding company, founded in 2005. It has about 100,000 employees, and its shares trade on the Tokyo Stock Exchange. Its own shareholders include the Master Trust Bank of Japan, through a trust account. On record, its parent is the Mitsubishi Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1542175：2005 年 10 月 1 日成立；雇员 104,900 人（2016 年 3 月 31 日）；所有者：日本 Trustee Services 信托银行 5.28%、日本 Master Trust 信托银行 3.81%（都标为受托人，2016 年 3 月 31 日）、先锋领航 1.97%（2017 年）；母公司记为三菱集团。也在纽约和名古屋的交易所交易。",
+      "en": "Record: Wikidata Q1542175: founded 1 October 2005; 104,900 employees (31 March 2016); owners: Japan Trustee Services Bank 5.28% and Master Trust Bank of Japan 3.81% (both marked as trustee, 31 March 2016), The Vanguard Group 1.97% (2017); parent given as the Mitsubishi Group. Also listed in New York and Nagoya."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1542175",
+       "url": "https://www.wikidata.org/wiki/Q1542175"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      },
+      {
+       "to": "mtbj",
+       "label": {
+        "zh": "日本 Master Trust 信托银行",
+        "en": "Master Trust Bank of Japan"
+       }
+      },
+      {
+       "to": "mitsubishi",
+       "label": {
+        "zh": "三菱集团",
+        "en": "Mitsubishi Group"
+       }
+      }
+     ]
+    },
+    "yokohama": {
+     "name": {
+      "zh": "横滨银行",
+      "en": "Bank of Yokohama"
+     },
+     "title": {
+      "zh": "横滨银行：三菱铅笔的第二大股东",
+      "en": "Bank of Yokohama, Mitsubishi Pencil's second-largest shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q2744340",
+     "employees": {
+      "value": 4733,
+      "year": "",
+      "source": {
+       "title": "Wikidata Q2744340",
+       "url": "https://www.wikidata.org/wiki/Q2744340"
+      }
+     },
+     "voice": {
+      "zh": "横滨银行是三菱铅笔的第二大股东。它是日本的地方银行，1920 年成立。它有约 4,700 名雇员。它归横滨金融集团所有。",
+      "en": "The Bank of Yokohama is Mitsubishi Pencil's second-largest shareholder. It is a Japanese regional bank, founded in 1920. It has about 4,700 employees. It is owned by Yokohama Financial Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2744340（总部在横滨；雇员 4,733 人，没写年份；母公司 Q22122898）。",
+      "en": "Record: Wikidata Q2744340 (based in Yokohama; 4,733 employees, year not given; parent Q22122898)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2744340",
+       "url": "https://www.wikidata.org/wiki/Q2744340"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "yfg",
+       "label": {
+        "zh": "横滨金融集团",
+        "en": "Yokohama Financial Group"
+       }
+      }
+     ]
+    },
+    "yfg": {
+     "name": {
+      "zh": "横滨金融集团",
+      "en": "Yokohama Financial Group"
+     },
+     "title": {
+      "zh": "横滨金融集团：两个名字",
+      "en": "Yokohama Financial Group: two names"
+     },
+     "type": "own",
+     "record": "wd:Q22122898",
+     "voice": {
+      "zh": "横滨金融集团拥有横滨银行。它是日本的银行控股公司，2016 年成立。维基数据的中文名还是旧名“康科迪亚金融集团”。",
+      "en": "Yokohama Financial Group owns the Bank of Yokohama. It is a Japanese bank holding company, founded in 2016. Its Chinese label on Wikidata still shows the old name, Concordia Financial Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q22122898（2016 年 4 月 1 日成立；英文名 Yokohama Financial Group，中文名 康科迪亞金融集團）。",
+      "en": "Record: Wikidata Q22122898 (founded 1 April 2016; English label Yokohama Financial Group, Chinese label 康科迪亞金融集團, i.e. Concordia Financial Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q22122898",
+       "url": "https://www.wikidata.org/wiki/Q22122898"
+      }
+     ],
+     "org": true
+    },
+    "kyoryoku": {
+     "name": {
+      "zh": "交易方持股会",
+      "en": "Business partners' association"
+     },
+     "title": {
+      "zh": "交易方持股会：成员不公开",
+      "en": "Business partners' association: members not public"
+     },
+     "type": "own",
+     "wall": true,
+     "voice": {
+      "zh": "三菱铅笔的第三大股东是“三菱铅笔交易方持股会”。持股会是和公司做生意的伙伴一起出钱买它股票的组织。它的成员名单不公开，我查不到是哪些公司。",
+      "en": "Mitsubishi Pencil's third-largest shareholder is its business partners' shareholding association. Such an association is a group of a company's business partners who buy its shares together. Its members are not made public, so I cannot find which companies they are."
+     }
+    },
+    "lamy": {
+     "name": {
+      "zh": "凌美",
+      "en": "Lamy"
+     },
+     "title": {
+      "zh": "凌美：2024 年被三菱铅笔买下",
+      "en": "Lamy, bought by Mitsubishi Pencil in 2024"
+     },
+     "type": "own",
+     "record": "wd:Q637707",
+     "employees": {
+      "value": 353,
+      "year": 2018,
+      "source": {
+       "title": "Wikidata Q637707",
+       "url": "https://www.wikidata.org/wiki/Q637707"
+      }
+     },
+     "voice": {
+      "zh": "2024 年，三菱铅笔买下了凌美。凌美是德国的钢笔公司，1930 年在海德堡成立。它有约 350 名雇员。",
+      "en": "In 2024 Mitsubishi Pencil bought Lamy. Lamy is a German pen company, founded in Heidelberg in 1930. It has about 350 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q637707（雇员 353 人，2018 年）；2024 年 2 月 28 日的新闻稿。正式名称 C. Josef Lamy GmbH。",
+      "en": "Record: Wikidata Q637707 (353 employees in 2018); press release of 28 February 2024. Full name C. Josef Lamy GmbH."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q637707",
+       "url": "https://www.wikidata.org/wiki/Q637707"
+      },
+      {
+       "title": "Press release: The Mitsubishi Pencil Company acquires LAMY (2024)",
+       "url": "https://www.newswire.ca/news-releases/the-mitsubishi-pencil-company-acquires-lamy-aiming-to-lead-the-company-and-brand-into-the-future-834556628.html"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "heidelberg",
+       "label": {
+        "zh": "海德堡",
+        "en": "Heidelberg"
+       }
+      }
+     ]
+    },
+    "heidelberg": {
+     "name": {
+      "zh": "海德堡",
+      "en": "Heidelberg"
+     },
+     "title": {
+      "zh": "海德堡",
+      "en": "Heidelberg"
+     },
+     "type": "place",
+     "record": "wd:Q2966",
+     "voice": {
+      "zh": "凌美在海德堡。海德堡是德国西南部的城市，约 16 万人。",
+      "en": "Lamy is in Heidelberg. Heidelberg is a city in south-west Germany with about 160,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2966（巴登-符腾堡州；人口 156,092，2025 年底）。",
+      "en": "Record: Wikidata Q2966 (Baden-Württemberg; population 156,092 at the end of 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2966",
+       "url": "https://www.wikidata.org/wiki/Q2966"
+      }
+     ]
+    },
+    "mpcvn": {
+     "name": {
+      "zh": "三菱铅笔越南公司",
+      "en": "Mitsubishi Pencil Vietnam"
+     },
+     "title": {
+      "zh": "Mitsubishi Pencil Vietnam：我猜做我的工厂",
+      "en": "Mitsubishi Pencil Vietnam, the factory I guess made me"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "三菱铅笔在河内有一家全资子公司，叫 Mitsubishi Pencil Vietnam。它按三菱铅笔的规格生产书写工具。三菱铅笔在海外还有两个生产点。我标签上印着越南制造，我猜我是在这里做的。",
+      "en": "Mitsubishi Pencil has a wholly owned subsidiary in Hanoi, Mitsubishi Pencil Vietnam. It makes writing instruments to Mitsubishi Pencil's specifications. Mitsubishi Pencil has two other production sites abroad. My sticker says Made in Vietnam, so I guess I was made here."
+     },
+     "note": {
+      "zh": "记录：三菱铅笔 2025 财年有价证券报告书：MITSUBISHI PENCIL VIETNAM CO., LTD.，资本金 695.1 万美元，列为特定子公司；另外两个海外生产点是德国海德堡的凌美和中国深圳的一家工厂。报告没写我这支笔在哪家工厂做。",
+      "en": "Record: Mitsubishi Pencil annual securities report FY2025: MITSUBISHI PENCIL VIETNAM CO., LTD., capital US$6.951 million, listed as a specified subsidiary; the other two overseas sites are Lamy in Heidelberg, Germany, and a factory in Shenzhen, China. The report does not say which factory made this pen."
+     },
+     "sources": [
+      {
+       "title": "EDINET DB: 三菱鉛筆 有価証券報告書 FY2025（関係会社）",
+       "url": "https://edinetdb.jp/company/E02366/text?fy=2025#subsidiaries"
+      }
+     ],
+     "branches": [
+      {
+       "to": "hanoi",
+       "label": {
+        "zh": "河内",
+        "en": "Hanoi"
+       }
+      }
+     ]
+    },
+    "hanoi": {
+     "name": {
+      "zh": "河内",
+      "en": "Hanoi"
+     },
+     "title": {
+      "zh": "河内",
+      "en": "Hanoi"
+     },
+     "type": "place",
+     "record": "wd:Q1858",
+     "voice": {
+      "zh": "Mitsubishi Pencil Vietnam 在河内。河内是越南的首都，约 870 万人。",
+      "en": "Mitsubishi Pencil Vietnam is in Hanoi. Hanoi is the capital of Vietnam, with about 8.7 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1858（人口 8,717,600，2024 年）。",
+      "en": "Record: Wikidata Q1858 (population 8,717,600 in 2024)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1858",
+       "url": "https://www.wikidata.org/wiki/Q1858"
+      }
+     ]
+    },
+    "vietnam": {
+     "name": {
+      "zh": "越南",
+      "en": "Vietnam"
+     },
+     "title": {
+      "zh": "越南：我标签上的产地",
+      "en": "Vietnam, the origin on my sticker"
+     },
+     "type": "place",
+     "record": "wd:Q881",
+     "voice": {
+      "zh": "我标签上印着 MADE IN VIETNAM。三菱铅笔在越南有一家全资子公司，在首都河内。",
+      "en": "My sticker says MADE IN VIETNAM. Mitsubishi Pencil has a wholly owned subsidiary in Vietnam, in the capital, Hanoi."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q881。",
+      "en": "Record: Wikidata Q881."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q881",
+       "url": "https://www.wikidata.org/wiki/Q881"
+      }
+     ],
+     "branches": [
+      {
+       "to": "mpcvn",
+       "label": {
+        "zh": "三菱铅笔越南公司",
+        "en": "Mitsubishi Pencil Vietnam"
+       }
+      },
+      {
+       "to": "hanoi",
+       "label": {
+        "zh": "河内",
+        "en": "Hanoi"
+       }
+      }
+     ]
+    },
+    "myt7": {
+     "name": {
+      "zh": "uni Sign Pen MYT-7",
+      "en": "uni Sign Pen MYT-7"
+     },
+     "title": {
+      "zh": "uni Sign Pen MYT-7：我的型号",
+      "en": "uni Sign Pen MYT-7: my model"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "我标签上印着 MYT-7。一家美术用品店把 uni Sign Pen MYT-7 列为三菱铅笔的产品。它是尖头的毡头笔，线宽从 0.7 毫米起，越南制造。",
+      "en": "MYT-7 is printed on my sticker. An art supply shop lists the uni Sign Pen MYT-7 as a Mitsubishi Pencil product. It is a fine-tipped felt pen with lines from 0.7 mm, made in Vietnam."
+     },
+     "note": {
+      "zh": "记录：STL Art Supply 的商品页。三菱铅笔自己的网站没查到这个型号的页面。",
+      "en": "Record: the STL Art Supply product page. No page for this model was found on Mitsubishi Pencil's own site."
+     },
+     "sources": [
+      {
+       "title": "STL Art Supply: uni Sign Pen MYT-7",
+       "url": "https://shop.stlartsupply.com/en-au/products/uni-sign-pen-myt-7"
+      }
+     ],
+     "branches": [
+      {
+       "to": "mpc",
+       "label": {
+        "zh": "三菱铅笔",
+        "en": "Mitsubishi Pencil"
+       }
+      }
+     ]
+    },
+    "barcode": {
+     "name": {
+      "zh": "条码 490",
+      "en": "Barcode 490"
+     },
+     "title": {
+      "zh": "条码 490：日本发的号码",
+      "en": "Barcode 490: a number issued in Japan"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "我标签上的条码以 490 开头。490 到 499 这段号码分给 GS1 日本。号码开头只说明在哪里申请，不说明东西在哪里做。我在越南做，号码在日本申请。",
+      "en": "The barcode on my sticker starts with 490. Numbers from 490 to 499 are assigned to GS1 Japan. The first digits only show where a number was registered, not where a thing was made. I was made in Vietnam; my number was registered in Japan."
+     },
+     "note": {
+      "zh": "记录：条码 4902778138311。GS1 前缀表：450–459 和 490–499 分给 GS1 Japan。Open Food Facts 里没有这个条码（2026 年 12 月 23 日查）。",
+      "en": "Record: barcode 4902778138311. GS1 prefix list: 450–459 and 490–499 belong to GS1 Japan. Open Food Facts has no product with this barcode (checked 23 December 2026)."
+     },
+     "sources": [
+      {
+       "title": "GS1: Company Prefix",
+       "url": "https://www.gs1.org/standards/id-keys/company-prefix"
+      },
+      {
+       "title": "Open Food Facts API: 4902778138311",
+       "url": "https://world.openfoodfacts.org/api/v2/product/4902778138311.json"
+      }
+     ],
+     "branches": [
+      {
+       "to": "gs1jp",
+       "label": {
+        "zh": "GS1 日本",
+        "en": "GS1 Japan"
+       }
+      },
+      {
+       "to": "gs1",
+       "label": {
+        "zh": "GS1",
+        "en": "GS1"
+       }
+      }
+     ]
+    },
+    "gs1jp": {
+     "name": {
+      "zh": "GS1 日本",
+      "en": "GS1 Japan"
+     },
+     "title": {
+      "zh": "GS1 日本：在日本发条码的机构",
+      "en": "GS1 Japan, which issues barcodes in Japan"
+     },
+     "type": "inst",
+     "record": "url:gs1jp.org",
+     "voice": {
+      "zh": "我的条码号码由 GS1 日本发。它的日文正式名是“流通系统开发中心”，是一个财团法人。它在日本管理 JAN 条码和企业编号。JAN 条码就是日本叫法的 13 位商品条码。",
+      "en": "My barcode number was issued by GS1 Japan. Its official Japanese name is the Distribution Systems Research Institute, a foundation. It manages JAN barcodes and company numbers in Japan. JAN is the Japanese name for the 13-digit product barcode."
+     },
+     "note": {
+      "zh": "记录：GS1 Japan 官网首页：一般財団法人流通システム開発センター；“当財団は下記のコードを管理しています”：GS1 事业者编码／JAN 条码（国际上叫 GTIN-13）、书籍 JAN 条码等。首页写“50 年”，没写成立年份。",
+      "en": "Record: GS1 Japan home page: 一般財団法人流通システム開発センター; \"the foundation manages the following codes\": GS1 company prefixes / JAN codes (GTIN-13 internationally), book JAN codes and others. The page mentions \"50 years\" but gives no founding year."
+     },
+     "sources": [
+      {
+       "title": "GS1 Japan",
+       "url": "https://www.gs1jp.org/"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "gs1",
+       "label": {
+        "zh": "GS1",
+        "en": "GS1"
+       }
+      }
+     ]
+    },
+    "gs1": {
+     "name": {
+      "zh": "GS1",
+      "en": "GS1"
+     },
+     "title": {
+      "zh": "GS1：发条码号码的组织",
+      "en": "GS1, which issues barcode numbers"
+     },
+     "type": "inst",
+     "record": "wd:Q731100",
+     "voice": {
+      "zh": "我的条码按 GS1 的规则编。GS1 是制定条码标准的国际组织，不以营利为目的。它 1974 年成立，总部在布鲁塞尔。每个国家或地区有自己的 GS1 分支，负责在当地发号码。",
+      "en": "My barcode follows GS1's rules. GS1 is a not-for-profit international organisation that sets barcode standards. It was founded in 1974 and is based in Brussels. Each country or region has its own GS1 branch that issues numbers locally."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q731100（1974 年 4 月 26 日成立）。",
+      "en": "Record: Wikidata Q731100 (founded 26 April 1974)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q731100",
+       "url": "https://www.wikidata.org/wiki/Q731100"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "brussels",
+       "label": {
+        "zh": "布鲁塞尔",
+        "en": "Brussels"
+       }
+      }
+     ]
+    },
+    "brussels": {
+     "name": {
+      "zh": "布鲁塞尔",
+      "en": "Brussels"
+     },
+     "title": {
+      "zh": "布鲁塞尔",
+      "en": "Brussels"
+     },
+     "type": "place",
+     "record": "wd:Q240",
+     "voice": {
+      "zh": "GS1 的总部在布鲁塞尔。布鲁塞尔首都大区在比利时，约 126 万人。",
+      "en": "GS1 is based in Brussels. The Brussels-Capital Region is in Belgium, with about 1.26 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q240（人口 1,255,795，2025 年 1 月 1 日）。",
+      "en": "Record: Wikidata Q240 (population 1,255,795 on 1 January 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q240",
+       "url": "https://www.wikidata.org/wiki/Q240"
+      }
+     ]
+    },
+    "rpp": {
+     "name": {
+      "zh": "R-PP,PE他",
+      "en": "R-PP,PE他"
+     },
+     "title": {
+      "zh": "R-PP,PE他：查不到说明",
+      "en": "R-PP,PE他: no explanation found"
+     },
+     "type": "rule",
+     "wall": true,
+     "voice": {
+      "zh": "我标签上印着 R-PP,PE他。“他”是日文“其他”的意思。我猜 PP 和 PE 是聚丙烯和聚乙烯，R 可能指再生料。我没查到说明这串标记的记录。",
+      "en": "My sticker reads R-PP,PE他. 他 is Japanese for \"and others\". I guess PP and PE are polypropylene and polyethylene, and R may mean recycled. I found no record explaining this mark."
+     }
+    }
+   }
+  }
+ ]
+}

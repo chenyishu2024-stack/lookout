@@ -1,0 +1,497 @@
+{
+ "photo": "14-puzzles.jpg",
+ "w": 1400,
+ "h": 788,
+ "scene": {
+  "zh": "商店的货架上摆着一排排 1000 片的拼图盒。",
+  "en": "Rows of 1000-piece puzzle boxes on a shop shelf."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "TOi 花店拼图",
+    "en": "TOi flower shop puzzle"
+   },
+   "box_2d": [0, 160, 445, 597],
+   "details": [
+    {
+     "label": {
+      "zh": "TOi 标志",
+      "en": "TOi logo"
+     },
+     "text": "TOi WORLD",
+     "point": [400, 557],
+     "box_2d": [362, 521, 438, 593],
+     "to": "toi"
+    },
+    {
+     "label": {
+      "zh": "系列名",
+      "en": "Series name"
+     },
+     "text": "PUZZLE Artist",
+     "point": [403, 432],
+     "box_2d": [374, 382, 431, 482],
+     "to": "artist"
+    },
+    {
+     "label": {
+      "zh": "盒面图",
+      "en": "Box image"
+     },
+     "text": {
+      "zh": "一家开满花的蓝色花店",
+      "en": "A blue flower shop covered in flowers"
+     },
+     "point": [170, 380],
+     "box_2d": [0, 164, 349, 593],
+     "to": "boxart"
+    },
+    {
+     "label": {
+      "zh": "片数",
+      "en": "Piece count"
+     },
+     "text": "1000 pcs",
+     "point": [400, 275],
+     "box_2d": [368, 207, 431, 343]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一盒 1000 片的拼图。我的盒面是一家开满花的蓝色花店，招牌上写着 FLOWER SHOP。我底边印着 1000 pcs、PUZZLE、手写体的 Artist 和红色的 TOi WORLD 标志。",
+     "en": "I am a 1000-piece puzzle. My box shows a blue flower shop covered in flowers, with a FLOWER SHOP sign. My bottom edge reads 1000 pcs, PUZZLE, a handwritten Artist and the red TOi WORLD logo."
+    }
+   },
+   "places": {
+    "toi": {
+     "name": {
+      "zh": "TOI 的美国商标",
+      "en": "The US trademark TOI"
+     },
+     "title": {
+      "zh": "TOI 的美国商标：南京的公司",
+      "en": "The US trademark TOI: a Nanjing company"
+     },
+     "type": "record",
+     "record": "uspto:90143768",
+     "voice": {
+      "zh": "我底边印着 TOi WORLD。TOI 这个商标在美国注册，所有者是南京的 Nanjing Toi Toy 公司。商标 2021 年注册，用在拼图上。",
+      "en": "TOi WORLD is printed along my bottom edge. The TOI trademark is registered in the US; its owner is Nanjing Toi Toy Co., Ltd. The mark was registered in 2021 for jigsaw puzzles."
+     },
+     "note": {
+      "zh": "记录：美国专利商标局的记录（经 Justia 公开）：申请号 90143768，2020 年 8 月 28 日申请，2021 年 9 月 21 日注册，注册号 6489610，第 28 类“拼图和益智拼图”。",
+      "en": "Record: USPTO record (via Justia): serial 90143768, filed 28 August 2020, registered 21 September 2021, registration 6489610, class 28 \"jigsaw puzzles and puzzles\"."
+     },
+     "sources": [
+      {
+       "title": "Justia Trademarks: TOI, serial 90143768",
+       "url": "https://trademarks.justia.com/901/43/toi-90143768.html"
+      }
+     ],
+     "branches": [
+      {
+       "to": "toico",
+       "label": {
+        "zh": "图益（TOi）",
+        "en": "TOi (Tuyi)"
+       }
+      },
+      {
+       "to": "nanjing",
+       "label": {
+        "zh": "南京",
+        "en": "Nanjing"
+       }
+      },
+      {
+       "to": "uspto",
+       "label": {
+        "zh": "美国专利商标局",
+        "en": "US Patent and Trademark Office"
+       }
+      }
+     ]
+    },
+    "toico": {
+     "name": {
+      "zh": "图益（TOi）",
+      "en": "Tuyi (TOi)"
+     },
+     "title": {
+      "zh": "图益（TOi）：天猫上卖得最多的拼图牌子",
+      "en": "Tuyi (TOi), the top-selling puzzle brand on Tmall"
+     },
+     "type": "own",
+     "record": "brand:toi-tuyi",
+     "voice": {
+      "zh": "图益（TOi）是 2015 年创立的拼图品牌。到 2020 年，它在天猫的拼图销售额排第一。我查不到这家公司的全名、地址和雇员数。商标所有者和它是不是同一家，记录没写，我猜是。",
+      "en": "Tuyi (TOi) is a puzzle brand founded in 2015. By 2020 it was the top-selling puzzle brand on Tmall. I cannot find the company's full name, address or number of employees. The records do not say whether the trademark owner is the same company; I guess it is."
+     },
+     "note": {
+      "zh": "记录：泉州一家礼品公司网站转载的文章：创始人程平（Peter）；据天猫数据，到 2020 年 11 月拼图销售额超过 5,500 万元。",
+      "en": "Record: an article reposted on a Quanzhou gift company's website: founder Cheng Ping (Peter); by November 2020, puzzle sales above ¥55 million according to Tmall data."
+     },
+     "sources": [
+      {
+       "title": "Ennas Gifts: What is the secret to making the niche toy brand the champion of category sales?",
+       "url": "https://www.ennasgifts.com/what-is-the-secret-to-making-the-niche-toy-brand-the-champion-of-category-sales"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tmall",
+       "label": {
+        "zh": "天猫",
+        "en": "Tmall"
+       }
+      }
+     ]
+    },
+    "tmall": {
+     "name": {
+      "zh": "天猫",
+      "en": "Tmall"
+     },
+     "title": {
+      "zh": "天猫：阿里巴巴的网上商城",
+      "en": "Tmall, Alibaba's online mall"
+     },
+     "type": "own",
+     "record": "wd:Q2829108",
+     "voice": {
+      "zh": "图益的销售排名来自天猫的数据。天猫是中国的网上商城，2008 年上线。它归阿里巴巴集团所有。",
+      "en": "Tuyi's sales ranking comes from Tmall data. Tmall is a Chinese online mall, launched in 2008. It belongs to Alibaba Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2829108（所有者和母公司都是阿里巴巴集团）。",
+      "en": "Record: Wikidata Q2829108 (owner and parent: Alibaba Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2829108",
+       "url": "https://www.wikidata.org/wiki/Q2829108"
+      }
+     ],
+     "org": true
+    },
+    "uspto": {
+     "name": {
+      "zh": "美国专利商标局",
+      "en": "US Patent and Trademark Office"
+     },
+     "title": {
+      "zh": "美国专利商标局",
+      "en": "US Patent and Trademark Office"
+     },
+     "type": "inst",
+     "record": "wd:Q1459541",
+     "voice": {
+      "zh": "TOI 商标登记在美国专利商标局。它是美国商务部下面管专利和商标的机构。",
+      "en": "The TOI trademark is registered with the US Patent and Trademark Office. It is the agency of the US Department of Commerce that handles patents and trademarks."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1459541（成立时间记为 1836 年 7 月 4 日；在弗吉尼亚州亚历山德里亚）。",
+      "en": "Record: Wikidata Q1459541 (inception given as 4 July 1836; in Alexandria, Virginia)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1459541",
+       "url": "https://www.wikidata.org/wiki/Q1459541"
+      }
+     ],
+     "org": true
+    },
+    "nanjing": {
+     "name": {
+      "zh": "南京",
+      "en": "Nanjing"
+     },
+     "title": {
+      "zh": "南京",
+      "en": "Nanjing"
+     },
+     "type": "place",
+     "record": "wd:Q16666",
+     "voice": {
+      "zh": "TOI 商标的所有者在南京。南京是中国江苏省的省会，约 930 万人。",
+      "en": "The owner of the TOI trademark is in Nanjing. Nanjing is the capital of Jiangsu Province, China, with about 9.3 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q16666（人口 9,314,685，2020 年）。",
+      "en": "Record: Wikidata Q16666 (population 9,314,685 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q16666",
+       "url": "https://www.wikidata.org/wiki/Q16666"
+      }
+     ]
+    },
+    "artist": {
+     "name": {
+      "zh": "Artist 系列",
+      "en": "The Artist series"
+     },
+     "title": {
+      "zh": "Artist 系列：没有画家的名字",
+      "en": "The Artist series: no artist named"
+     },
+     "type": "record",
+     "wall": true,
+     "voice": {
+      "zh": "我底边印着 PUZZLE 和手写体的 Artist。我身上看得到的地方没有画家的名字。商标记录和文章里，也没有这个系列的说明。",
+      "en": "My bottom edge reads PUZZLE and, in handwriting, Artist. No artist's name can be seen on me. Neither the trademark record nor the article explains this series."
+     }
+    },
+    "boxart": {
+     "name": {
+      "zh": "盒面图",
+      "en": "Box art"
+     },
+     "title": {
+      "zh": "盒面图：没有署名",
+      "en": "Box art: no credit"
+     },
+     "type": "record",
+     "wall": true,
+     "voice": {
+      "zh": "我盒面的花店图没有署名。我没有找到这张图从哪里来。",
+      "en": "The flower shop picture on my box is not signed. I found no record of where it comes from."
+     }
+    }
+   }
+  },
+  {
+   "name": {
+    "zh": "一排 TOi 拼图",
+    "en": "A row of TOi puzzles"
+   },
+   "box_2d": [501, 193, 990, 714],
+   "details": [
+    {
+     "label": {
+      "zh": "TOi 标志",
+      "en": "TOi logo"
+     },
+     "text": "TOi WORLD",
+     "point": [606, 297],
+     "box_2d": [584, 279, 628, 314],
+     "to": "toi"
+    },
+    {
+     "label": {
+      "zh": "编号",
+      "en": "Item numbers"
+     },
+     "text": "23929 · 88104 · 88103 · 88105 · 88189 · TOIPDJ 1000",
+     "point": [739, 393],
+     "box_2d": [729, 375, 779, 443],
+     "to": "itemno"
+    },
+    {
+     "label": {
+      "zh": "星级",
+      "en": "Stars"
+     },
+     "text": {
+      "zh": "每盒侧面有几颗星，有的是半颗",
+      "en": "A few stars on each side, some half-filled"
+     },
+     "point": [769, 385],
+     "box_2d": [761, 371, 777, 400]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我们是一排立着的拼图盒，红色的顶端印着 TOi。我们每盒侧面有一个五位数的编号，下面有几颗星、TOIPDJ 1000，底部写着 1000 pcs。",
+     "en": "We are a row of puzzle boxes standing on end, TOi on our red tops. Each of our sides has a five-digit number, a few stars and TOIPDJ 1000, with 1000 pcs at the bottom."
+    }
+   },
+   "places": {
+    "toi": {
+     "name": {
+      "zh": "TOI 的美国商标",
+      "en": "The US trademark TOI"
+     },
+     "title": {
+      "zh": "TOI 的美国商标：南京的公司",
+      "en": "The US trademark TOI: a Nanjing company"
+     },
+     "type": "record",
+     "record": "uspto:90143768",
+     "voice": {
+      "zh": "我们顶上印着 TOi。TOI 这个商标在美国注册，所有者是南京的 Nanjing Toi Toy 公司。商标 2021 年注册，用在拼图上。",
+      "en": "TOi is printed on our tops. The TOI trademark is registered in the US; its owner is Nanjing Toi Toy Co., Ltd. The mark was registered in 2021 for jigsaw puzzles."
+     },
+     "note": {
+      "zh": "记录：美国专利商标局的记录（经 Justia 公开）：申请号 90143768，2020 年 8 月 28 日申请，2021 年 9 月 21 日注册，注册号 6489610，第 28 类“拼图和益智拼图”。",
+      "en": "Record: USPTO record (via Justia): serial 90143768, filed 28 August 2020, registered 21 September 2021, registration 6489610, class 28 \"jigsaw puzzles and puzzles\"."
+     },
+     "sources": [
+      {
+       "title": "Justia Trademarks: TOI, serial 90143768",
+       "url": "https://trademarks.justia.com/901/43/toi-90143768.html"
+      }
+     ],
+     "branches": [
+      {
+       "to": "toico",
+       "label": {
+        "zh": "图益（TOi）",
+        "en": "TOi (Tuyi)"
+       }
+      },
+      {
+       "to": "nanjing",
+       "label": {
+        "zh": "南京",
+        "en": "Nanjing"
+       }
+      },
+      {
+       "to": "uspto",
+       "label": {
+        "zh": "美国专利商标局",
+        "en": "US Patent and Trademark Office"
+       }
+      }
+     ]
+    },
+    "toico": {
+     "name": {
+      "zh": "图益（TOi）",
+      "en": "Tuyi (TOi)"
+     },
+     "title": {
+      "zh": "图益（TOi）：天猫上卖得最多的拼图牌子",
+      "en": "Tuyi (TOi), the top-selling puzzle brand on Tmall"
+     },
+     "type": "own",
+     "record": "brand:toi-tuyi",
+     "voice": {
+      "zh": "图益（TOi）是 2015 年创立的拼图品牌。到 2020 年，它在天猫的拼图销售额排第一。我查不到这家公司的全名、地址和雇员数。商标所有者和它是不是同一家，记录没写，我猜是。",
+      "en": "Tuyi (TOi) is a puzzle brand founded in 2015. By 2020 it was the top-selling puzzle brand on Tmall. I cannot find the company's full name, address or number of employees. The records do not say whether the trademark owner is the same company; I guess it is."
+     },
+     "note": {
+      "zh": "记录：泉州一家礼品公司网站转载的文章：创始人程平（Peter）；据天猫数据，到 2020 年 11 月拼图销售额超过 5,500 万元。",
+      "en": "Record: an article reposted on a Quanzhou gift company's website: founder Cheng Ping (Peter); by November 2020, puzzle sales above ¥55 million according to Tmall data."
+     },
+     "sources": [
+      {
+       "title": "Ennas Gifts: What is the secret to making the niche toy brand the champion of category sales?",
+       "url": "https://www.ennasgifts.com/what-is-the-secret-to-making-the-niche-toy-brand-the-champion-of-category-sales"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "tmall",
+       "label": {
+        "zh": "天猫",
+        "en": "Tmall"
+       }
+      }
+     ]
+    },
+    "tmall": {
+     "name": {
+      "zh": "天猫",
+      "en": "Tmall"
+     },
+     "title": {
+      "zh": "天猫：阿里巴巴的网上商城",
+      "en": "Tmall, Alibaba's online mall"
+     },
+     "type": "own",
+     "record": "wd:Q2829108",
+     "voice": {
+      "zh": "图益的销售排名来自天猫的数据。天猫是中国的网上商城，2008 年上线。它归阿里巴巴集团所有。",
+      "en": "Tuyi's sales ranking comes from Tmall data. Tmall is a Chinese online mall, launched in 2008. It belongs to Alibaba Group."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2829108（所有者和母公司都是阿里巴巴集团）。",
+      "en": "Record: Wikidata Q2829108 (owner and parent: Alibaba Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2829108",
+       "url": "https://www.wikidata.org/wiki/Q2829108"
+      }
+     ],
+     "org": true
+    },
+    "uspto": {
+     "name": {
+      "zh": "美国专利商标局",
+      "en": "US Patent and Trademark Office"
+     },
+     "title": {
+      "zh": "美国专利商标局",
+      "en": "US Patent and Trademark Office"
+     },
+     "type": "inst",
+     "record": "wd:Q1459541",
+     "voice": {
+      "zh": "TOI 商标登记在美国专利商标局。它是美国商务部下面管专利和商标的机构。",
+      "en": "The TOI trademark is registered with the US Patent and Trademark Office. It is the agency of the US Department of Commerce that handles patents and trademarks."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1459541（成立时间记为 1836 年 7 月 4 日；在弗吉尼亚州亚历山德里亚）。",
+      "en": "Record: Wikidata Q1459541 (inception given as 4 July 1836; in Alexandria, Virginia)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1459541",
+       "url": "https://www.wikidata.org/wiki/Q1459541"
+      }
+     ],
+     "org": true
+    },
+    "nanjing": {
+     "name": {
+      "zh": "南京",
+      "en": "Nanjing"
+     },
+     "title": {
+      "zh": "南京",
+      "en": "Nanjing"
+     },
+     "type": "place",
+     "record": "wd:Q16666",
+     "voice": {
+      "zh": "TOI 商标的所有者在南京。南京是中国江苏省的省会，约 930 万人。",
+      "en": "The owner of the TOI trademark is in Nanjing. Nanjing is the capital of Jiangsu Province, China, with about 9.3 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q16666（人口 9,314,685，2020 年）。",
+      "en": "Record: Wikidata Q16666 (population 9,314,685 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q16666",
+       "url": "https://www.wikidata.org/wiki/Q16666"
+      }
+     ]
+    },
+    "itemno": {
+     "name": {
+      "zh": "盒子上的编号",
+      "en": "Numbers on the boxes"
+     },
+     "title": {
+      "zh": "盒子上的编号：对不上目录",
+      "en": "Numbers on the boxes: no catalogue match"
+     },
+     "type": "record",
+     "wall": true,
+     "voice": {
+      "zh": "我们侧面印着 23929、88104、88103 这样的五位数编号，下面是 TOIPDJ 1000。我没有找到能对上这些编号的公开商品目录。",
+      "en": "Our sides carry five-digit numbers such as 23929, 88104 and 88103, above TOIPDJ 1000. I found no public catalogue that matches these numbers."
+     }
+    }
+   }
+  }
+ ]
+}

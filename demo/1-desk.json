@@ -1,0 +1,1986 @@
+{
+ "photo": "1-desk.jpg",
+ "w": 1050,
+ "h": 1400,
+ "scene": {
+  "zh": "一张书桌：笔记本电脑放在支架上，下面压着一包笔记本，前面是键盘和摊开的手写笔记，右边露出一台扫描仪的侧面。",
+  "en": "A desk: a laptop on a stand, a pack of notebooks under it, a keyboard and open handwritten notes in front, and the side of a scanner on the right."
+ },
+ "objects": [
+  {
+   "name": {
+    "zh": "MacBook Pro 笔记本电脑",
+    "en": "MacBook Pro laptop"
+   },
+   "box_2d": [85, 135, 510, 685],
+   "details": [
+    {
+     "label": {
+      "zh": "型号文字",
+      "en": "Model name"
+     },
+     "text": "MacBook Pro",
+     "point": [330, 400],
+     "box_2d": [322, 368, 338, 432],
+     "to": "macbook"
+    },
+    {
+     "label": {
+      "zh": "触控条",
+      "en": "Touch strip"
+     },
+     "text": {
+      "zh": "键盘上方有一条窄长的触控屏",
+      "en": "A narrow touch screen above the keyboard"
+     },
+     "point": [347, 430],
+     "box_2d": [340, 180, 355, 640]
+    },
+    {
+     "label": {
+      "zh": "圆形贴纸",
+      "en": "Round sticker"
+     },
+     "text": {
+      "zh": "掌托左边贴着一张白色圆形贴纸",
+      "en": "A round white sticker on the left palm rest"
+     },
+     "point": [470, 235],
+     "box_2d": [450, 190, 495, 285]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一台深空灰色的笔记本电脑，放在白色支架上，屏幕亮着。屏幕下方印着 MacBook Pro。键盘上方有一条触控条，掌托左边贴着一张白色圆形贴纸。",
+     "en": "I am a space-grey laptop on a white stand, with my screen on. MacBook Pro is printed below my screen. There is a touch strip above my keyboard and a round white sticker on the left of my palm rest."
+    }
+   },
+   "places": {
+    "macbook": {
+     "name": {
+      "zh": "MacBook Pro",
+      "en": "MacBook Pro"
+     },
+     "title": {
+      "zh": "MacBook Pro：我是哪一款",
+      "en": "MacBook Pro: which model I am"
+     },
+     "type": "own",
+     "record": "wd:Q214276",
+     "voice": {
+      "zh": "我屏幕下方印着 MacBook Pro。MacBook Pro 是苹果从 2006 年开始卖的笔记本电脑系列。记录里它的制造商有三家：苹果、鸿海和和硕。带触控条的型号 2016 年推出，2023 年停产。我键盘上方有触控条，我猜我是这几年里做的。",
+      "en": "MacBook Pro is printed below my screen. MacBook Pro is a line of laptops Apple has sold since 2006. Its manufacturers on record are Apple, Foxconn and Pegatron. Models with a Touch Bar came out in 2016 and ended in 2023. I have a Touch Bar above my keyboard, so I guess I was made in those years."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q214276（制造商：苹果公司、鸿海科技集团、和硕联合科技）；英文维基百科：带触控条的型号 2016 年 10 月推出，13 英寸带触控条的型号 2023 年 10 月停产。",
+      "en": "Record: Wikidata Q214276 (manufacturers: Apple, Foxconn, Pegatron); English Wikipedia: Touch Bar models launched in October 2016; the 13-inch Touch Bar model was discontinued in October 2023."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q214276",
+       "url": "https://www.wikidata.org/wiki/Q214276"
+      },
+      {
+       "title": "Wikipedia: MacBook Pro",
+       "url": "https://en.wikipedia.org/wiki/MacBook_Pro"
+      }
+     ],
+     "branches": [
+      {
+       "to": "apple",
+       "label": {
+        "zh": "苹果公司",
+        "en": "Apple Inc."
+       }
+      },
+      {
+       "to": "foxconn",
+       "label": {
+        "zh": "鸿海（富士康）",
+        "en": "Foxconn"
+       }
+      },
+      {
+       "to": "pegatron",
+       "label": {
+        "zh": "和硕联合科技",
+        "en": "Pegatron"
+       }
+      }
+     ]
+    },
+    "apple": {
+     "name": {
+      "zh": "苹果公司",
+      "en": "Apple"
+     },
+     "title": {
+      "zh": "苹果公司：设计和卖我的公司",
+      "en": "Apple, which designs and sells me"
+     },
+     "type": "own",
+     "record": "wd:Q312",
+     "employees": {
+      "value": 167000,
+      "year": 2026,
+      "source": {
+       "title": "Wikidata Q312",
+       "url": "https://www.wikidata.org/wiki/Q312"
+      }
+     },
+     "voice": {
+      "zh": "我是苹果公司的笔记本电脑。苹果 1976 年成立，总部在加州的库比蒂诺，股票在纳斯达克交易。它有约 16.7 万名雇员。持股最多的几家是先锋领航、伯克希尔·哈撒韦和贝莱德。",
+      "en": "I am an Apple laptop. Apple was founded in 1976 and is based in Cupertino, California; its shares trade on Nasdaq. It has about 167,000 employees. Its largest shareholders include The Vanguard Group, Berkshire Hathaway and BlackRock."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q312：1976 年 4 月 1 日由史蒂夫·乔布斯、史蒂夫·沃兹尼亚克和罗纳德·韦恩创立；雇员 167,000 人（2026 年 9 月 26 日）；持股：先锋领航 7.91%（2023 年 11 月 22 日），伯克希尔·哈撒韦 5.86%，贝莱德 4.30%，道富环球 3.64%（后三条没标日期）。",
+      "en": "Record: Wikidata Q312: founded 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne; 167,000 employees (26 September 2026); holders: Vanguard 7.91% (22 November 2023), Berkshire Hathaway 5.86%, BlackRock 4.30%, State Street 3.64% (the last three undated)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q312",
+       "url": "https://www.wikidata.org/wiki/Q312"
+      },
+      {
+       "title": "CNN Money: AAPL institutional shareholders",
+       "url": "https://money.cnn.com/quote/shareholders/shareholders.html?symb=AAPL&subView=institutional"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "vanguard",
+       "label": {
+        "zh": "先锋领航",
+        "en": "The Vanguard Group"
+       }
+      },
+      {
+       "to": "berkshire",
+       "label": {
+        "zh": "伯克希尔·哈撒韦",
+        "en": "Berkshire Hathaway"
+       }
+      },
+      {
+       "to": "blackrock",
+       "label": {
+        "zh": "贝莱德",
+        "en": "BlackRock"
+       }
+      },
+      {
+       "to": "statestreet",
+       "label": {
+        "zh": "道富环球",
+        "en": "State Street Investment Management"
+       }
+      },
+      {
+       "to": "applelist",
+       "label": {
+        "zh": "苹果供应商名单",
+        "en": "Apple supplier list"
+       }
+      },
+      {
+       "to": "cupertino",
+       "label": {
+        "zh": "库比蒂诺",
+        "en": "Cupertino"
+       }
+      },
+      {
+       "to": "nasdaq",
+       "label": {
+        "zh": "纳斯达克",
+        "en": "Nasdaq"
+       }
+      }
+     ]
+    },
+    "foxconn": {
+     "name": {
+      "zh": "鸿海",
+      "en": "Foxconn"
+     },
+     "title": {
+      "zh": "鸿海：MacBook Pro 的制造商之一",
+      "en": "Foxconn, a MacBook Pro manufacturer"
+     },
+     "type": "own",
+     "record": "wd:Q463094",
+     "employees": {
+      "value": 618460,
+      "year": 2017,
+      "source": {
+       "title": "Wikidata Q463094",
+       "url": "https://www.wikidata.org/wiki/Q463094"
+      }
+     },
+     "voice": {
+      "zh": "鸿海是 MacBook Pro 记录里的三家制造商之一。鸿海精密工业 1974 年成立，英文名 Foxconn，总部在新北市。创办人是郭台铭。它有约 61.8 万名雇员。它的所有者记录里有郭台铭和先锋领航，没写比例。",
+      "en": "Foxconn is one of the three manufacturers on record for the MacBook Pro. Hon Hai Precision Industry, known in English as Foxconn, was founded in 1974 and is based in New Taipei City. Its founder is Terry Gou. It has about 618,000 employees. Its owners on record are Terry Gou and The Vanguard Group, with no shares given."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q463094：1974 年 2 月 20 日成立；雇员 618,460 人（2017 年 4 月 30 日）。",
+      "en": "Record: Wikidata Q463094: founded 20 February 1974; 618,460 employees (30 April 2017)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q463094",
+       "url": "https://www.wikidata.org/wiki/Q463094"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "terrygou",
+       "label": {
+        "zh": "郭台铭",
+        "en": "Terry Gou"
+       }
+      },
+      {
+       "to": "vanguard",
+       "label": {
+        "zh": "先锋领航",
+        "en": "The Vanguard Group"
+       }
+      },
+      {
+       "to": "newtaipei",
+       "label": {
+        "zh": "新北市",
+        "en": "New Taipei City"
+       }
+      }
+     ]
+    },
+    "pegatron": {
+     "name": {
+      "zh": "和硕",
+      "en": "Pegatron"
+     },
+     "title": {
+      "zh": "和硕：MacBook Pro 的另一家制造商",
+      "en": "Pegatron, another MacBook Pro manufacturer"
+     },
+     "type": "own",
+     "record": "wd:Q4046573",
+     "voice": {
+      "zh": "和硕联合科技也是 MacBook Pro 记录里的制造商。和硕 2007 年成立，总部在台北，股票在台湾证券交易所交易。它由华硕创办，华硕也是它的所有者和母公司。",
+      "en": "Pegatron is also a manufacturer on record for the MacBook Pro. Pegatron was founded in 2007 and is based in Taipei; its shares trade on the Taiwan Stock Exchange. It was set up by ASUS, which is also its owner and parent company."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q4046573：2007 年 6 月 27 日成立；创办者、所有者、母公司都记为华硕；没有雇员数。",
+      "en": "Record: Wikidata Q4046573: founded 27 June 2007; founder, owner and parent all given as ASUS; no employee figure."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q4046573",
+       "url": "https://www.wikidata.org/wiki/Q4046573"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "asus",
+       "label": {
+        "zh": "华硕",
+        "en": "ASUS"
+       }
+      },
+      {
+       "to": "taipei",
+       "label": {
+        "zh": "台北",
+        "en": "Taipei"
+       }
+      },
+      {
+       "to": "twse",
+       "label": {
+        "zh": "台湾证券交易所",
+        "en": "Taiwan Stock Exchange"
+       }
+      }
+     ]
+    },
+    "vanguard": {
+     "name": {
+      "zh": "先锋领航",
+      "en": "The Vanguard Group"
+     },
+     "title": {
+      "zh": "先锋领航：持股最广的基金公司之一",
+      "en": "The Vanguard Group, one of the widest shareholders"
+     },
+     "type": "own",
+     "record": "wd:Q849363",
+     "employees": {
+      "value": 15000,
+      "year": 2017,
+      "source": {
+       "title": "Wikidata Q849363",
+       "url": "https://www.wikidata.org/wiki/Q849363"
+      }
+     },
+     "voice": {
+      "zh": "先锋领航持有苹果、鸿海和贝莱德的股份。先锋领航是美国的基金公司，1975 年成立，总部在宾夕法尼亚州马尔文。它有约 1.5 万名雇员。先锋领航说，它归自己旗下的基金所有，这些基金又归买基金的人。",
+      "en": "The Vanguard Group holds shares in Apple, Foxconn and BlackRock. The Vanguard Group is an American fund company, founded in 1975 and based in Malvern, Pennsylvania. It has about 15,000 employees. Vanguard says it is owned by its own funds, which are in turn owned by the people who invest in them."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q849363：1975 年 5 月 1 日由约翰·柏格创立；雇员 15,000 人（2017 年 9 月 30 日）。先锋领航网站：“Vanguard is owned by its member funds, which in turn are owned by fund shareholders.”",
+      "en": "Record: Wikidata Q849363: founded 1 May 1975 by John C. Bogle; 15,000 employees (30 September 2017). Vanguard's website: \"Vanguard is owned by its member funds, which in turn are owned by fund shareholders.\""
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q849363",
+       "url": "https://www.wikidata.org/wiki/Q849363"
+      },
+      {
+       "title": "Vanguard: Our ownership structure",
+       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "malvern",
+       "label": {
+        "zh": "马尔文",
+        "en": "Malvern"
+       }
+      }
+     ]
+    },
+    "malvern": {
+     "name": {
+      "zh": "马尔文",
+      "en": "Malvern"
+     },
+     "title": {
+      "zh": "马尔文",
+      "en": "Malvern"
+     },
+     "type": "place",
+     "record": "wd:Q1181835",
+     "voice": {
+      "zh": "先锋领航的总部在马尔文。马尔文是宾夕法尼亚州切斯特县的一个小镇，约 3,400 人。",
+      "en": "The Vanguard Group is based in Malvern. Malvern is a small borough in Chester County, Pennsylvania, with about 3,400 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1181835（人口 3,419，2020 年）。",
+      "en": "Record: Wikidata Q1181835 (population 3,419 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1181835",
+       "url": "https://www.wikidata.org/wiki/Q1181835"
+      }
+     ]
+    },
+    "asus": {
+     "name": {
+      "zh": "华硕",
+      "en": "ASUS"
+     },
+     "title": {
+      "zh": "华硕：和硕的母公司",
+      "en": "ASUS, Pegatron's parent"
+     },
+     "type": "own",
+     "record": "wd:Q152864",
+     "employees": {
+      "value": 16940,
+      "year": 2025,
+      "source": {
+       "title": "Wikidata Q152864",
+       "url": "https://www.wikidata.org/wiki/Q152864"
+      }
+     },
+     "voice": {
+      "zh": "华硕是和硕的母公司。华硕 1989 年成立，总部在台北，股票在台湾证券交易所交易。它有约 1.7 万名雇员。",
+      "en": "ASUS is Pegatron's parent company. ASUS was founded in 1989 and is based in Taipei; its shares trade on the Taiwan Stock Exchange. It has about 17,000 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q152864：1989 年 4 月 1 日成立；雇员 16,940 人（2025 年）。",
+      "en": "Record: Wikidata Q152864: founded 1 April 1989; 16,940 employees (2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q152864",
+       "url": "https://www.wikidata.org/wiki/Q152864"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "taipei",
+       "label": {
+        "zh": "台北",
+        "en": "Taipei"
+       }
+      },
+      {
+       "to": "twse",
+       "label": {
+        "zh": "台湾证券交易所",
+        "en": "Taiwan Stock Exchange"
+       }
+      }
+     ]
+    },
+    "berkshire": {
+     "name": {
+      "zh": "伯克希尔·哈撒韦",
+      "en": "Berkshire Hathaway"
+     },
+     "title": {
+      "zh": "伯克希尔·哈撒韦：苹果的大股东",
+      "en": "Berkshire Hathaway, a major Apple shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q217583",
+     "employees": {
+      "value": 360000,
+      "year": 2020,
+      "source": {
+       "title": "Wikidata Q217583",
+       "url": "https://www.wikidata.org/wiki/Q217583"
+      }
+     },
+     "voice": {
+      "zh": "伯克希尔·哈撒韦持有苹果的股份。它是一家控股公司，总部在内布拉斯加州奥马哈，股票在纽约证券交易所交易。它有约 36 万名雇员。它的所有者里有沃伦·巴菲特。",
+      "en": "Berkshire Hathaway holds shares in Apple. It is a holding company based in Omaha, Nebraska; its shares trade on the New York Stock Exchange. It has about 360,000 employees. Warren Buffett is among its owners."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q217583：雇员 360,000 人（2020 年 12 月 31 日）；所有者：沃伦·巴菲特、查理·芒格、比尔·盖茨、富达投资；持有苹果 5.86%（没标日期）。",
+      "en": "Record: Wikidata Q217583: 360,000 employees (31 December 2020); owners: Warren Buffett, Charlie Munger, Bill Gates, Fidelity Investments; holds 5.86% of Apple (undated)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q217583",
+       "url": "https://www.wikidata.org/wiki/Q217583"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "omaha",
+       "label": {
+        "zh": "奥马哈",
+        "en": "Omaha"
+       }
+      },
+      {
+       "to": "nyse",
+       "label": {
+        "zh": "纽约证券交易所",
+        "en": "New York Stock Exchange"
+       }
+      },
+      {
+       "to": "buffett",
+       "label": {
+        "zh": "沃伦·巴菲特",
+        "en": "Warren Buffett"
+       }
+      }
+     ]
+    },
+    "buffett": {
+     "name": {
+      "zh": "沃伦·巴菲特",
+      "en": "Warren Buffett"
+     },
+     "title": {
+      "zh": "沃伦·巴菲特",
+      "en": "Warren Buffett"
+     },
+     "type": "own",
+     "record": "wd:Q47213",
+     "voice": {
+      "zh": "沃伦·巴菲特是伯克希尔·哈撒韦的所有者之一。他是美国投资人，1930 年生在奥马哈。他当过伯克希尔的首席执行官和董事长。他 2026 年去世，终年 96 岁。",
+      "en": "Warren Buffett is one of Berkshire Hathaway's owners. He was an American investor, born in Omaha in 1930. He was Berkshire's chief executive and chairman. He died in 2026, aged 96."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q47213（1930 年 8 月 30 日—2026 年 12 月 1 日）；IBTimes 报道：他去世前 11 个月把首席执行官交给了 Greg Abel。",
+      "en": "Record: Wikidata Q47213 (30 August 1930 – 1 December 2026); IBTimes: he handed the chief executive role to Greg Abel 11 months before he died."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q47213",
+       "url": "https://www.wikidata.org/wiki/Q47213"
+      },
+      {
+       "title": "IBTimes: Buffett dies 11 months after handing Berkshire's CEO job to Greg Abel",
+       "url": "https://www.ibtimes.co.uk/warren-buffett-dies-berkshire-hathaway-legacy-1836143"
+      }
+     ],
+     "branches": [
+      {
+       "to": "omaha",
+       "label": {
+        "zh": "奥马哈",
+        "en": "Omaha"
+       }
+      }
+     ]
+    },
+    "omaha": {
+     "name": {
+      "zh": "奥马哈",
+      "en": "Omaha"
+     },
+     "title": {
+      "zh": "奥马哈",
+      "en": "Omaha"
+     },
+     "type": "place",
+     "record": "wd:Q43199",
+     "voice": {
+      "zh": "伯克希尔·哈撒韦的总部在奥马哈。奥马哈是内布拉斯加州最大的城市。沃伦·巴菲特生在这里。",
+      "en": "Berkshire Hathaway is based in Omaha. Omaha is the largest city in Nebraska. Warren Buffett was born here."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q43199（人口 486,051，2020 年）。",
+      "en": "Record: Wikidata Q43199 (population 486,051 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q43199",
+       "url": "https://www.wikidata.org/wiki/Q43199"
+      }
+     ]
+    },
+    "nyse": {
+     "name": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "title": {
+      "zh": "纽约证券交易所",
+      "en": "New York Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q13677",
+     "voice": {
+      "zh": "伯克希尔·哈撒韦、贝莱德和道富的股票都在这里交易。纽约证券交易所是美国的证券交易所，1792 年成立，在纽约。",
+      "en": "Shares of Berkshire Hathaway, BlackRock and State Street trade here. The New York Stock Exchange is an American stock exchange, founded in 1792, in New York City."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q13677。",
+      "en": "Record: Wikidata Q13677."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q13677",
+       "url": "https://www.wikidata.org/wiki/Q13677"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      }
+     ]
+    },
+    "blackrock": {
+     "name": {
+      "zh": "贝莱德",
+      "en": "BlackRock"
+     },
+     "title": {
+      "zh": "贝莱德：苹果的股东，自己也被先锋领航持股",
+      "en": "BlackRock, an Apple shareholder that Vanguard holds in turn"
+     },
+     "type": "own",
+     "record": "wd:Q219635",
+     "employees": {
+      "value": 19800,
+      "year": 2023,
+      "source": {
+       "title": "Wikidata Q219635",
+       "url": "https://www.wikidata.org/wiki/Q219635"
+      }
+     },
+     "voice": {
+      "zh": "贝莱德持有苹果的股份。贝莱德 1988 年成立，总部在纽约，股票在纽约证券交易所交易。它有约 2 万名雇员。它最大的两家股东是先锋领航和科威特投资局。",
+      "en": "BlackRock holds shares in Apple. BlackRock was founded in 1988 and is based in New York City; its shares trade on the New York Stock Exchange. It has about 20,000 employees. Its two largest shareholders are The Vanguard Group and the Kuwait Investment Authority."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q219635（雇员 19,800 人，2023 年；持有苹果 4.30%）；Zonebourse 持股表（2025 年 10 月 17 日）：先锋领航 9.01%，科威特投资局 5.15%，贝莱德自己 5.05%。",
+      "en": "Record: Wikidata Q219635 (19,800 employees, 2023; holds 4.30% of Apple); Zonebourse shareholder table (17 October 2025): Vanguard 9.01%, Kuwait Investment Authority 5.15%, BlackRock itself 5.05%."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q219635",
+       "url": "https://www.wikidata.org/wiki/Q219635"
+      },
+      {
+       "title": "Zonebourse: BlackRock, Inc. – actionnaires",
+       "url": "https://www.zonebourse.com/cours/action/BLACKROCK-INC-11862/societe/"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "vanguard",
+       "label": {
+        "zh": "先锋领航",
+        "en": "The Vanguard Group"
+       }
+      },
+      {
+       "to": "kia",
+       "label": {
+        "zh": "科威特投资局",
+        "en": "Kuwait Investment Authority"
+       }
+      },
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      },
+      {
+       "to": "nyse",
+       "label": {
+        "zh": "纽约证券交易所",
+        "en": "New York Stock Exchange"
+       }
+      }
+     ]
+    },
+    "nyc": {
+     "name": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "title": {
+      "zh": "纽约",
+      "en": "New York City"
+     },
+     "type": "place",
+     "record": "wd:Q60",
+     "voice": {
+      "zh": "贝莱德的总部在纽约。纽约是美国人口最多的城市。",
+      "en": "BlackRock is based in New York City. New York City is the most populous city in the United States."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q60（人口 8,804,190，2020 年）。",
+      "en": "Record: Wikidata Q60 (population 8,804,190 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q60",
+       "url": "https://www.wikidata.org/wiki/Q60"
+      }
+     ]
+    },
+    "statestreet": {
+     "name": {
+      "zh": "道富环球",
+      "en": "State Street Investment Management"
+     },
+     "title": {
+      "zh": "道富环球：苹果的另一家股东",
+      "en": "State Street Investment Management, another Apple shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q7603552",
+     "employees": {
+      "value": 2500,
+      "year": 2016,
+      "source": {
+       "title": "Wikidata Q7603552",
+       "url": "https://www.wikidata.org/wiki/Q7603552"
+      }
+     },
+     "voice": {
+      "zh": "道富环球持有苹果的股份。它是道富公司的投资管理部门，1978 年成立，总部在波士顿。它有约 2,500 名雇员。",
+      "en": "State Street Investment Management holds shares in Apple. It is the investment arm of State Street Corporation, founded in 1978 and based in Boston. It has about 2,500 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q7603552（雇员 2,500 人，2016 年；持有苹果 3.64%，没标日期）。",
+      "en": "Record: Wikidata Q7603552 (2,500 employees, 2016; holds 3.64% of Apple, undated)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q7603552",
+       "url": "https://www.wikidata.org/wiki/Q7603552"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "statestreetcorp",
+       "label": {
+        "zh": "道富公司",
+        "en": "State Street Corporation"
+       }
+      },
+      {
+       "to": "boston",
+       "label": {
+        "zh": "波士顿",
+        "en": "Boston"
+       }
+      }
+     ]
+    },
+    "statestreetcorp": {
+     "name": {
+      "zh": "道富公司",
+      "en": "State Street Corporation"
+     },
+     "title": {
+      "zh": "道富公司",
+      "en": "State Street Corporation"
+     },
+     "type": "own",
+     "record": "wd:Q2037125",
+     "employees": {
+      "value": 33783,
+      "year": 2016,
+      "source": {
+       "title": "Wikidata Q2037125",
+       "url": "https://www.wikidata.org/wiki/Q2037125"
+      }
+     },
+     "voice": {
+      "zh": "道富环球是道富公司的一部分。道富公司是总部在波士顿的金融控股公司，1792 年成立，股票在纽约证券交易所交易。它有约 3.4 万名雇员。",
+      "en": "State Street Investment Management is part of State Street Corporation. It is a financial holding company based in Boston, founded in 1792; its shares trade on the New York Stock Exchange. It has about 34,000 employees."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2037125（雇员 33,783 人，2016 年 12 月 31 日）。",
+      "en": "Record: Wikidata Q2037125 (33,783 employees, 31 December 2016)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2037125",
+       "url": "https://www.wikidata.org/wiki/Q2037125"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "boston",
+       "label": {
+        "zh": "波士顿",
+        "en": "Boston"
+       }
+      },
+      {
+       "to": "nyse",
+       "label": {
+        "zh": "纽约证券交易所",
+        "en": "New York Stock Exchange"
+       }
+      }
+     ]
+    },
+    "boston": {
+     "name": {
+      "zh": "波士顿",
+      "en": "Boston"
+     },
+     "title": {
+      "zh": "波士顿",
+      "en": "Boston"
+     },
+     "type": "place",
+     "record": "wd:Q100",
+     "voice": {
+      "zh": "道富的总部在波士顿。波士顿是马萨诸塞州的首府。",
+      "en": "State Street is based in Boston. Boston is the capital of Massachusetts."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q100。",
+      "en": "Record: Wikidata Q100."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q100",
+       "url": "https://www.wikidata.org/wiki/Q100"
+      }
+     ]
+    },
+    "kia": {
+     "name": {
+      "zh": "科威特投资局",
+      "en": "Kuwait Investment Authority"
+     },
+     "title": {
+      "zh": "科威特投资局：贝莱德的股东",
+      "en": "Kuwait Investment Authority, a BlackRock shareholder"
+     },
+     "type": "own",
+     "record": "wd:Q1794766",
+     "voice": {
+      "zh": "科威特投资局持有贝莱德的股份。它是科威特的主权财富基金，1953 年成立。它归科威特财政部管。",
+      "en": "The Kuwait Investment Authority holds shares in BlackRock. It is Kuwait's sovereign wealth fund, founded in 1953. It comes under Kuwait's Ministry of Finance."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1794766（1953 年 2 月 23 日成立）。",
+      "en": "Record: Wikidata Q1794766 (founded 23 February 1953)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1794766",
+       "url": "https://www.wikidata.org/wiki/Q1794766"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "kuwaitmof",
+       "label": {
+        "zh": "科威特财政部",
+        "en": "Kuwait Ministry of Finance"
+       }
+      }
+     ]
+    },
+    "kuwaitmof": {
+     "name": {
+      "zh": "科威特财政部",
+      "en": "Kuwait Ministry of Finance"
+     },
+     "title": {
+      "zh": "科威特财政部",
+      "en": "Kuwait Ministry of Finance"
+     },
+     "type": "own",
+     "record": "wd:Q15640179",
+     "voice": {
+      "zh": "科威特投资局的上级机构是科威特财政部。财政部 1962 年成立，在科威特城。",
+      "en": "The Kuwait Investment Authority comes under Kuwait's Ministry of Finance. The ministry was set up in 1962 and is in Kuwait City."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q15640179。",
+      "en": "Record: Wikidata Q15640179."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q15640179",
+       "url": "https://www.wikidata.org/wiki/Q15640179"
+      }
+     ],
+     "org": true
+    },
+    "terrygou": {
+     "name": {
+      "zh": "郭台铭",
+      "en": "Terry Gou"
+     },
+     "title": {
+      "zh": "郭台铭",
+      "en": "Terry Gou"
+     },
+     "type": "own",
+     "record": "wd:Q716830",
+     "voice": {
+      "zh": "郭台铭创办了鸿海，当过它的首席执行官。他也是鸿海的所有者之一。",
+      "en": "Terry Gou founded Foxconn and was its chief executive. He is also one of its owners."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q716830。",
+      "en": "Record: Wikidata Q716830."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q716830",
+       "url": "https://www.wikidata.org/wiki/Q716830"
+      }
+     ],
+     "branches": [
+      {
+       "to": "foxconn",
+       "label": {
+        "zh": "鸿海（富士康）",
+        "en": "Foxconn"
+       }
+      }
+     ]
+    },
+    "newtaipei": {
+     "name": {
+      "zh": "新北市",
+      "en": "New Taipei City"
+     },
+     "title": {
+      "zh": "新北市",
+      "en": "New Taipei City"
+     },
+     "type": "place",
+     "record": "wd:Q244898",
+     "voice": {
+      "zh": "鸿海的总部在新北市。新北市是台湾人口最多的城市，约 400 万人。",
+      "en": "Foxconn is based in New Taipei City. It is Taiwan's most populous city, with about 4 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q244898（人口 4,046,037，2025 年 9 月）。",
+      "en": "Record: Wikidata Q244898 (population 4,046,037, September 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q244898",
+       "url": "https://www.wikidata.org/wiki/Q244898"
+      }
+     ]
+    },
+    "taipei": {
+     "name": {
+      "zh": "台北",
+      "en": "Taipei"
+     },
+     "title": {
+      "zh": "台北",
+      "en": "Taipei"
+     },
+     "type": "place",
+     "record": "wd:Q1867",
+     "voice": {
+      "zh": "和硕和华硕的总部都在台北。台北是台湾的直辖市，约 244 万人。",
+      "en": "Pegatron and ASUS are both based in Taipei. Taipei is a special municipality of Taiwan, with about 2.44 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q1867（人口 2,442,991，2025 年 9 月）。",
+      "en": "Record: Wikidata Q1867 (population 2,442,991, September 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q1867",
+       "url": "https://www.wikidata.org/wiki/Q1867"
+      }
+     ]
+    },
+    "twse": {
+     "name": {
+      "zh": "台湾证券交易所",
+      "en": "Taiwan Stock Exchange"
+     },
+     "title": {
+      "zh": "台湾证券交易所",
+      "en": "Taiwan Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q548621",
+     "voice": {
+      "zh": "和硕和华硕的股票在台湾证券交易所交易。它 1961 年成立，在台北。",
+      "en": "Shares of Pegatron and ASUS trade on the Taiwan Stock Exchange. It was founded in 1961 and is in Taipei."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q548621（1961 年 10 月 23 日成立；在台北 101）。",
+      "en": "Record: Wikidata Q548621 (founded 23 October 1961; in Taipei 101)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q548621",
+       "url": "https://www.wikidata.org/wiki/Q548621"
+      }
+     ],
+     "org": true
+    },
+    "cupertino": {
+     "name": {
+      "zh": "库比蒂诺",
+      "en": "Cupertino"
+     },
+     "title": {
+      "zh": "库比蒂诺",
+      "en": "Cupertino"
+     },
+     "type": "place",
+     "record": "wd:Q189471",
+     "voice": {
+      "zh": "苹果的总部在库比蒂诺。库比蒂诺是加州圣克拉拉县的城市，约 6 万人。",
+      "en": "Apple is based in Cupertino. Cupertino is a city in Santa Clara County, California, with about 60,000 people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q189471（人口 60,381，2020 年）。",
+      "en": "Record: Wikidata Q189471 (population 60,381 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q189471",
+       "url": "https://www.wikidata.org/wiki/Q189471"
+      }
+     ]
+    },
+    "nasdaq": {
+     "name": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "title": {
+      "zh": "纳斯达克",
+      "en": "Nasdaq"
+     },
+     "type": "inst",
+     "record": "wd:Q82059",
+     "voice": {
+      "zh": "苹果的股票在纳斯达克交易。纳斯达克是美国的证券交易所，1971 年开始交易，总部在纽约。它从一开始就是全电子化的交易所。",
+      "en": "Apple's shares trade on Nasdaq. Nasdaq is an American stock exchange that began trading in 1971 and is based in New York City. It has been fully electronic from the start."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q82059（1971 年 2 月 4 日；母公司 Nasdaq, Inc.）。",
+      "en": "Record: Wikidata Q82059 (4 February 1971; parent Nasdaq, Inc.)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q82059",
+       "url": "https://www.wikidata.org/wiki/Q82059"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nyc",
+       "label": {
+        "zh": "纽约",
+        "en": "New York City"
+       }
+      }
+     ]
+    },
+    "applelist": {
+     "name": {
+      "zh": "苹果的供应商名单",
+      "en": "Apple supplier list"
+     },
+     "title": {
+      "zh": "苹果的供应商名单：鸿海和和硕的工厂在哪",
+      "en": "Apple's supplier list: where Foxconn and Pegatron have plants"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "苹果每年公布一份供应商名单。名单上的公司占苹果材料、制造和组装直接开支的 98%。鸿海的工厂在中国大陆、印度和越南。和硕的工厂在中国大陆和印度。名单没写哪一台电脑在哪家工厂组装。",
+      "en": "Apple publishes a list of its suppliers each year. The companies on it account for 98% of Apple's direct spending on materials, manufacturing and assembly. Foxconn's plants are in mainland China, India and Vietnam. Pegatron's are in mainland China and India. The list does not say which computer was assembled in which plant."
+     },
+     "note": {
+      "zh": "记录：苹果 2023 财年供应商名单（2024 年 4 月发布）。鸿海：中国大陆的广东、河南、江苏、江西、山西、四川、浙江，印度泰米尔纳德邦，越南北江；和硕：江苏、上海，印度泰米尔纳德邦。",
+      "en": "Record: Apple's supplier list for fiscal 2023 (published April 2024). Foxconn: Guangdong, Henan, Jiangsu, Jiangxi, Shanxi, Sichuan and Zhejiang in mainland China; Tamil Nadu, India; Bac Giang, Vietnam. Pegatron: Jiangsu and Shanghai; Tamil Nadu, India."
+     },
+     "sources": [
+      {
+       "title": "Apple Supplier List, fiscal year 2023",
+       "url": "https://s203.q4cdn.com/367071867/files/doc_downloads/2024/04/Apple-Supplier-List.pdf"
+      }
+     ],
+     "branches": [
+      {
+       "to": "foxconn",
+       "label": {
+        "zh": "鸿海（富士康）",
+        "en": "Foxconn"
+       }
+      },
+      {
+       "to": "pegatron",
+       "label": {
+        "zh": "和硕联合科技",
+        "en": "Pegatron"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": {
+    "zh": "inphic 鼠标",
+    "en": "inphic mouse"
+   },
+   "box_2d": [298, 655, 385, 800],
+   "details": [
+    {
+     "label": {
+      "zh": "品牌字样",
+      "en": "Brand name"
+     },
+     "text": "inphic",
+     "point": [328, 727],
+     "box_2d": [320, 705, 336, 750],
+     "to": "inphic"
+    },
+    {
+     "label": {
+      "zh": "拇指托",
+      "en": "Thumb rest"
+     },
+     "text": {
+      "zh": "左侧有一块拇指托",
+      "en": "A thumb rest on the left side"
+     },
+     "point": [360, 690],
+     "box_2d": [340, 665, 380, 715]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一只深灰色的鼠标，左侧有拇指托，顶部印着 inphic。",
+     "en": "I am a dark grey mouse with a thumb rest on my left side. inphic is printed on my top."
+    }
+   },
+   "places": {
+    "inphic": {
+     "name": {
+      "zh": "inphic",
+      "en": "inphic"
+     },
+     "title": {
+      "zh": "inphic：深圳的一家电子公司",
+      "en": "inphic, an electronics company in Shenzhen"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "我顶部印着 inphic。inphic 是深圳的一家电子公司，2008 年由两位创始人创办。它自己研发、设计、生产和销售。它说自己的充电无线鼠标 2016 到 2020 年在国内电商平台连续五年销量第一。",
+      "en": "inphic is printed on my top. inphic is an electronics company in Shenzhen, founded in 2008 by two founders. It does its own research, design, manufacturing and sales. It says its rechargeable wireless mouse was the top seller on Chinese e-commerce platforms for five years running, from 2016 to 2020."
+     },
+     "note": {
+      "zh": "记录：inphic 官网“关于我们”：公司名 inphic Electronics Co., Ltd；官网 2023 年 12 月的文章：产品还有蓝牙耳机、机顶盒、摄像头和投影仪。官网没写雇员数和工厂地址；维基百科和维基数据里没有这个品牌。",
+      "en": "Record: inphic's \"About us\" page: company name inphic Electronics Co., Ltd; a December 2023 post on its site: it also makes Bluetooth earphones, set-top boxes, cameras and projectors. The site gives no employee count or factory address; Wikipedia and Wikidata have no entry for the brand."
+     },
+     "sources": [
+      {
+       "title": "inphic: About us",
+       "url": "https://inphic.com/pages/about-us"
+      },
+      {
+       "title": "inphic blog (2023)",
+       "url": "https://www.inphic.com/blog/detail/14-years-of-the-inphic-sticking-to-quality-and-not-forgetting-the-beginning"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "shenzhen",
+       "label": {
+        "zh": "深圳",
+        "en": "Shenzhen"
+       }
+      }
+     ]
+    },
+    "shenzhen": {
+     "name": {
+      "zh": "深圳",
+      "en": "Shenzhen"
+     },
+     "title": {
+      "zh": "深圳",
+      "en": "Shenzhen"
+     },
+     "type": "place",
+     "record": "wd:Q15174",
+     "voice": {
+      "zh": "做我的公司在深圳。深圳是中国广东省的城市，1979 年设市。",
+      "en": "The company that made me is in Shenzhen. Shenzhen is a city in Guangdong, China, made a city in 1979."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q15174（人口 17,494,398，2020 年）。",
+      "en": "Record: Wikidata Q15174 (population 17,494,398 in 2020)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q15174",
+       "url": "https://www.wikidata.org/wiki/Q15174"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": {
+    "zh": "NIZ 键盘",
+    "en": "NIZ keyboard"
+   },
+   "box_2d": [655, 215, 885, 700],
+   "details": [
+    {
+     "label": {
+      "zh": "品牌字样",
+      "en": "Brand name"
+     },
+     "text": "NIZ",
+     "point": [783, 507],
+     "box_2d": [775, 490, 792, 525],
+     "to": "niz"
+    },
+    {
+     "label": {
+      "zh": "键帽",
+      "en": "Keycaps"
+     },
+     "text": {
+      "zh": "米白色字母键，浅灰色功能键",
+      "en": "Off-white letter keys and light grey function keys"
+     },
+     "point": [745, 420],
+     "box_2d": [690, 260, 860, 680]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一把紧凑的键盘，米白色和浅灰色键帽，没有数字区。我空格键右边印着 NIZ。",
+     "en": "I am a compact keyboard with off-white and light grey keycaps and no number pad. NIZ is printed on the right of my space bar."
+    }
+   },
+   "places": {
+    "niz": {
+     "name": {
+      "zh": "NIZ",
+      "en": "NIZ"
+     },
+     "title": {
+      "zh": "NIZ：一个静电容键盘品牌",
+      "en": "NIZ, a brand of capacitive keyboards"
+     },
+     "type": "own",
+     "voice": {
+      "zh": "我空格键右边印着 NIZ。键盘新闻网站 kbd.news 把 NIZ 记为中国的键盘厂商。NIZ 的官网卖几个系列的静电容键盘。官网没写公司全称、地址和成立年份。",
+      "en": "NIZ is printed to the right of my space bar. The keyboard news site kbd.news lists NIZ as a Chinese keyboard maker. The NIZ website sells several series of electrostatic capacitive keyboards. It gives no full company name, address or founding year."
+     },
+     "note": {
+      "zh": "记录：kbd.news 厂商目录（成立时间写“未知”）；NIZ Store 官网列出 Atom、Micro、X、L 等系列；TechPowerUp 2023 年的评测写 NIZ 是 Epomaker 代理的几个小品牌之一。",
+      "en": "Record: kbd.news vendor list (founding year \"unknown\"); the NIZ Store lists the Atom, Micro, X and L series; a 2023 TechPowerUp review says NIZ is one of several small brands distributed by Epomaker."
+     },
+     "sources": [
+      {
+       "title": "kbd.news: NIZ Keyboard",
+       "url": "https://kbd.news/vendors/NIZ-Keyboard-348.html"
+      },
+      {
+       "title": "NIZ Store",
+       "url": "https://nizkeyboard.com"
+      },
+      {
+       "title": "TechPowerUp review (2023)",
+       "url": "https://techpowerup.com/review/nlz-plum-x87-35g-keyboard"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nizco",
+       "label": {
+        "zh": "做 NIZ 的公司",
+        "en": "The company behind NIZ"
+       }
+      }
+     ]
+    },
+    "nizco": {
+     "name": {
+      "zh": "做 NIZ 的公司",
+      "en": "The company behind NIZ"
+     },
+     "title": {
+      "zh": "做 NIZ 的公司",
+      "en": "The company behind NIZ"
+     },
+     "type": "own",
+     "wall": true,
+     "voice": {
+      "zh": "我没有找到 NIZ 背后公司的名字和登记记录。",
+      "en": "I found no record of the name or registration of the company behind NIZ."
+     }
+    }
+   }
+  },
+  {
+   "name": {
+    "zh": "Clairefontaine 笔记本",
+    "en": "Clairefontaine notebooks"
+   },
+   "box_2d": [515, 300, 650, 800],
+   "details": [
+    {
+     "label": {
+      "zh": "品牌字样",
+      "en": "Brand name"
+     },
+     "text": "Clairefontaine",
+     "point": [592, 590],
+     "box_2d": [560, 450, 620, 730],
+     "to": "clairefontaine"
+    },
+    {
+     "label": {
+      "zh": "线圈",
+      "en": "Spiral binding"
+     },
+     "text": {
+      "zh": "一排黑色金属线圈",
+      "en": "A row of black wire coils"
+     },
+     "point": [625, 560],
+     "box_2d": [600, 400, 650, 760]
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一包还裹着塑料膜的线圈笔记本，压在电脑支架下面。我的包装上印着蓝色的 Clairefontaine。",
+     "en": "I am a pack of spiral notebooks still in plastic film, under the laptop stand. Clairefontaine is printed on my pack in blue."
+    }
+   },
+   "places": {
+    "clairefontaine": {
+     "name": {
+      "zh": "克莱尔方丹造纸厂",
+      "en": "Papeteries de Clairefontaine"
+     },
+     "title": {
+      "zh": "克莱尔方丹造纸厂：做我的公司",
+      "en": "Papeteries de Clairefontaine, which made me"
+     },
+     "type": "own",
+     "record": "wd:Q3362822",
+     "employees": {
+      "value": 545,
+      "year": 2018,
+      "source": {
+       "title": "Wikipedia: Clairefontaine paper mills",
+       "url": "https://en.wikipedia.org/wiki/Clairefontaine_paper_mills"
+      }
+     },
+     "voice": {
+      "zh": "我包装上印着 Clairefontaine。克莱尔方丹造纸厂 1858 年在法国的 Étival-Clairefontaine 成立。它做笔记本、纸和美术用品，有 545 名雇员。它归 Exacompta Clairefontaine 集团所有。",
+      "en": "Clairefontaine is printed on my wrapping. The Clairefontaine paper mill was founded in 1858 in Étival-Clairefontaine, France. It makes notebooks, paper and art supplies, and has 545 employees. It is owned by the Exacompta Clairefontaine group."
+     },
+     "note": {
+      "zh": "记录：英文维基百科 Clairefontaine paper mills（545 名雇员，2018 年）；维基数据 Q3362822（所有者和母公司：Exacompta Clairefontaine）。",
+      "en": "Record: English Wikipedia, Clairefontaine paper mills (545 employees, 2018); Wikidata Q3362822 (owner and parent: Exacompta Clairefontaine)."
+     },
+     "sources": [
+      {
+       "title": "Wikipedia: Clairefontaine paper mills",
+       "url": "https://en.wikipedia.org/wiki/Clairefontaine_paper_mills"
+      },
+      {
+       "title": "Wikidata Q3362822",
+       "url": "https://www.wikidata.org/wiki/Q3362822"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "exacompta",
+       "label": {
+        "zh": "Exacompta Clairefontaine",
+        "en": "Exacompta Clairefontaine"
+       }
+      },
+      {
+       "to": "etival",
+       "label": {
+        "zh": "Étival-Clairefontaine",
+        "en": "Étival-Clairefontaine"
+       }
+      },
+      {
+       "to": "pdcreg",
+       "label": {
+        "zh": "法国企业登记",
+        "en": "French company register"
+       }
+      },
+      {
+       "to": "mill",
+       "label": {
+        "zh": "造纸厂的环保许可",
+        "en": "Paper mill permit"
+       }
+      }
+     ]
+    },
+    "exacompta": {
+     "name": {
+      "zh": "Exacompta Clairefontaine",
+      "en": "Exacompta Clairefontaine"
+     },
+     "title": {
+      "zh": "Exacompta Clairefontaine：拥有造纸厂的集团",
+      "en": "Exacompta Clairefontaine, the group that owns the mill"
+     },
+     "type": "own",
+     "record": "wd:Q3061731",
+     "employees": {
+      "value": 3300,
+      "year": 2018,
+      "source": {
+       "title": "Wikipedia: Clairefontaine paper mills",
+       "url": "https://en.wikipedia.org/wiki/Clairefontaine_paper_mills#Exacompta_Clairefontaine"
+      }
+     },
+     "voice": {
+      "zh": "Exacompta Clairefontaine 拥有做我的造纸厂。集团总部也在 Étival-Clairefontaine，股票在巴黎泛欧交易所交易。它有 3,300 多名员工。它八成的股份在一家叫 Ets Charles Nusse 的公司手里，这些股份有双重投票权。",
+      "en": "Exacompta Clairefontaine owns the mill that made me. The group is also based in Étival-Clairefontaine, and its shares trade on Euronext Paris. It has more than 3,300 employees. About 80% of its shares belong to a company called Ets Charles Nusse, and these shares carry double voting rights."
+     },
+     "note": {
+      "zh": "记录：英文维基百科（3,300 多名员工；Nusse 家族成员担任过各部门负责人）；法国企业名录：2025 年合并营业额 8.02 亿欧元；2025 年半年报：Ets Charles Nusse 持有 910,395 股，占股本 80.46%；LG Invest 2021 年 9 月 21 日持股超过 5%。",
+      "en": "Record: English Wikipedia (more than 3,300 employees; members of the Nusse family have headed its divisions); French company directory: consolidated revenue €802 million in 2025; 2025 half-year report: Ets Charles Nusse holds 910,395 shares, 80.46% of the capital; LG Invest passed 5% on 21 September 2021."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q3061731",
+       "url": "https://www.wikidata.org/wiki/Q3061731"
+      },
+      {
+       "title": "Wikipedia: Clairefontaine paper mills",
+       "url": "https://en.wikipedia.org/wiki/Clairefontaine_paper_mills#Exacompta_Clairefontaine"
+      },
+      {
+       "title": "Exacompta Clairefontaine: rapport semestriel 2025 (AMF)",
+       "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/10/FCECO079829_20251001.pdf"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "nusse",
+       "label": {
+        "zh": "Ets Charles Nusse",
+        "en": "Ets Charles Nusse"
+       }
+      },
+      {
+       "to": "euronext",
+       "label": {
+        "zh": "巴黎泛欧交易所",
+        "en": "Euronext Paris"
+       }
+      },
+      {
+       "to": "etival",
+       "label": {
+        "zh": "Étival-Clairefontaine",
+        "en": "Étival-Clairefontaine"
+       }
+      }
+     ]
+    },
+    "euronext": {
+     "name": {
+      "zh": "巴黎泛欧交易所",
+      "en": "Euronext Paris"
+     },
+     "title": {
+      "zh": "巴黎泛欧交易所",
+      "en": "Euronext Paris"
+     },
+     "type": "inst",
+     "record": "wd:Q2385849",
+     "voice": {
+      "zh": "Exacompta Clairefontaine 的股票在这里交易。巴黎泛欧交易所是法国的证券交易所。",
+      "en": "Exacompta Clairefontaine's shares trade here. Euronext Paris is France's stock exchange."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q2385849（成立时间记为 1724 年 9 月 24 日；归泛欧交易所集团所有）。",
+      "en": "Record: Wikidata Q2385849 (inception given as 24 September 1724; owned by the Euronext group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q2385849",
+       "url": "https://www.wikidata.org/wiki/Q2385849"
+      }
+     ],
+     "org": true
+    },
+    "etival": {
+     "name": {
+      "zh": "Étival-Clairefontaine",
+      "en": "Étival-Clairefontaine"
+     },
+     "title": {
+      "zh": "Étival-Clairefontaine",
+      "en": "Étival-Clairefontaine"
+     },
+     "type": "place",
+     "record": "wd:Q211843",
+     "voice": {
+      "zh": "做我的造纸厂和它的母公司都在 Étival-Clairefontaine。Étival-Clairefontaine 是法国孚日省的一个市镇。",
+      "en": "The mill that made me and its parent company are both in Étival-Clairefontaine. Étival-Clairefontaine is a commune in the Vosges department of France."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q211843。",
+      "en": "Record: Wikidata Q211843."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q211843",
+       "url": "https://www.wikidata.org/wiki/Q211843"
+      }
+     ]
+    },
+    "pdcreg": {
+     "name": {
+      "zh": "法国企业登记",
+      "en": "French company register"
+     },
+     "title": {
+      "zh": "企业登记：造纸厂的公司档案",
+      "en": "The mill's company registration"
+     },
+     "type": "record",
+     "record": "siren:402965297",
+     "voice": {
+      "zh": "做我的造纸厂在法国企业名录里有一条登记。它是一家简化股份公司，1995 年登记，主营纸和纸板制造。它的雇员在 500 到 999 人这一档。在法国，一家公司可以当另一家公司的总裁，它就是附近 Papeterie de Mandeure 的总裁。",
+      "en": "The mill that made me has an entry in the French company directory. It is a simplified joint-stock company, registered in 1995, making paper and board. Its staff count is in the 500 to 999 band. In France one company can be another company's president, and it is president of Papeterie de Mandeure nearby."
+     },
+     "note": {
+      "zh": "记录：法国企业名录 SIREN 402 965 297：1995 年 11 月 20 日登记；总部 Étival-Clairefontaine 修道院路 19 号；2024 年雇员档 500–999；2025 年营业额 2.75 亿欧元，净利润 1,537 万欧元；总裁 Frédéric Nusse。",
+      "en": "Record: French company directory, SIREN 402 965 297: registered 20 November 1995; head office 19 rue de l'Abbaye, Étival-Clairefontaine; 2024 staff band 500–999; 2025 revenue €275 million, net profit €15.37 million; president Frédéric Nusse."
+     },
+     "sources": [
+      {
+       "title": "Annuaire des Entreprises: Papeteries de Clairefontaine",
+       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/402965297"
+      }
+     ],
+     "branches": [
+      {
+       "to": "annuaire",
+       "label": {
+        "zh": "法国企业名录",
+        "en": "French company directory"
+       }
+      },
+      {
+       "to": "mandeure",
+       "label": {
+        "zh": "Papeterie de Mandeure",
+        "en": "Papeterie de Mandeure"
+       }
+      },
+      {
+       "to": "exacompta",
+       "label": {
+        "zh": "Exacompta Clairefontaine",
+        "en": "Exacompta Clairefontaine"
+       }
+      }
+     ]
+    },
+    "mandeure": {
+     "name": {
+      "zh": "Papeterie de Mandeure",
+      "en": "Papeterie de Mandeure"
+     },
+     "title": {
+      "zh": "Papeterie de Mandeure：它当总裁的另一家造纸厂",
+      "en": "Papeterie de Mandeure, another mill it presides"
+     },
+     "type": "own",
+     "record": "siren:339310807",
+     "voice": {
+      "zh": "做我的造纸厂是 Papeterie de Mandeure 的总裁。Papeterie de Mandeure 在法国杜省的 Mandeure，1986 年成立，也做纸和纸板。它的雇员在 100 到 199 人这一档。",
+      "en": "The mill that made me is the president of Papeterie de Mandeure. Papeterie de Mandeure is in Mandeure, in the Doubs department of France; it was founded in 1986 and also makes paper and board. Its staff count is in the 100 to 199 band."
+     },
+     "note": {
+      "zh": "记录：法国企业名录 SIREN 339 310 807：1986 年 10 月 24 日成立；14 rue de la Papeterie, 25350 Mandeure；活动代码 17.12Z；2024 年雇员档 100–199；2025 年营业额 4,799 万欧元，净利润 177 万欧元；总裁 Papeteries de Clairefontaine。",
+      "en": "Record: French company directory, SIREN 339 310 807: founded 24 October 1986; 14 rue de la Papeterie, 25350 Mandeure; activity code 17.12Z; 2024 staff band 100–199; 2025 revenue €47.99 million, net profit €1.77 million; president Papeteries de Clairefontaine."
+     },
+     "sources": [
+      {
+       "title": "Annuaire des Entreprises: Papeterie de Mandeure",
+       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339310807"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "annuaire",
+       "label": {
+        "zh": "法国企业名录",
+        "en": "French company directory"
+       }
+      }
+     ]
+    },
+    "annuaire": {
+     "name": {
+      "zh": "法国企业名录",
+      "en": "French company directory"
+     },
+     "title": {
+      "zh": "法国企业名录：谁做的",
+      "en": "The French company directory: who runs it"
+     },
+     "type": "inst",
+     "record": "url:annuaire-entreprises.data.gouv.fr",
+     "voice": {
+      "zh": "造纸厂的登记信息来自法国企业名录。这份名录叫 Annuaire des Entreprises，是法国政府的公开网站，可以免费查。它把企业登记、地址、法律公告和年报这些公开数据汇在一起。在法国的开放数据平台上，它列在总理府下属的 Etalab 名下。",
+      "en": "The mill's registration details come from the French company directory. The directory is called Annuaire des Entreprises, a free public French government website. It brings together open data on companies, such as registrations, addresses, legal notices and accounts. On France's open data platform it is listed under Etalab, a service of the Prime Minister's office."
+     },
+     "note": {
+      "zh": "记录：data.gouv.fr 的介绍页：数据来自 Sirene 企业库、国家地址库、商业和公司登记（RNCS）、手工业登记和 BODACC 公告等，“通过 API 汇总”。",
+      "en": "Record: the data.gouv.fr page: the data come from the Sirene company register, the national address base, the trade and companies register (RNCS), the crafts register and BODACC notices, among others, \"retrieved by API\"."
+     },
+     "sources": [
+      {
+       "title": "data.gouv.fr: Annuaire des Entreprises",
+       "url": "https://www.data.gouv.fr/pages/onboarding/annuaire-des-entreprises"
+      }
+     ],
+     "org": true
+    },
+    "mill": {
+     "name": {
+      "zh": "造纸厂的环保许可",
+      "en": "Paper mill permit"
+     },
+     "title": {
+      "zh": "造纸厂的环保许可：每天 600 吨纸",
+      "en": "The mill's environmental permit: 600 tonnes of paper a day"
+     },
+     "type": "record",
+     "voice": {
+      "zh": "做我的造纸厂在法国的工业风险数据库 Géorisques 里有记录。工厂是需要许可的环保分类设施，列为国家重点检查对象。许可上的规模是每天生产 600 吨纸和纸板。最近一次检查在 2026 年。",
+      "en": "The mill that made me has an entry in Géorisques, France's industrial risk database. The plant is a classified installation that needs a permit, and it is a national inspection priority. The permit allows 600 tonnes of paper and board a day. Its latest inspection was in 2026."
+     },
+     "note": {
+      "zh": "记录：Géorisques 设施 0006202229：不属于 Seveso；适用欧盟工业排放指令；燃烧装置 105 兆瓦，木材堆放 9,000 立方米，纸和纸板库存 76,000 立方米；最近一次检查 2026 年 11 月 17 日，由大东部大区的环境局做。",
+      "en": "Record: Géorisques installation 0006202229: not Seveso; covered by the EU Industrial Emissions Directive; combustion plant 105 MW, wood storage 9,000 m³, paper and board stock 76,000 m³; latest inspection 17 November 2026, by the Grand Est regional environment office."
+     },
+     "sources": [
+      {
+       "title": "Géorisques: Papeteries de Clairefontaine, Étival-Clairefontaine",
+       "url": "https://www.georisques.gouv.fr/risques/installations/donnees/details/0006202229"
+      }
+     ],
+     "branches": [
+      {
+       "to": "georisques",
+       "label": {
+        "zh": "Géorisques",
+        "en": "Géorisques"
+       }
+      },
+      {
+       "to": "etival",
+       "label": {
+        "zh": "Étival-Clairefontaine",
+        "en": "Étival-Clairefontaine"
+       }
+      }
+     ]
+    },
+    "georisques": {
+     "name": {
+      "zh": "Géorisques",
+      "en": "Géorisques"
+     },
+     "title": {
+      "zh": "Géorisques 是什么",
+      "en": "What Géorisques is"
+     },
+     "type": "inst",
+     "record": "url:georisques.gouv.fr",
+     "voice": {
+      "zh": "造纸厂的环保许可登在 Géorisques 上。Géorisques 是法国政府的风险信息网站，列出法国境内的自然风险和工业风险。它由法国生态转型部和法国地质调查局（BRGM）一起做。",
+      "en": "The mill's permit is listed on Géorisques. Géorisques is a French government website on risk, listing natural and industrial risks across France. It was developed by the French ministry for ecological transition with the BRGM, the French geological survey."
+     },
+     "note": {
+      "zh": "记录：info.gouv.fr 的介绍页（2023 年 7 月 26 日发布，2025 年 10 月 13 日修改）。",
+      "en": "Record: the info.gouv.fr page (published 26 July 2023, updated 13 October 2025)."
+     },
+     "sources": [
+      {
+       "title": "info.gouv.fr: Le portail Géorisques",
+       "url": "https://www.info.gouv.fr/risques/le-portail-georisques"
+      }
+     ],
+     "org": true
+    },
+    "nusse": {
+     "name": {
+      "zh": "Ets Charles Nusse",
+      "en": "Ets Charles Nusse"
+     },
+     "title": {
+      "zh": "Ets Charles Nusse：握着集团八成股份的公司",
+      "en": "Ets Charles Nusse, which holds 80% of the group"
+     },
+     "type": "own",
+     "record": "siren:562038430",
+     "voice": {
+      "zh": "Ets Charles Nusse 持有 Exacompta Clairefontaine 八成的股份。它是一家股份公司，1956 年登记，总部在巴黎 10 区。它的主业是房地产租赁，雇员只有 10 到 19 人。它的管理层和监事会成员都姓 Nusse。",
+      "en": "Ets Charles Nusse holds about 80% of Exacompta Clairefontaine. It is a public limited company registered in 1956, based in the 10th arrondissement of Paris. Its main business is property rental, and it has only 10 to 19 employees. Its managers and supervisory board members are all named Nusse."
+     },
+     "note": {
+      "zh": "记录：法国企业名录 SIREN 562 038 430：总部 Jemmapes 河岸 138 号；2024 年雇员档 10–19；管理委员会主席 Charles Nusse；监事会成员的姓或娘家姓都是 Nusse。",
+      "en": "Record: French company directory, SIREN 562 038 430: head office 138 quai de Jemmapes; 2024 staff band 10–19; chair of the management board Charles Nusse; every supervisory board member has Nusse as surname or maiden name."
+     },
+     "sources": [
+      {
+       "title": "Annuaire des Entreprises: Ets Charles Nusse",
+       "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562038430"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "annuaire",
+       "label": {
+        "zh": "法国企业名录",
+        "en": "French company directory"
+       }
+      },
+      {
+       "to": "paris",
+       "label": {
+        "zh": "巴黎",
+        "en": "Paris"
+       }
+      }
+     ]
+    },
+    "paris": {
+     "name": {
+      "zh": "巴黎",
+      "en": "Paris"
+     },
+     "title": {
+      "zh": "巴黎",
+      "en": "Paris"
+     },
+     "type": "place",
+     "record": "wd:Q90",
+     "voice": {
+      "zh": "Ets Charles Nusse 的总部在巴黎。巴黎是法国的首都，约 210 万人。",
+      "en": "Ets Charles Nusse is based in Paris. Paris is the capital of France, with about 2.1 million people."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q90（人口 2,089,752，2025 年 1 月 1 日）。",
+      "en": "Record: Wikidata Q90 (population 2,089,752 on 1 January 2025)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q90",
+       "url": "https://www.wikidata.org/wiki/Q90"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": {
+    "zh": "Epson Perfection V37 扫描仪",
+    "en": "Epson Perfection V37 scanner"
+   },
+   "box_2d": [555, 905, 990, 1000],
+   "details": [
+    {
+     "label": {
+      "zh": "型号文字",
+      "en": "Model name"
+     },
+     "text": "Epson Perfection V37",
+     "point": [615, 972],
+     "box_2d": [565, 950, 665, 995],
+     "to": "v37"
+    }
+   ],
+   "root": {
+    "voice": {
+     "zh": "我是一台黑色的平板扫描仪，大半在照片外面。我的侧面印着 Epson Perfection V37。",
+     "en": "I am a black flatbed scanner, mostly outside the photo. Epson Perfection V37 is printed on my side."
+    }
+   },
+   "places": {
+    "v37": {
+     "name": {
+      "zh": "Epson Perfection V37",
+      "en": "Epson Perfection V37"
+     },
+     "title": {
+      "zh": "Epson Perfection V37：我的型号",
+      "en": "Epson Perfection V37: my model"
+     },
+     "type": "own",
+     "record": "epson:B11B207201",
+     "voice": {
+      "zh": "我侧面印着 Epson Perfection V37。爱普生美国官网上有我的一页，写我是照片扫描仪。我的分辨率是 4800 × 9600 dpi，盖子能打开 180 度。这一页标着“已停产”，接替我的型号是 Perfection V39 II。",
+      "en": "Epson Perfection V37 is printed on my side. Epson's US website has a page on me, calling me a photo scanner. My resolution is 4800 × 9600 dpi, and my lid opens 180 degrees. The page is marked \"discontinued\"; my successor is the Perfection V39 II."
+     },
+     "note": {
+      "zh": "记录：爱普生美国官网，产品编号 B11B207201；光源 ReadyScan LED。",
+      "en": "Record: Epson US, product B11B207201; ReadyScan LED light source."
+     },
+     "sources": [
+      {
+       "title": "Epson US: Perfection V37",
+       "url": "https://epson.com/For-Home/Scanners/Photo-Scanners/Epson-Perfection-V37-Scanner/p/B11B207201"
+      }
+     ],
+     "branches": [
+      {
+       "to": "seikoepson",
+       "label": {
+        "zh": "精工爱普生",
+        "en": "Seiko Epson"
+       }
+      }
+     ]
+    },
+    "seikoepson": {
+     "name": {
+      "zh": "精工爱普生",
+      "en": "Seiko Epson"
+     },
+     "title": {
+      "zh": "精工爱普生：做我的公司",
+      "en": "Seiko Epson, which made me"
+     },
+     "type": "own",
+     "record": "wd:Q159614",
+     "employees": {
+      "value": 74464,
+      "year": 2024,
+      "source": {
+       "title": "Wikidata Q159614",
+       "url": "https://www.wikidata.org/wiki/Q159614"
+      }
+     },
+     "voice": {
+      "zh": "我侧面印着 Epson。精工爱普生的前身是 1942 年在长野县诹访市成立的大和工业。EPSON 这个名字由 EP（电子打印机）和 son（儿子）组成。它有约 7.4 万名雇员，股票在东京证券交易所交易。",
+      "en": "Epson is printed on my side. Seiko Epson began as Daiwa Kogyo, founded in Suwa, Nagano, in 1942. The name EPSON comes from EP (Electronic Printer) and \"son\". It has about 74,000 employees, and its shares trade on the Tokyo Stock Exchange."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q159614（雇员 74,464 人，2024 年 3 月 31 日）；英文维基百科 Epson：大和工业 1942 年 5 月成立，创办人是当地钟表店店主山崎久夫。",
+      "en": "Record: Wikidata Q159614 (74,464 employees, 31 March 2024); English Wikipedia, Epson: Daiwa Kogyo was founded in May 1942 by Hisao Yamazaki, a local clock shop owner."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q159614",
+       "url": "https://www.wikidata.org/wiki/Q159614"
+      },
+      {
+       "title": "Wikipedia: Epson",
+       "url": "https://en.wikipedia.org/wiki/Epson"
+      }
+     ],
+     "org": true,
+     "branches": [
+      {
+       "to": "seikogroup",
+       "label": {
+        "zh": "精工集团",
+        "en": "Seiko Group"
+       }
+      },
+      {
+       "to": "suwa",
+       "label": {
+        "zh": "诹访市",
+        "en": "Suwa"
+       }
+      },
+      {
+       "to": "tse",
+       "label": {
+        "zh": "东京证券交易所",
+        "en": "Tokyo Stock Exchange"
+       }
+      }
+     ]
+    },
+    "seikogroup": {
+     "name": {
+      "zh": "精工集团",
+      "en": "Seiko Group"
+     },
+     "title": {
+      "zh": "精工集团：两条记录说法不一",
+      "en": "Seiko Group: two records disagree"
+     },
+     "type": "own",
+     "record": "wd:Q3247512",
+     "voice": {
+      "zh": "精工集团和做我的精工爱普生是什么关系，两条记录说法不一样。一条记录把精工爱普生列为精工集团的子公司。另一条说，爱普生不是精工集团的子公司，也不是关联公司。它还写，精工集团一方持有爱普生约 10% 的股份。",
+      "en": "Two records disagree about how the Seiko Group relates to Seiko Epson, which made me. One lists Seiko Epson as a subsidiary of the Seiko Group. The other says Epson is neither a subsidiary nor an affiliate of the Seiko Group. It adds that the Seiko side holds about 10% of Epson."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q3247512 把精工爱普生列为子公司。英文维基百科 Epson：精工集团和服部家族的主要成员持有约 10%，爱普生的经营完全独立。",
+      "en": "Record: Wikidata Q3247512 lists Seiko Epson as a subsidiary. English Wikipedia, Epson: the Seiko Group and leading members of the Hattori family hold about 10%, and Epson is run completely independently."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q3247512",
+       "url": "https://www.wikidata.org/wiki/Q3247512"
+      },
+      {
+       "title": "Wikipedia: Epson",
+       "url": "https://en.wikipedia.org/wiki/Epson#Seiko_Group"
+      }
+     ],
+     "org": true
+    },
+    "suwa": {
+     "name": {
+      "zh": "诹访市",
+      "en": "Suwa"
+     },
+     "title": {
+      "zh": "诹访市",
+      "en": "Suwa"
+     },
+     "type": "place",
+     "record": "wd:Q846338",
+     "voice": {
+      "zh": "做我的精工爱普生总部在诹访。诹访市在日本长野县，1941 年设市。",
+      "en": "Seiko Epson, which made me, is based in Suwa. Suwa is a city in Nagano Prefecture, Japan, made a city in 1941."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q846338（1941 年 8 月 10 日设市）。",
+      "en": "Record: Wikidata Q846338 (city from 10 August 1941)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q846338",
+       "url": "https://www.wikidata.org/wiki/Q846338"
+      }
+     ]
+    },
+    "tse": {
+     "name": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "title": {
+      "zh": "东京证券交易所",
+      "en": "Tokyo Stock Exchange"
+     },
+     "type": "inst",
+     "record": "wd:Q217475",
+     "voice": {
+      "zh": "精工爱普生的股票在这里交易。东京证券交易所是日本最大的证券交易所，1949 年成立。",
+      "en": "Seiko Epson's shares trade here. The Tokyo Stock Exchange is Japan's largest stock exchange, founded in 1949."
+     },
+     "note": {
+      "zh": "记录：维基数据 Q217475（1949 年 5 月 16 日；在东京兜町；归日本交易所集团所有）。",
+      "en": "Record: Wikidata Q217475 (16 May 1949; in Kabutochō, Tokyo; owned by Japan Exchange Group)."
+     },
+     "sources": [
+      {
+       "title": "Wikidata Q217475",
+       "url": "https://www.wikidata.org/wiki/Q217475"
+      }
+     ],
+     "org": true
+    }
+   }
+  }
+ ]
+}
