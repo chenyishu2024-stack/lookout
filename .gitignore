@@ -1,8 +1,0 @@
-# your own collection, written while the app runs
-data/
-
-# original photos that are not meant to be published
-image_exp/
-
-.env
-.DS_Store
